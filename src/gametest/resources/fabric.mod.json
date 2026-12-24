@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "meridian_decor_gametest",
+  "version": "1.0.0",
+  "environment": "*",
+  "entrypoints": {
+    "fabric-gametest": [
+      "dev.kizuna.meridian.decor.DecorGameTest",
+      "dev.kizuna.meridian.decor.PropGameTest"
+    ]
+  },
+  "depends": {
+    "meridian_decor": "*"
+  }
+}

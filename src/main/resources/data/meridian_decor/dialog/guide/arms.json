@@ -1,0 +1,312 @@
+{
+  "type": "minecraft:notice",
+  "title": {
+    "translate": "guide.meridian_decor.arms"
+  },
+  "body": [
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:weapon_rack"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.weapon_rack",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.weapon_rack.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:weapon_rack_filled"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.weapon_rack_filled",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.weapon_rack_filled.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:wooden_dummy"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.wooden_dummy",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.wooden_dummy.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:sword_throne"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.sword_throne",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.sword_throne.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:broken_sword_ground"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.broken_sword_ground",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.broken_sword_ground.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:broken_sword_leaning"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.broken_sword_leaning",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.broken_sword_leaning.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:broken_sword_lying"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.broken_sword_lying",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.broken_sword_lying.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:broken_sword_cliff"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.broken_sword_cliff",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.broken_sword_cliff.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:halberd_broken"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.halberd_broken",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.halberd_broken.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:halberd_broken_low"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.halberd_broken_low",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.halberd_broken_low.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:war_drum"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.war_drum",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.war_drum.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:archery_target"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.archery_target",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.archery_target.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:torture_rack"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.torture_rack",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.torture_rack.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:escort_flag"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.escort_flag",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.escort_flag.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:barricade_spiked_3"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.barricade_spiked_3",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.barricade_spiked_3.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:barricade_spiked_5"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.barricade_spiked_5",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.barricade_spiked_5.description"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "R": "minecraft:red_carpet",
+    "T": "minecraft:terracotta"
+  },
+  "pattern": [
+    " R ",
+    "T T",
+    " T "
+  ],
+  "result": {
+    "id": "meridian_decor:wine_jar",
+    "count": 2
+  }
+}

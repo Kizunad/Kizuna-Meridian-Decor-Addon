@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=south": {
+      "model": "meridian_decor:block/paper_lantern"
+    },
+    "facing=west": {
+      "model": "meridian_decor:block/paper_lantern",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "meridian_decor:block/paper_lantern",
+      "y": 180
+    },
+    "facing=east": {
+      "model": "meridian_decor:block/paper_lantern",
+      "y": 270
+    }
+  }
+}

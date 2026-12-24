@@ -1,0 +1,22 @@
+{
+  "parent": "meridian_decor:block/main_ridge_even",
+  "display": {
+    "gui": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        3.54,
+        1.02,
+        0
+      ],
+      "scale": [
+        0.625,
+        0.625,
+        0.625
+      ]
+    }
+  }
+}

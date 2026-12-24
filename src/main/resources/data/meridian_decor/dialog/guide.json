@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:dialog_list",
+  "title": {
+    "translate": "guide.meridian_decor.title"
+  },
+  "columns": 2,
+  "dialogs": [
+    "meridian_decor:guide/roof",
+    "meridian_decor:guide/carpentry",
+    "meridian_decor:guide/furnishing",
+    "meridian_decor:guide/arms",
+    "meridian_decor:guide/figures",
+    "meridian_decor:guide/steles",
+    "meridian_decor:guide/ritual",
+    "meridian_decor:guide/cloth",
+    "meridian_decor:guide/transport"
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "type": "minecraft:notice",
+  "title": {
+    "translate": "guide.meridian_decor.carpentry"
+  },
+  "body": [
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:bracket_set"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.bracket_set",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.bracket_set.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:bracket_set_corner"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.bracket_set_corner",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.bracket_set_corner.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:ice_crack_window"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.ice_crack_window",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.ice_crack_window.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:stepped_lattice_window"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.stepped_lattice_window",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.stepped_lattice_window.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:mullion_window"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.mullion_window",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.mullion_window.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:railing"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.railing",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.railing.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:railing_post"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.railing_post",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.railing_post.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:leaning_bench_rail"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.leaning_bench_rail",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.leaning_bench_rail.description"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

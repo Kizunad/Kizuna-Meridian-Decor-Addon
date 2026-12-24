@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "P": "#minecraft:planks",
+    "S": "minecraft:stick"
+  },
+  "pattern": [
+    "PSP",
+    "SPS",
+    "PSP"
+  ],
+  "result": {
+    "id": "meridian_decor:stepped_lattice_window",
+    "count": 4
+  }
+}

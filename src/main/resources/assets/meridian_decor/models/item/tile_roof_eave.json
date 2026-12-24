@@ -1,0 +1,22 @@
+{
+  "parent": "meridian_decor:block/tile_roof_eave",
+  "display": {
+    "gui": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        -0.0,
+        0.26,
+        0
+      ],
+      "scale": [
+        0.575,
+        0.575,
+        0.575
+      ]
+    }
+  }
+}

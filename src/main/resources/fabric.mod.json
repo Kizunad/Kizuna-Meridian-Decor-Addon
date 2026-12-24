@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "meridian_decor",
+  "version": "${version}",
+  "name": "经脉 - 摆设与构件",
+  "contact": {
+    "homepage": "https://github.com/Kizunad/Kizuna-Meridian-Decor-Addon",
+    "sources": "https://github.com/Kizunad/Kizuna-Meridian-Decor-Addon",
+    "issues": "https://github.com/Kizunad/Kizuna-Meridian-Decor-Addon/issues"
+  },
+  "description": "Tiled roofs, bracket sets, lattice windows, railings, furniture and other blocks for building.\n筒瓦、斗拱、花窗、栏杆、桌椅和各色摆设，盖房子用。",
+  "authors": [
+    "Kizunad"
+  ],
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "icon": "assets/meridian_decor/icon.png",
+  "environment": "*",
+  "depends": {
+    "java": ">=25",
+    "minecraft": "26.2",
+    "fabricloader": ">=0.20.1",
+    "fabric-api": "*"
+  },
+  "entrypoints": {
+    "main": [
+      "dev.kizuna.meridian.decor.DecorMod"
+    ],
+    "client": [
+      "dev.kizuna.meridian.decor.client.DecorClient"
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "P": "#minecraft:planks",
+    "S": "minecraft:stick"
+  },
+  "pattern": [
+    "PPP",
+    " S ",
+    "PSP"
+  ],
+  "result": {
+    "id": "meridian_decor:bracket_set",
+    "count": 2
+  }
+}

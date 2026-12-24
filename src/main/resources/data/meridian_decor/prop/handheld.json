@@ -1,0 +1,95 @@
+{
+ "pipa": {
+  "material": "WOOD",
+  "parts": [
+   [
+    0,
+    0,
+    0
+   ]
+  ],
+  "outline": [
+   [
+    [
+     0.0,
+     0.0,
+     4.5,
+     16.0,
+     3.5,
+     11.5
+    ]
+   ]
+  ],
+  "collision": [
+   []
+  ],
+  "heads": false,
+  "sound": "",
+  "pitch": 1.0,
+  "icon": true,
+  "light": 0,
+  "handheld": true
+ },
+ "paper_lantern": {
+  "material": "WOOD",
+  "parts": [
+   [
+    0,
+    0,
+    0
+   ]
+  ],
+  "outline": [
+   [
+    [
+     3.5,
+     0.0,
+     5.0,
+     11.5,
+     9.0,
+     11.5
+    ]
+   ]
+  ],
+  "collision": [
+   []
+  ],
+  "heads": false,
+  "sound": "",
+  "pitch": 1.0,
+  "icon": true,
+  "light": 14,
+  "handheld": true
+ },
+ "rope_coil": {
+  "material": "CLOTH",
+  "parts": [
+   [
+    0,
+    0,
+    0
+   ]
+  ],
+  "outline": [
+   [
+    [
+     3.0,
+     0.0,
+     4.0,
+     13.0,
+     3.0,
+     12.0
+    ]
+   ]
+  ],
+  "collision": [
+   []
+  ],
+  "heads": false,
+  "sound": "",
+  "pitch": 1.0,
+  "icon": true,
+  "light": 0,
+  "handheld": true
+ }
+}

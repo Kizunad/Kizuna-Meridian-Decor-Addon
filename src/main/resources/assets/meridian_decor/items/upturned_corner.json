@@ -1,0 +1,19 @@
+{
+  "model": {
+    "type": "minecraft:composite",
+    "models": [
+      {
+        "type": "minecraft:model",
+        "model": "meridian_decor:item/upturned_corner"
+      },
+      {
+        "type": "minecraft:model",
+        "model": "meridian_decor:item/upturned_corner_2"
+      },
+      {
+        "type": "minecraft:model",
+        "model": "meridian_decor:item/upturned_corner_3"
+      }
+    ]
+  }
+}

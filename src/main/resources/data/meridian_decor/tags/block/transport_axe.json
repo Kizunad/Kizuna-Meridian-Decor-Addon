@@ -1,0 +1,21 @@
+{
+ "values": [
+  "meridian_decor:escort_cart",
+  "meridian_decor:prison_cart",
+  "meridian_decor:ox_cart",
+  "meridian_decor:wheelbarrow",
+  "meridian_decor:carriage",
+  "meridian_decor:sedan_chair",
+  "meridian_decor:sedan_small",
+  "meridian_decor:litter",
+  "meridian_decor:awning_boat",
+  "meridian_decor:ferry",
+  "meridian_decor:fishing_boat",
+  "meridian_decor:raft",
+  "meridian_decor:pleasure_boat",
+  "meridian_decor:bed_crossbow",
+  "meridian_decor:stone_thrower",
+  "meridian_decor:siege_ladder",
+  "meridian_decor:battering_ram"
+ ]
+}

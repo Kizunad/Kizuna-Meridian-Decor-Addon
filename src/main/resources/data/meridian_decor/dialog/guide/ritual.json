@@ -1,0 +1,350 @@
+{
+  "type": "minecraft:notice",
+  "title": {
+    "translate": "guide.meridian_decor.ritual"
+  },
+  "body": [
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:bronze_bell_frame"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.bronze_bell_frame",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.bronze_bell_frame.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:bronze_bell_sunken"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.bronze_bell_sunken",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.bronze_bell_sunken.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:drum_on_stand"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.drum_on_stand",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.drum_on_stand.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:bronze_bell_hung"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.bronze_bell_hung",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.bronze_bell_hung.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:bell_striker"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.bell_striker",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.bell_striker.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:stone_drum_gong"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.stone_drum_gong",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.stone_drum_gong.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:stone_drum_shang"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.stone_drum_shang",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.stone_drum_shang.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:stone_drum_jue"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.stone_drum_jue",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.stone_drum_jue.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:stone_drum_zhi"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.stone_drum_zhi",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.stone_drum_zhi.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:stone_drum_yu"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.stone_drum_yu",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.stone_drum_yu.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:incense_burner_stone"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.incense_burner_stone",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.incense_burner_stone.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:incense_burner_large"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.incense_burner_large",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.incense_burner_large.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:bronze_bell_giant"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.bronze_bell_giant",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.bronze_bell_giant.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:drum_giant"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.drum_giant",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.drum_giant.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:armillary_sphere"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.armillary_sphere",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.armillary_sphere.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:gnomon_scale"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.gnomon_scale",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.gnomon_scale.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:sundial_stone"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.sundial_stone",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.sundial_stone.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:prayer_flag_pole"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.prayer_flag_pole",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.prayer_flag_pole.description"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

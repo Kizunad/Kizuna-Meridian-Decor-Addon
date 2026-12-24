@@ -1,0 +1,156 @@
+{
+ "multipart": [
+  {
+   "when": {
+    "facing": "north"
+   },
+   "apply": {
+    "model": "meridian_decor:block/clay_kneeling_archer"
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "head": "left"
+   },
+   "apply": {
+    "model": "meridian_decor:block/clay_head_left__clay_kneeling_archer"
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "head": "right"
+   },
+   "apply": {
+    "model": "meridian_decor:block/clay_head_right__clay_kneeling_archer"
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "head": "crown"
+   },
+   "apply": {
+    "model": "meridian_decor:block/clay_head_crown__clay_kneeling_archer"
+   }
+  },
+  {
+   "when": {
+    "facing": "east"
+   },
+   "apply": {
+    "model": "meridian_decor:block/clay_kneeling_archer",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "head": "left"
+   },
+   "apply": {
+    "model": "meridian_decor:block/clay_head_left__clay_kneeling_archer",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "head": "right"
+   },
+   "apply": {
+    "model": "meridian_decor:block/clay_head_right__clay_kneeling_archer",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "head": "crown"
+   },
+   "apply": {
+    "model": "meridian_decor:block/clay_head_crown__clay_kneeling_archer",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "south"
+   },
+   "apply": {
+    "model": "meridian_decor:block/clay_kneeling_archer",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "head": "left"
+   },
+   "apply": {
+    "model": "meridian_decor:block/clay_head_left__clay_kneeling_archer",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "head": "right"
+   },
+   "apply": {
+    "model": "meridian_decor:block/clay_head_right__clay_kneeling_archer",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "head": "crown"
+   },
+   "apply": {
+    "model": "meridian_decor:block/clay_head_crown__clay_kneeling_archer",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "west"
+   },
+   "apply": {
+    "model": "meridian_decor:block/clay_kneeling_archer",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "head": "left"
+   },
+   "apply": {
+    "model": "meridian_decor:block/clay_head_left__clay_kneeling_archer",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "head": "right"
+   },
+   "apply": {
+    "model": "meridian_decor:block/clay_head_right__clay_kneeling_archer",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "head": "crown"
+   },
+   "apply": {
+    "model": "meridian_decor:block/clay_head_crown__clay_kneeling_archer",
+    "y": 270
+   }
+  }
+ ]
+}

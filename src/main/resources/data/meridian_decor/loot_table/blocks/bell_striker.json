@@ -1,0 +1,20 @@
+{
+ "type": "minecraft:block",
+ "pools": [
+  {
+   "rolls": 1.0,
+   "conditions": [
+    {
+     "condition": "minecraft:survives_explosion"
+    }
+   ],
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "meridian_decor:bell_striker"
+    }
+   ]
+  }
+ ],
+ "random_sequence": "meridian_decor:blocks/bell_striker"
+}

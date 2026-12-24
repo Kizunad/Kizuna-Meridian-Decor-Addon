@@ -1,0 +1,22 @@
+{
+  "parent": "meridian_decor:block/tile_roof_slope",
+  "display": {
+    "gui": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        0.4,
+        0.29,
+        0
+      ],
+      "scale": [
+        0.573,
+        0.573,
+        0.573
+      ]
+    }
+  }
+}

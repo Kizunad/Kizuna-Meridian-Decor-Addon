@@ -1,0 +1,22 @@
+{
+  "values": [
+    "meridian_decor:bracket_set",
+    "meridian_decor:bracket_set_corner",
+    "meridian_decor:eight_immortals_table",
+    "meridian_decor:ice_crack_window",
+    "meridian_decor:leaning_bench_rail",
+    "meridian_decor:long_bench",
+    "meridian_decor:mullion_window",
+    "meridian_decor:official_hat_chair",
+    "meridian_decor:railing",
+    "meridian_decor:railing_post",
+    "meridian_decor:round_back_chair",
+    "meridian_decor:square_stool",
+    "meridian_decor:stepped_lattice_window",
+    "meridian_decor:weapon_rack",
+    "meridian_decor:weapon_rack_filled",
+    "meridian_decor:wooden_dummy",
+    "#meridian_decor:prop_axe",
+    "#meridian_decor:transport_axe"
+  ]
+}

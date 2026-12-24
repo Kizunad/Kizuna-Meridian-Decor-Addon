@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": "minecraft:iron_axe",
+    "I": "minecraft:iron_sword",
+    "W": "meridian_decor:weapon_rack"
+  },
+  "pattern": [
+    "IA",
+    "W "
+  ],
+  "result": {
+    "id": "meridian_decor:weapon_rack_filled",
+    "count": 1
+  }
+}

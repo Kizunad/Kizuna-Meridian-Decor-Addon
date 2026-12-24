@@ -1,0 +1,22 @@
+{
+  "parent": "meridian_decor:block/wooden_dummy",
+  "display": {
+    "gui": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        -0.58,
+        -2.35,
+        0
+      ],
+      "scale": [
+        0.439,
+        0.439,
+        0.439
+      ]
+    }
+  }
+}

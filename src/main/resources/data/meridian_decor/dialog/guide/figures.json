@@ -1,0 +1,502 @@
+{
+  "type": "minecraft:notice",
+  "title": {
+    "translate": "guide.meridian_decor.figures"
+  },
+  "body": [
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:clay_archer"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.clay_archer",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.clay_archer.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:clay_kneeling_archer"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.clay_kneeling_archer",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.clay_kneeling_archer.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:clay_halberdier"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.clay_halberdier",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.clay_halberdier.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:clay_general"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.clay_general",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.clay_general.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:clay_archer_far"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.clay_archer_far",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.clay_archer_far.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:clay_kneeling_archer_far"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.clay_kneeling_archer_far",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.clay_kneeling_archer_far.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:clay_halberdier_far"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.clay_halberdier_far",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.clay_halberdier_far.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:clay_half_buried"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.clay_half_buried",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.clay_half_buried.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:clay_fallen"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.clay_fallen",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.clay_fallen.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:clay_horse"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.clay_horse",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.clay_horse.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:stone_guardian"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.stone_guardian",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.stone_guardian.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:stone_guardian_broken"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.stone_guardian_broken",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.stone_guardian_broken.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:clay_chariot"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.clay_chariot",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.clay_chariot.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:idol_earth_god"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.idol_earth_god",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.idol_earth_god.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:idol_mountain_god"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.idol_mountain_god",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.idol_mountain_god.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:idol_sea_goddess"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.idol_sea_goddess",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.idol_sea_goddess.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:stone_lion"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.stone_lion",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.stone_lion.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:stone_lion_cub"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.stone_lion_cub",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.stone_lion_cub.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:stone_lion_large"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.stone_lion_large",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.stone_lion_large.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:stone_lion_large_cub"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.stone_lion_large_cub",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.stone_lion_large_cub.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:buddha_seated"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.buddha_seated",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.buddha_seated.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:buddha_seated_small"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.buddha_seated_small",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.buddha_seated_small.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:arhat_dragon"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.arhat_dragon",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.arhat_dragon.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:arhat_tiger"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.arhat_tiger",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.arhat_tiger.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:arhat_brow"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.arhat_brow",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.arhat_brow.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:arhat_laugh"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.arhat_laugh",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.arhat_laugh.description"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

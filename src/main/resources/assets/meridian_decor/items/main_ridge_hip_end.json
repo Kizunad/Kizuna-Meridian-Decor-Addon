@@ -1,0 +1,15 @@
+{
+  "model": {
+    "type": "minecraft:composite",
+    "models": [
+      {
+        "type": "minecraft:model",
+        "model": "meridian_decor:item/main_ridge_hip_end"
+      },
+      {
+        "type": "minecraft:model",
+        "model": "meridian_decor:item/main_ridge_hip_end_2"
+      }
+    ]
+  }
+}

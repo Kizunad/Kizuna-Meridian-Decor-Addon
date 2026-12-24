@@ -1,0 +1,6 @@
+{
+ "parent": "minecraft:item/generated",
+ "textures": {
+  "layer0": "meridian_decor:item/stone_lion_large"
+ }
+}

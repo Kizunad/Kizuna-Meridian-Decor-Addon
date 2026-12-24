@@ -1,0 +1,22 @@
+{
+  "parent": "meridian_decor:block/official_hat_chair",
+  "display": {
+    "gui": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        0.47,
+        -1.52,
+        0
+      ],
+      "scale": [
+        0.549,
+        0.549,
+        0.549
+      ]
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "meridian_decor:block/leaning_bench_rail"
+    },
+    "facing=east": {
+      "model": "meridian_decor:block/leaning_bench_rail",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "meridian_decor:block/leaning_bench_rail",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "meridian_decor:block/leaning_bench_rail",
+      "y": 270
+    }
+  }
+}

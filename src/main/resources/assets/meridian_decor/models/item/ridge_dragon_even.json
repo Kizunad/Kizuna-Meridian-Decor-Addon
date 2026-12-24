@@ -1,0 +1,22 @@
+{
+  "parent": "meridian_decor:block/ridge_dragon_even",
+  "display": {
+    "gui": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        2.72,
+        -2.07,
+        0
+      ],
+      "scale": [
+        0.47,
+        0.47,
+        0.47
+      ]
+    }
+  }
+}

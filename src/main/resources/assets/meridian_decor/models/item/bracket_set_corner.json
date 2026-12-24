@@ -1,0 +1,22 @@
+{
+  "parent": "meridian_decor:block/bracket_set_corner",
+  "display": {
+    "gui": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        -3.71,
+        -1.12,
+        0
+      ],
+      "scale": [
+        0.558,
+        0.558,
+        0.558
+      ]
+    }
+  }
+}

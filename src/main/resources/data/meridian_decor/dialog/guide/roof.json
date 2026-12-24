@@ -1,0 +1,312 @@
+{
+  "type": "minecraft:notice",
+  "title": {
+    "translate": "guide.meridian_decor.roof"
+  },
+  "body": [
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:tile_roof_slope"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.tile_roof_slope",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.tile_roof_slope.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:tile_roof_hip"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.tile_roof_hip",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.tile_roof_hip.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:tile_roof_valley"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.tile_roof_valley",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.tile_roof_valley.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:tile_roof_eave"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.tile_roof_eave",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.tile_roof_eave.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:wall_ridge"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.wall_ridge",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.wall_ridge.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:main_ridge"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.main_ridge",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.main_ridge.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:main_ridge_even"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.main_ridge_even",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.main_ridge_even.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:main_ridge_end"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.main_ridge_end",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.main_ridge_end.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:sloping_ridge"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.sloping_ridge",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.sloping_ridge.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:upturned_eave"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.upturned_eave",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.upturned_eave.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:upturned_corner"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.upturned_corner",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.upturned_corner.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:ridge_beast"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.ridge_beast",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.ridge_beast.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:sloping_ridge_beasts"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.sloping_ridge_beasts",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.sloping_ridge_beasts.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:ridge_dragon"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.ridge_dragon",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.ridge_dragon.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:ridge_dragon_even"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.ridge_dragon_even",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.ridge_dragon_even.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:main_ridge_hip_end"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.main_ridge_hip_end",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.main_ridge_hip_end.description"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "meridian_decor:block/wine_jar_sealed"
+    },
+    "facing=east": {
+      "model": "meridian_decor:block/wine_jar_sealed",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "meridian_decor:block/wine_jar_sealed",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "meridian_decor:block/wine_jar_sealed",
+      "y": 270
+    }
+  }
+}

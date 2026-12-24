@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "meridian_decor:block/round_back_chair"
+    },
+    "facing=east": {
+      "model": "meridian_decor:block/round_back_chair",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "meridian_decor:block/round_back_chair",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "meridian_decor:block/round_back_chair",
+      "y": 270
+    }
+  }
+}

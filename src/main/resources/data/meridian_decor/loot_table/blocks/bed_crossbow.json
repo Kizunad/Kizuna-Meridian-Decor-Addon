@@ -1,0 +1,1 @@
+{"type":"minecraft:block","pools":[{"rolls":1.0,"conditions":[{"condition":"minecraft:survives_explosion"}],"entries":[{"type":"minecraft:item","name":"meridian_decor:bed_crossbow"}]}],"random_sequence":"meridian_decor:blocks/bed_crossbow"}

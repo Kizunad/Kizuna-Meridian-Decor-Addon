@@ -1,0 +1,293 @@
+{
+  "type": "minecraft:notice",
+  "title": {
+    "translate": "guide.meridian_decor.cloth"
+  },
+  "body": [
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:cloth_bolt_hanging_indigo"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.cloth_bolt_hanging_indigo",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.cloth_bolt_hanging_indigo.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:cloth_bolt_hanging_slate"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.cloth_bolt_hanging_slate",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.cloth_bolt_hanging_slate.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:cloth_bolt_hanging_madder"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.cloth_bolt_hanging_madder",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.cloth_bolt_hanging_madder.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:cloth_bolt_hanging_rose"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.cloth_bolt_hanging_rose",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.cloth_bolt_hanging_rose.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:cloth_bolt_hanging_gardenia"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.cloth_bolt_hanging_gardenia",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.cloth_bolt_hanging_gardenia.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:cloth_bolt_hanging_plain"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.cloth_bolt_hanging_plain",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.cloth_bolt_hanging_plain.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:cloth_awning_sag_cream"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.cloth_awning_sag_cream",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.cloth_awning_sag_cream.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:cloth_awning_sag_ochre"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.cloth_awning_sag_ochre",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.cloth_awning_sag_ochre.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:cloth_awning_sag_slate"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.cloth_awning_sag_slate",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.cloth_awning_sag_slate.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:cloth_awning_lean_cream"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.cloth_awning_lean_cream",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.cloth_awning_lean_cream.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:cloth_awning_lean_ochre"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.cloth_awning_lean_ochre",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.cloth_awning_lean_ochre.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:cloth_awning_lean_slate"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.cloth_awning_lean_slate",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.cloth_awning_lean_slate.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:cloth_awning_gable_cream"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.cloth_awning_gable_cream",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.cloth_awning_gable_cream.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:cloth_awning_gable_ochre"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.cloth_awning_gable_ochre",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.cloth_awning_gable_ochre.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:cloth_awning_gable_slate"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.cloth_awning_gable_slate",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.cloth_awning_gable_slate.description"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

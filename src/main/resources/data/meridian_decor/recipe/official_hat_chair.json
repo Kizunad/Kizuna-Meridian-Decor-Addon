@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": "#minecraft:planks",
+    "S": "minecraft:stick"
+  },
+  "pattern": [
+    " P ",
+    "PPP",
+    "S S"
+  ],
+  "result": {
+    "id": "meridian_decor:official_hat_chair",
+    "count": 1
+  }
+}

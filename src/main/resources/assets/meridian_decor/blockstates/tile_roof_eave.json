@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "meridian_decor:block/tile_roof_eave"
+    },
+    "facing=east": {
+      "model": "meridian_decor:block/tile_roof_eave",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "meridian_decor:block/tile_roof_eave",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "meridian_decor:block/tile_roof_eave",
+      "y": 270
+    }
+  }
+}

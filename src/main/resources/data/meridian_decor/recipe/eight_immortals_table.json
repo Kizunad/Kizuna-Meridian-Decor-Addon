@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": "#minecraft:planks",
+    "S": "minecraft:stick"
+  },
+  "pattern": [
+    "PPP",
+    "SPS",
+    "S S"
+  ],
+  "result": {
+    "id": "meridian_decor:eight_immortals_table",
+    "count": 1
+  }
+}

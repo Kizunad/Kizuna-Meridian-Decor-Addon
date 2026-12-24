@@ -1,0 +1,22 @@
+{
+  "values": [
+    "meridian_decor:main_ridge",
+    "meridian_decor:main_ridge_end",
+    "meridian_decor:main_ridge_even",
+    "meridian_decor:main_ridge_hip_end",
+    "meridian_decor:ridge_beast",
+    "meridian_decor:ridge_dragon",
+    "meridian_decor:ridge_dragon_even",
+    "meridian_decor:sloping_ridge",
+    "meridian_decor:sloping_ridge_beasts",
+    "meridian_decor:tile_roof_eave",
+    "meridian_decor:tile_roof_hip",
+    "meridian_decor:tile_roof_slope",
+    "meridian_decor:tile_roof_valley",
+    "meridian_decor:upturned_corner",
+    "meridian_decor:upturned_eave",
+    "meridian_decor:wall_ridge",
+    "#meridian_decor:npc_a_pickaxe",
+    "#meridian_decor:prop_pickaxe"
+  ]
+}

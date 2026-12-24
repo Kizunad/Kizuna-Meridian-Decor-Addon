@@ -1,0 +1,22 @@
+{
+  "parent": "meridian_decor:block/weapon_rack_filled",
+  "display": {
+    "gui": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        -0.0,
+        -2.19,
+        0
+      ],
+      "scale": [
+        0.452,
+        0.452,
+        0.452
+      ]
+    }
+  }
+}

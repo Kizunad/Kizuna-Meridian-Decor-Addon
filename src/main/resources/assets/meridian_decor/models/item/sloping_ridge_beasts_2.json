@@ -1,0 +1,22 @@
+{
+  "parent": "meridian_decor:block/sloping_ridge_beasts_right_2",
+  "display": {
+    "gui": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        -0.22,
+        -0.81,
+        0
+      ],
+      "scale": [
+        0.492,
+        0.492,
+        0.492
+      ]
+    }
+  }
+}

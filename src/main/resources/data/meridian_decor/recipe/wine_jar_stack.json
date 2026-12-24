@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "J": "meridian_decor:wine_jar_sealed",
+    "P": "#minecraft:planks"
+  },
+  "pattern": [
+    " J ",
+    "JPJ"
+  ],
+  "result": {
+    "id": "meridian_decor:wine_jar_stack",
+    "count": 1
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": "minecraft:clay_ball",
+    "T": "minecraft:terracotta"
+  },
+  "pattern": [
+    " C ",
+    "T T",
+    " T "
+  ],
+  "result": {
+    "id": "meridian_decor:wine_jar_sealed",
+    "count": 2
+  }
+}

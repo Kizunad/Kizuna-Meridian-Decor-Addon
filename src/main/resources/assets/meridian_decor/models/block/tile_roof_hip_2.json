@@ -1,0 +1,1 @@
+{"parent": "minecraft:block/block", "textures": {"particle": "meridian_decor:block/roof_underlay", "under": "meridian_decor:block/roof_underlay"}, "elements": [{"from": [0, 0.01, 0], "to": [16, 0.01, 16], "faces": {"up": {"uv": [0, 0, 16, 16], "texture": "#under"}}}]}

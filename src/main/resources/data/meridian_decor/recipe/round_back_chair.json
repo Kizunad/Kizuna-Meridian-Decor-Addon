@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": "#minecraft:planks",
+    "S": "minecraft:stick"
+  },
+  "pattern": [
+    "SPS",
+    "PPP",
+    "S S"
+  ],
+  "result": {
+    "id": "meridian_decor:round_back_chair",
+    "count": 1
+  }
+}

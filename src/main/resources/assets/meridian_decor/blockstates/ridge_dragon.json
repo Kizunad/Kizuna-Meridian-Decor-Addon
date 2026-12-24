@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "meridian_decor:block/ridge_dragon"
+    },
+    "facing=east": {
+      "model": "meridian_decor:block/ridge_dragon",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "meridian_decor:block/ridge_dragon",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "meridian_decor:block/ridge_dragon",
+      "y": 270
+    }
+  }
+}

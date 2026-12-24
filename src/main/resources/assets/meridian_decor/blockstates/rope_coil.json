@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=south": {
+      "model": "meridian_decor:block/rope_coil"
+    },
+    "facing=west": {
+      "model": "meridian_decor:block/rope_coil",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "meridian_decor:block/rope_coil",
+      "y": 180
+    },
+    "facing=east": {
+      "model": "meridian_decor:block/rope_coil",
+      "y": 270
+    }
+  }
+}

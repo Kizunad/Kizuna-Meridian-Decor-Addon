@@ -1,0 +1,274 @@
+{
+  "type": "minecraft:notice",
+  "title": {
+    "translate": "guide.meridian_decor.steles"
+  },
+  "body": [
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:turtle_stele"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.turtle_stele",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.turtle_stele.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:stele_twin"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.stele_twin",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.stele_twin.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:stele_leaning"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.stele_leaning",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.stele_leaning.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:stele_broken"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.stele_broken",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.stele_broken.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:stele_fallen"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.stele_fallen",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.stele_fallen.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:stele_square"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.stele_square",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.stele_square.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:boundary_stone"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.boundary_stone",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.boundary_stone.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:grave_board"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.grave_board",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.grave_board.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:grave_board_cross"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.grave_board_cross",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.grave_board_cross.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:grave_board_split"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.grave_board_split",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.grave_board_split.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:coffin_hanging"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.coffin_hanging",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.coffin_hanging.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:coffin_black"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.coffin_black",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.coffin_black.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:coffin_plain"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.coffin_plain",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.coffin_plain.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:coffin_unfinished"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.coffin_unfinished",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.coffin_unfinished.description"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

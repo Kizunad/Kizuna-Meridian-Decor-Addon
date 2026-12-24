@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "P": "#minecraft:planks",
+    "S": "minecraft:stick"
+  },
+  "pattern": [
+    "SS ",
+    "PPP",
+    "S S"
+  ],
+  "result": {
+    "id": "meridian_decor:leaning_bench_rail",
+    "count": 2
+  }
+}

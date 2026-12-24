@@ -1,0 +1,22 @@
+{
+  "parent": "meridian_decor:block/upturned_eave_right_2",
+  "display": {
+    "gui": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        -1.31,
+        -0.2,
+        0
+      ],
+      "scale": [
+        0.487,
+        0.487,
+        0.487
+      ]
+    }
+  }
+}

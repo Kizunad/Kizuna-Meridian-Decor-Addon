@@ -1,0 +1,274 @@
+{
+  "type": "minecraft:notice",
+  "title": {
+    "translate": "guide.meridian_decor.transport"
+  },
+  "body": [
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:escort_cart"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.escort_cart",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.escort_cart.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:prison_cart"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.prison_cart",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.prison_cart.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:ox_cart"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.ox_cart",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.ox_cart.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:wheelbarrow"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.wheelbarrow",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.wheelbarrow.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:carriage"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.carriage",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.carriage.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:sedan_chair"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.sedan_chair",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.sedan_chair.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:sedan_small"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.sedan_small",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.sedan_small.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:litter"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.litter",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.litter.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:awning_boat"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.awning_boat",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.awning_boat.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:ferry"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.ferry",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.ferry.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:pleasure_boat"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.pleasure_boat",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.pleasure_boat.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:stone_thrower"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.stone_thrower",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.stone_thrower.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:siege_ladder"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.siege_ladder",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.siege_ladder.description"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:battering_ram"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.battering_ram",
+          "extra": [
+            {
+              "text": "  "
+            },
+            {
+              "translate": "block.meridian_decor.battering_ram.description"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

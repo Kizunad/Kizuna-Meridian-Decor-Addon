@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "meridian_decor:block/bracket_set_corner"
+    },
+    "facing=east": {
+      "model": "meridian_decor:block/bracket_set_corner",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "meridian_decor:block/bracket_set_corner",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "meridian_decor:block/bracket_set_corner",
+      "y": 270
+    }
+  }
+}
