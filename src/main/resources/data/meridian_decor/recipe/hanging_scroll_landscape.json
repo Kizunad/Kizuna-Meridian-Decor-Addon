@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "D": "minecraft:black_dye",
+    "g": "minecraft:green_dye",
+    "h": "meridian_decor:hanging_scroll_blank"
+  },
+  "pattern": [
+    "Dg",
+    "h "
+  ],
+  "result": {
+    "id": "meridian_decor:hanging_scroll_landscape",
+    "count": 1
+  }
+}

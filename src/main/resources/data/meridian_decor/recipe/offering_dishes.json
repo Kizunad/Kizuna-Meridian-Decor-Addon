@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": "minecraft:apple",
+    "V": "minecraft:clay_ball",
+    "a": "minecraft:bread"
+  },
+  "pattern": [
+    "AaA",
+    "VVV"
+  ],
+  "result": {
+    "id": "meridian_decor:offering_dishes",
+    "count": 1
+  }
+}

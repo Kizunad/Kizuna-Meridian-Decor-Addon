@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "N": "minecraft:iron_nugget",
+    "S": "minecraft:stick",
+    "W": "minecraft:white_wool"
+  },
+  "pattern": [
+    "W",
+    "N",
+    "S"
+  ],
+  "result": {
+    "id": "meridian_decor:torch",
+    "count": 1
+  }
+}

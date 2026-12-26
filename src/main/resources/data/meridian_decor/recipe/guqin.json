@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": "#minecraft:planks",
+    "T": "minecraft:string"
+  },
+  "pattern": [
+    "PPP",
+    "TTT"
+  ],
+  "result": {
+    "id": "meridian_decor:guqin",
+    "count": 1
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "facing": "north",
+        "part": "foot"
+      },
+      "apply": {
+        "model": "meridian_decor:block/canopy_bed",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "part": "foot"
+      },
+      "apply": {
+        "model": "meridian_decor:block/canopy_bed"
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "part": "foot"
+      },
+      "apply": {
+        "model": "meridian_decor:block/canopy_bed",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "part": "foot"
+      },
+      "apply": {
+        "model": "meridian_decor:block/canopy_bed",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "part": "foot"
+      },
+      "apply": {
+        "model": "meridian_decor:block/canopy_bed_2",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "part": "foot"
+      },
+      "apply": {
+        "model": "meridian_decor:block/canopy_bed_2"
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "part": "foot"
+      },
+      "apply": {
+        "model": "meridian_decor:block/canopy_bed_2",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "part": "foot"
+      },
+      "apply": {
+        "model": "meridian_decor:block/canopy_bed_2",
+        "y": 180
+      }
+    }
+  ]
+}

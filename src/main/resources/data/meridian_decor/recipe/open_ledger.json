@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "O": "minecraft:paper",
+    "T": "minecraft:string",
+    "b": "minecraft:blue_dye"
+  },
+  "pattern": [
+    "OO",
+    "bT"
+  ],
+  "result": {
+    "id": "meridian_decor:open_ledger",
+    "count": 1
+  }
+}

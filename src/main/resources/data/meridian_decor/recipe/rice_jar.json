@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": "#minecraft:planks",
+    "V": "minecraft:clay_ball"
+  },
+  "pattern": [
+    " P ",
+    "V V",
+    "VVV"
+  ],
+  "result": {
+    "id": "meridian_decor:rice_jar",
+    "count": 1
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "T": "minecraft:string",
+    "W": "minecraft:white_wool"
+  },
+  "pattern": [
+    "TW"
+  ],
+  "result": {
+    "id": "meridian_decor:wiping_cloth",
+    "count": 2
+  }
+}

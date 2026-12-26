@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "D": "minecraft:black_dye",
+    "K": "minecraft:stone",
+    "Z": "minecraft:white_dye"
+  },
+  "pattern": [
+    "DZ",
+    "KK"
+  ],
+  "result": {
+    "id": "meridian_decor:chess_table",
+    "count": 1
+  }
+}

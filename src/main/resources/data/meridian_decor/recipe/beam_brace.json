@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "G": "minecraft:gold_nugget",
+    "P": "#minecraft:planks"
+  },
+  "pattern": [
+    "PPG",
+    "PG ",
+    "G  "
+  ],
+  "result": {
+    "id": "meridian_decor:beam_brace",
+    "count": 4
+  }
+}

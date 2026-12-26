@@ -1,0 +1,34 @@
+{
+  "variants": {
+    "facing=north,lit=true": {
+      "model": "meridian_decor:block/candle_stand"
+    },
+    "facing=east,lit=true": {
+      "model": "meridian_decor:block/candle_stand",
+      "y": 90
+    },
+    "facing=south,lit=true": {
+      "model": "meridian_decor:block/candle_stand",
+      "y": 180
+    },
+    "facing=west,lit=true": {
+      "model": "meridian_decor:block/candle_stand",
+      "y": 270
+    },
+    "facing=north,lit=false": {
+      "model": "meridian_decor:block/candle_stand_out"
+    },
+    "facing=east,lit=false": {
+      "model": "meridian_decor:block/candle_stand_out",
+      "y": 90
+    },
+    "facing=south,lit=false": {
+      "model": "meridian_decor:block/candle_stand_out",
+      "y": 180
+    },
+    "facing=west,lit=false": {
+      "model": "meridian_decor:block/candle_stand_out",
+      "y": 270
+    }
+  }
+}

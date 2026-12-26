@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "O": "minecraft:paper",
+    "P": "#minecraft:planks",
+    "S": "minecraft:stick"
+  },
+  "pattern": [
+    "OSO",
+    "SPS",
+    "PPP"
+  ],
+  "result": {
+    "id": "meridian_decor:lattice_door",
+    "count": 3
+  }
+}

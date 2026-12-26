@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "meridian_decor:block/terrace_spout"
+    },
+    "facing=east": {
+      "model": "meridian_decor:block/terrace_spout",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "meridian_decor:block/terrace_spout",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "meridian_decor:block/terrace_spout",
+      "y": 270
+    }
+  }
+}

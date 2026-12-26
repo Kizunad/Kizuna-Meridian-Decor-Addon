@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "C": "minecraft:candle",
+    "O": "minecraft:paper",
+    "S": "minecraft:stick"
+  },
+  "pattern": [
+    "SSS",
+    "OCO",
+    "SSS"
+  ],
+  "result": {
+    "id": "meridian_decor:paper_window",
+    "count": 2
+  }
+}

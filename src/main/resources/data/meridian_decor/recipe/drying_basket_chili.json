@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": "minecraft:bamboo",
+    "r": "minecraft:red_dye"
+  },
+  "pattern": [
+    "rrr",
+    "BBB"
+  ],
+  "result": {
+    "id": "meridian_decor:drying_basket_chili",
+    "count": 1
+  }
+}

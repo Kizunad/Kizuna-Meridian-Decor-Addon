@@ -1,0 +1,127 @@
+{
+  "straw_broom": {
+    "material": "WOOD",
+    "parts": [
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "outline": [
+      [
+        [
+          0.0,
+          0.0,
+          1.5,
+          16.0,
+          3.0,
+          14.5
+        ]
+      ]
+    ],
+    "collision": [
+      []
+    ],
+    "heads": false,
+    "sound": "",
+    "pitch": 1.0,
+    "icon": true,
+    "light": 0,
+    "handheld": true
+  },
+  "dishcloth": {
+    "material": "CLOTH",
+    "parts": [
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "outline": [
+      [
+        [
+          5.0,
+          0.0,
+          4.5,
+          11.0,
+          1.0,
+          11.5
+        ]
+      ]
+    ],
+    "collision": [
+      []
+    ],
+    "heads": false,
+    "sound": "",
+    "pitch": 1.0,
+    "icon": true,
+    "light": 0,
+    "handheld": true
+  },
+  "clay_cup": {
+    "material": "CERAMIC",
+    "parts": [
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "outline": [
+      [
+        [
+          6.5,
+          0.0,
+          6.5,
+          9.5,
+          3.0,
+          9.5
+        ]
+      ]
+    ],
+    "collision": [
+      []
+    ],
+    "heads": false,
+    "sound": "",
+    "pitch": 1.0,
+    "icon": true,
+    "light": 0,
+    "handheld": true
+  },
+  "grinding_block": {
+    "material": "STONE",
+    "parts": [
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "outline": [
+      [
+        [
+          5.0,
+          0.0,
+          6.0,
+          11.0,
+          6.0,
+          10.0
+        ]
+      ]
+    ],
+    "collision": [
+      []
+    ],
+    "heads": false,
+    "sound": "",
+    "pitch": 1.0,
+    "icon": true,
+    "light": 0,
+    "handheld": true,
+    "replica": true
+  }
+}

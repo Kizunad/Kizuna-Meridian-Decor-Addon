@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "O": "minecraft:paper",
+    "S": "minecraft:stick",
+    "T": "minecraft:string"
+  },
+  "pattern": [
+    "S",
+    "O",
+    "T"
+  ],
+  "result": {
+    "id": "meridian_decor:scroll",
+    "count": 1
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "parent": "meridian_decor:block/canopy_bed_2",
+  "display": {
+    "gui": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        1.84,
+        -1.39,
+        0.0
+      ],
+      "scale": [
+        0.339,
+        0.339,
+        0.339
+      ]
+    }
+  }
+}

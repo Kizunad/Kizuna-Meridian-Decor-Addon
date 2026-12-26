@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "S": "minecraft:stick",
+    "o": "minecraft:orange_wool"
+  },
+  "pattern": [
+    "oo ",
+    "ooo",
+    "S S"
+  ],
+  "result": {
+    "id": "meridian_decor:cloth_awning_lean_ochre",
+    "count": 1
+  }
+}

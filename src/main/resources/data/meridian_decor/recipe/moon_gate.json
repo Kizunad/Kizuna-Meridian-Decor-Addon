@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "D": "minecraft:deepslate_tiles",
+    "Q": "minecraft:white_concrete"
+  },
+  "pattern": [
+    "QDQ",
+    "D D",
+    "QDQ"
+  ],
+  "result": {
+    "id": "meridian_decor:moon_gate",
+    "count": 1
+  }
+}

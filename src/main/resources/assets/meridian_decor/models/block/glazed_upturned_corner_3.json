@@ -1,0 +1,13 @@
+{
+  "parent": "meridian_decor:block/upturned_corner_3",
+  "textures": {
+    "particle": "meridian_decor:block/glazed_roof_2",
+    "p2": "meridian_decor:block/glazed_roof_2",
+    "p7": "meridian_decor:block/glazed_roof_7",
+    "p9": "meridian_decor:block/glazed_roof_9",
+    "p10": "meridian_decor:block/glazed_roof_10",
+    "p11": "meridian_decor:block/glazed_roof_11",
+    "p14": "meridian_decor:block/glazed_roof_14",
+    "p15": "meridian_decor:block/glazed_roof_15"
+  }
+}

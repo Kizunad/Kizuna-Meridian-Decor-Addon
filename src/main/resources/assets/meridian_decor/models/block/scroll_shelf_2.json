@@ -1,0 +1,78 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "meridian_decor:block/shelf_1",
+    "p1": "meridian_decor:block/shelf_1",
+    "p5": "meridian_decor:block/shelf_5"
+  },
+  "elements": [
+    {
+      "from": [
+        10.35,
+        22.35,
+        3.2
+      ],
+      "to": [
+        11.25,
+        23.25,
+        4.0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            15.5,
+            1.0,
+            16.0,
+            1.5
+          ],
+          "texture": "#p5"
+        },
+        "south": {
+          "uv": [
+            15.5,
+            1.0,
+            16.0,
+            1.5
+          ],
+          "texture": "#p5"
+        },
+        "west": {
+          "uv": [
+            15.5,
+            14.5,
+            16.0,
+            15.0
+          ],
+          "texture": "#p1"
+        },
+        "east": {
+          "uv": [
+            15.5,
+            14.5,
+            16.0,
+            15.0
+          ],
+          "texture": "#p1"
+        },
+        "up": {
+          "uv": [
+            15.5,
+            1.0,
+            16.0,
+            1.5
+          ],
+          "texture": "#p5"
+        },
+        "down": {
+          "uv": [
+            15.5,
+            1.0,
+            16.0,
+            1.5
+          ],
+          "texture": "#p5"
+        }
+      }
+    }
+  ]
+}

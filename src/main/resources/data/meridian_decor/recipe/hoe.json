@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "N": "minecraft:iron_nugget",
+    "S": "minecraft:stick"
+  },
+  "pattern": [
+    "NN",
+    " S",
+    " S"
+  ],
+  "result": {
+    "id": "meridian_decor:hoe",
+    "count": 1
+  }
+}

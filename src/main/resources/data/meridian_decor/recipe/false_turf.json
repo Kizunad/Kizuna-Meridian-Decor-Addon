@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "S": "minecraft:stick",
+    "d": "minecraft:dirt",
+    "t": "minecraft:short_grass"
+  },
+  "pattern": [
+    "ttt",
+    "dSd",
+    "SSS"
+  ],
+  "result": {
+    "id": "meridian_decor:false_turf",
+    "count": 4
+  }
+}

@@ -23,15 +23,20 @@ import net.minecraft.world.phys.shapes.CollisionContext;
 import net.minecraft.world.phys.shapes.Shapes;
 import net.minecraft.world.phys.shapes.VoxelShape;
 
-/** 栏杆望柱：不分朝向，哪边挨着栏杆就往哪边接。 */
+/** 栏杆望柱：不分朝向，哪边挨着同一种栏杆就往哪边接。 */
 public final class RailingPostBlock extends Block implements SimpleWaterloggedBlock {
     public static final BooleanProperty WATERLOGGED = DecorBlock.WATERLOGGED;
     private static final Map<Direction, VoxelShape> ARMS = Shapes.rotateHorizontal(Block.box(6.4, 0, 0, 9.6, 16, 6));
     private static final Map<Direction, VoxelShape> TALL_ARMS =
             Shapes.rotateHorizontal(Block.box(6.4, 0, 0, 9.6, 24, 6));
 
-    public RailingPostBlock(Properties properties) {
+    private final DecorKind kind;
+    private final DecorKind railing;
+
+    public RailingPostBlock(DecorKind kind, Properties properties) {
         super(properties);
+        this.kind = kind;
+        this.railing = kind == DecorKind.STONE_RAILING_POST ? DecorKind.STONE_RAILING : DecorKind.RAILING;
         var state = stateDefinition.any().setValue(WATERLOGGED, false);
         for (var side : Direction.Plane.HORIZONTAL) {
             state = state.setValue(arm(side), false);
@@ -60,9 +65,9 @@ public final class RailingPostBlock extends Block implements SimpleWaterloggedBl
         return state;
     }
 
-    private static boolean joins(BlockState neighbor, Direction side) {
-        return neighbor.getBlock() instanceof RailingPostBlock
-                || neighbor.getBlock() instanceof DecorBlock block && block.kind() == DecorKind.RAILING
+    private boolean joins(BlockState neighbor, Direction side) {
+        return neighbor.is(this)
+                || neighbor.getBlock() instanceof DecorBlock block && block.kind() == railing
                 && neighbor.getValue(DecorBlock.FACING).getAxis() != side.getAxis();
     }
 
@@ -100,13 +105,13 @@ public final class RailingPostBlock extends Block implements SimpleWaterloggedBl
 
     @Override
     protected VoxelShape getShape(BlockState state, BlockGetter level, BlockPos pos, CollisionContext context) {
-        return joined(state, DecorKind.RAILING_POST.outline, ARMS);
+        return joined(state, kind.outline, ARMS);
     }
 
     @Override
     protected VoxelShape getCollisionShape(BlockState state, BlockGetter level, BlockPos pos,
             CollisionContext context) {
-        return joined(state, DecorKind.RAILING_POST.collision, TALL_ARMS);
+        return joined(state, kind.collision, TALL_ARMS);
     }
 
     private static VoxelShape joined(BlockState state, VoxelShape post, Map<Direction, VoxelShape> arms) {

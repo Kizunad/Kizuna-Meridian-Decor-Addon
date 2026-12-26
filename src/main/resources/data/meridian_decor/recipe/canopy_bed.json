@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "2": "#minecraft:beds",
+    "P": "#minecraft:planks",
+    "S": "minecraft:stick",
+    "W": "minecraft:red_wool"
+  },
+  "pattern": [
+    "PPP",
+    "S2S",
+    "PWP"
+  ],
+  "result": {
+    "id": "meridian_decor:canopy_bed",
+    "count": 1
+  }
+}

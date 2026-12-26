@@ -47,7 +47,7 @@ public final class EvenRidgeDragonBlock extends DecorBlock {
         var right = facing.getOpposite();
         var ridge = context.getLevel().getBlockState(context.getClickedPos().relative(facing.getClockWise()));
         boolean onRight;
-        if (ridge.is(DecorMod.block(DecorKind.MAIN_RIDGE_EVEN))
+        if (ridge.getBlock() instanceof DecorBlock block && block.kind().base == DecorKind.MAIN_RIDGE_EVEN
                 && ridge.getValue(FACING).getAxis() == facing.getAxis()) {
             onRight = ridge.getValue(FACING).getOpposite() == right;
         } else {

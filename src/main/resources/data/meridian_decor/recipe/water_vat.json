@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "M": "minecraft:water_bucket",
+    "V": "minecraft:clay_ball"
+  },
+  "pattern": [
+    "VMV",
+    "VVV"
+  ],
+  "result": {
+    "id": "meridian_decor:water_vat",
+    "count": 1
+  }
+}

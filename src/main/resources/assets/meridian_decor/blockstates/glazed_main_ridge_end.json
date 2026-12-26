@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "meridian_decor:block/glazed_main_ridge_end"
+    },
+    "facing=east": {
+      "model": "meridian_decor:block/glazed_main_ridge_end",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "meridian_decor:block/glazed_main_ridge_end",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "meridian_decor:block/glazed_main_ridge_end",
+      "y": 270
+    }
+  }
+}

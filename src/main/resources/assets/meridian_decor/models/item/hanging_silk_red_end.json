@@ -1,0 +1,22 @@
+{
+  "parent": "meridian_decor:block/hanging_silk_red_end",
+  "display": {
+    "gui": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        -0.04,
+        -0.08,
+        0.0
+      ],
+      "scale": [
+        0.625,
+        0.625,
+        0.625
+      ]
+    }
+  }
+}

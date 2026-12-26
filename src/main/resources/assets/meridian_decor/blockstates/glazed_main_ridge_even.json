@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "meridian_decor:block/glazed_main_ridge_even"
+    },
+    "facing=east": {
+      "model": "meridian_decor:block/glazed_main_ridge_even",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "meridian_decor:block/glazed_main_ridge_even",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "meridian_decor:block/glazed_main_ridge_even",
+      "y": 270
+    }
+  }
+}

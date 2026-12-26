@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": "minecraft:bamboo",
+    "E": "minecraft:wheat",
+    "S": "minecraft:stick"
+  },
+  "pattern": [
+    "BBB",
+    "SES",
+    "BBB"
+  ],
+  "result": {
+    "id": "meridian_decor:herb_rack",
+    "count": 1
+  }
+}

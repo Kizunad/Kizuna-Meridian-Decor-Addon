@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=south": {
+      "model": "meridian_decor:block/straw_broom"
+    },
+    "facing=west": {
+      "model": "meridian_decor:block/straw_broom",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "meridian_decor:block/straw_broom",
+      "y": 180
+    },
+    "facing=east": {
+      "model": "meridian_decor:block/straw_broom",
+      "y": 270
+    }
+  }
+}

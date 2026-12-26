@@ -411,6 +411,6 @@
   "heads": false,
   "sound": "",
   "pitch": 1.0,
-  "icon": true
+  "icon": true, "seat": [9.4, 10.6]
  }
 }

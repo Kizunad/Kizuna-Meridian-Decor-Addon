@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=south": {
+      "model": "meridian_decor:block/clay_cup"
+    },
+    "facing=west": {
+      "model": "meridian_decor:block/clay_cup",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "meridian_decor:block/clay_cup",
+      "y": 180
+    },
+    "facing=east": {
+      "model": "meridian_decor:block/clay_cup",
+      "y": 270
+    }
+  }
+}

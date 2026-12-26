@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "E": "minecraft:wheat",
+    "T": "minecraft:string"
+  },
+  "pattern": [
+    " T ",
+    "TET",
+    "TTT"
+  ],
+  "result": {
+    "id": "meridian_decor:hemp_sack",
+    "count": 1
+  }
+}

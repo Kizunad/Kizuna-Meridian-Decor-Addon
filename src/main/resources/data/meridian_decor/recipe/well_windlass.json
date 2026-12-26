@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "L": "#minecraft:logs",
+    "S": "minecraft:stick",
+    "T": "minecraft:string",
+    "k": "minecraft:cobblestone"
+  },
+  "pattern": [
+    "STS",
+    "SLS",
+    "k k"
+  ],
+  "result": {
+    "id": "meridian_decor:well_windlass",
+    "count": 1
+  }
+}

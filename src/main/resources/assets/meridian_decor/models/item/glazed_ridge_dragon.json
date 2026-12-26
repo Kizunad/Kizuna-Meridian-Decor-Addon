@@ -1,0 +1,22 @@
+{
+  "parent": "meridian_decor:block/glazed_ridge_dragon",
+  "display": {
+    "gui": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        0.07,
+        2.51,
+        0
+      ],
+      "scale": [
+        0.47,
+        0.47,
+        0.47
+      ]
+    }
+  }
+}

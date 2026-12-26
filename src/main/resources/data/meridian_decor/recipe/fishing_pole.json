@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": "minecraft:bamboo",
+    "T": "minecraft:string"
+  },
+  "pattern": [
+    "  B",
+    " BT",
+    "B T"
+  ],
+  "result": {
+    "id": "meridian_decor:fishing_pole",
+    "count": 1
+  }
+}

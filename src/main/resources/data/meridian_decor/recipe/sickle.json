@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "N": "minecraft:iron_nugget",
+    "S": "minecraft:stick"
+  },
+  "pattern": [
+    "NN",
+    "S "
+  ],
+  "result": {
+    "id": "meridian_decor:sickle",
+    "count": 1
+  }
+}

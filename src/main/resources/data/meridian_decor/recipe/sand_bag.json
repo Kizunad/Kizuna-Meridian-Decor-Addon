@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": "#minecraft:sand",
+    "T": "minecraft:string",
+    "U": "minecraft:leather"
+  },
+  "pattern": [
+    "T",
+    "U",
+    "A"
+  ],
+  "result": {
+    "id": "meridian_decor:sand_bag",
+    "count": 1
+  }
+}

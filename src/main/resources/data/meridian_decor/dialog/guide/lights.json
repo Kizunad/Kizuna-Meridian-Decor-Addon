@@ -1,0 +1,88 @@
+{
+  "type": "minecraft:notice",
+  "title": {
+    "translate": "guide.meridian_decor.lights"
+  },
+  "body": [
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:candle_stand"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.candle_stand",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.candle_stand.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:oil_lamp"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.oil_lamp",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.oil_lamp.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:stone_lamp"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.stone_lamp",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.stone_lamp.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:ever_burning_lamp"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.ever_burning_lamp",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.ever_burning_lamp.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "R": "minecraft:red_wool",
+    "S": "minecraft:stick"
+  },
+  "pattern": [
+    "S",
+    "R",
+    "R"
+  ],
+  "result": {
+    "id": "meridian_decor:cloth_bolt_hanging_madder",
+    "count": 1
+  }
+}

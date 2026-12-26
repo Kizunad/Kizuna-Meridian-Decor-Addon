@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "L": "#minecraft:logs",
+    "S": "minecraft:stick"
+  },
+  "pattern": [
+    "SSS",
+    "LLL",
+    "SSS"
+  ],
+  "result": {
+    "id": "meridian_decor:barricade_spiked_5",
+    "count": 1
+  }
+}

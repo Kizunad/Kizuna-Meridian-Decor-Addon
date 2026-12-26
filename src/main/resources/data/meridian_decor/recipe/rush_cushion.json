@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "E": "minecraft:wheat",
+    "T": "minecraft:string"
+  },
+  "pattern": [
+    "EE",
+    "TT"
+  ],
+  "result": {
+    "id": "meridian_decor:rush_cushion",
+    "count": 2
+  }
+}

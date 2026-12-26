@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "G": "minecraft:gold_nugget",
+    "P": "#minecraft:planks",
+    "R": "minecraft:red_dye",
+    "X": "minecraft:chest"
+  },
+  "pattern": [
+    "PRP",
+    "PXP",
+    "PGP"
+  ],
+  "result": {
+    "id": "meridian_decor:merit_box",
+    "count": 1
+  }
+}

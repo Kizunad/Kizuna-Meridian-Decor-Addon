@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "O": "minecraft:paper",
+    "S": "minecraft:stick",
+    "Y": "minecraft:hay_block"
+  },
+  "pattern": [
+    "O",
+    "Y",
+    "S"
+  ],
+  "result": {
+    "id": "meridian_decor:archery_target",
+    "count": 1
+  }
+}

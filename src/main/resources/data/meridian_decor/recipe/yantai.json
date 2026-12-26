@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "D": "minecraft:black_dye",
+    "K": "minecraft:stone"
+  },
+  "pattern": [
+    "D",
+    "K"
+  ],
+  "result": {
+    "id": "meridian_decor:yantai",
+    "count": 1
+  }
+}

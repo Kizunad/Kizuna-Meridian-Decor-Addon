@@ -1,12 +1,17 @@
 package dev.kizuna.meridian.decor.clienttest;
 
 import dev.kizuna.meridian.decor.prop.PropBlock;
+import dev.kizuna.meridian.decor.prop.PropSpec;
 import dev.kizuna.meridian.decor.prop.Props;
 import java.io.IOException;
 import java.io.UncheckedIOException;
 import java.nio.file.Files;
 import java.nio.file.Path;
+import java.util.ArrayList;
+import java.util.Arrays;
 import java.util.Locale;
+import java.util.Set;
+import java.util.stream.Collectors;
 import net.fabricmc.fabric.api.client.gametest.v1.FabricClientGameTest;
 import net.fabricmc.fabric.api.client.gametest.v1.context.ClientGameTestContext;
 import net.fabricmc.fabric.api.client.gametest.v1.context.TestServerContext;
@@ -30,6 +35,8 @@ public final class PropScenes implements FabricClientGameTest {
     private static final Path FRAMES = Path.of("..", "decor-frames");
     private static final String[] SAMPLES =
             System.getProperty("meridian_decor.props", "turtle_stele,clay_archer,barricade_spiked_3").split(",");
+    private static final Set<String> STILLS = Arrays.stream(System.getProperty("decor.stills", "").split(","))
+            .filter(id -> !id.isEmpty()).collect(Collectors.toSet());
     private static final int WIDTH = 1280;
     private static final int HEIGHT = 720;
     private static final int GAP = 16;
@@ -39,9 +46,13 @@ public final class PropScenes implements FabricClientGameTest {
     private static final int YARD = 40;
     private static final int MESHED = 8;
     private static final double EYE = 1.62;
+    private static final int BEAM = 3;
 
     @Override
     public void runTest(ClientGameTestContext context) {
+        if (ClientFrames.skipped("props")) {
+            return;
+        }
         try (var world = context.worldBuilder().create()) {
             world.getConnection().waitForChunksRender();
             var host = world.getServer();
@@ -61,11 +72,16 @@ public final class PropScenes implements FabricClientGameTest {
             context.runOnClient(client -> client.gui.setScreen(null));
             context.runOnClient(ClientFrames::hideHud);
             Files.createDirectories(FRAMES);
-            for (int i = 0; i < SAMPLES.length; i++) {
+            // 点了名就只补这几件的静图，样板三件不重拍。
+            for (int i = 0; STILLS.isEmpty() && i < SAMPLES.length; i++) {
                 show(context, host, origin.offset(GAP * i, 0, 0), Props.block(SAMPLES[i]));
             }
+            // 生存模式会从半空掉到地上，镜头就低了。
+            mode(host, GameType.SPECTATOR);
             for (var block : Props.all()) {
-                still(context, host, origin.offset(0, 0, YARD), block);
+                if (STILLS.isEmpty() || STILLS.contains(block.spec().id())) {
+                    still(context, host, origin.offset(0, 0, YARD), block);
+                }
             }
             Files.writeString(Path.of("..", "decor-props-results.txt"), "success=true\n");
         } catch (IOException failure) {
@@ -120,10 +136,21 @@ public final class PropScenes implements FabricClientGameTest {
         leave(host);
     }
 
-    /** 每件整件摆上，从正面斜上方拍一张，再拆掉。 */
+    /** 每件整件摆上，从正面斜上方拍一张，再拆掉；贴墙的背后砌一面墙，挂着的头顶架一根梁。 */
     private static void still(ClientGameTestContext context, TestServerContext host, BlockPos at, PropBlock block) {
-        int lowest = block.spec().parts().stream().mapToInt(BlockPos::getY).min().orElseThrow();
-        var pos = at.above(-lowest);
+        var heights = block.spec().parts().stream().mapToInt(BlockPos::getY).summaryStatistics();
+        boolean hung = block.spec().mount() == PropSpec.Mount.HANG;
+        var pos = at.above(hung ? BEAM - 1 - heights.getMax() : -heights.getMin());
+        var frame = new ArrayList<BlockPos>();
+        if (hung) {
+            BlockPos.betweenClosed(at.offset(-2, BEAM, 0), at.offset(2, BEAM, 0)).forEach(cell -> frame.add(cell.immutable()));
+            for (int y = 0; y < BEAM; y++) {
+                frame.add(at.offset(-2, y, 0));
+                frame.add(at.offset(2, y, 0));
+            }
+        } else if (block.spec().mount() == PropSpec.Mount.WALL) {
+            BlockPos.betweenClosed(at.offset(-2, 0, 1), at.offset(2, BEAM - 1, 1)).forEach(cell -> frame.add(cell.immutable()));
+        }
         var state = block.defaultBlockState();
         var bounds = bounds(block, pos);
         var middle = bounds.getCenter();
@@ -131,15 +158,18 @@ public final class PropScenes implements FabricClientGameTest {
         look(host, middle.add(.6 * back, .45 * back - EYE, -back), middle);
         host.runOnServer(server -> {
             var level = server.overworld();
+            frame.forEach(cell -> level.setBlock(cell, Blocks.STRIPPED_SPRUCE_LOG.defaultBlockState(), Block.UPDATE_ALL));
             level.setBlock(pos, state, Block.UPDATE_ALL);
             block.setPlacedBy(level, pos, state, null, ItemStack.EMPTY);
         });
-        stand(host, bounds);
+        stand(host, bounds.setMinY(at.getY()));
         context.waitTicks(MESHED);
         var path = FRAMES.resolve("still-" + block.spec().id() + ".png");
         context.runOnClient(client -> ClientFrames.capture(client, path, WIDTH, HEIGHT));
         // 不走拆除，免得碎屑飘进下一张。
-        host.runOnServer(server -> block.cells(pos, state).forEach(cell -> server.overworld().setBlock(cell,
+        var used = new ArrayList<>(block.cells(pos, state));
+        used.addAll(frame);
+        host.runOnServer(server -> used.forEach(cell -> server.overworld().setBlock(cell,
                 Blocks.AIR.defaultBlockState(), Block.UPDATE_CLIENTS | Block.UPDATE_KNOWN_SHAPE)));
         leave(host);
     }

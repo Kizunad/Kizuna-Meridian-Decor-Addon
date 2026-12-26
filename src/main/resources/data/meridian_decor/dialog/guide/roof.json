@@ -14,13 +14,14 @@
           "translate": "block.meridian_decor.tile_roof_slope",
           "extra": [
             {
-              "text": "  "
+              "text": "\n"
             },
             {
               "translate": "block.meridian_decor.tile_roof_slope.description"
             }
           ]
-        }
+        },
+        "width": 242
       }
     },
     {
@@ -33,13 +34,14 @@
           "translate": "block.meridian_decor.tile_roof_hip",
           "extra": [
             {
-              "text": "  "
+              "text": "\n"
             },
             {
               "translate": "block.meridian_decor.tile_roof_hip.description"
             }
           ]
-        }
+        },
+        "width": 242
       }
     },
     {
@@ -52,13 +54,14 @@
           "translate": "block.meridian_decor.tile_roof_valley",
           "extra": [
             {
-              "text": "  "
+              "text": "\n"
             },
             {
               "translate": "block.meridian_decor.tile_roof_valley.description"
             }
           ]
-        }
+        },
+        "width": 242
       }
     },
     {
@@ -71,13 +74,14 @@
           "translate": "block.meridian_decor.tile_roof_eave",
           "extra": [
             {
-              "text": "  "
+              "text": "\n"
             },
             {
               "translate": "block.meridian_decor.tile_roof_eave.description"
             }
           ]
-        }
+        },
+        "width": 242
       }
     },
     {
@@ -90,13 +94,14 @@
           "translate": "block.meridian_decor.wall_ridge",
           "extra": [
             {
-              "text": "  "
+              "text": "\n"
             },
             {
               "translate": "block.meridian_decor.wall_ridge.description"
             }
           ]
-        }
+        },
+        "width": 242
       }
     },
     {
@@ -109,13 +114,14 @@
           "translate": "block.meridian_decor.main_ridge",
           "extra": [
             {
-              "text": "  "
+              "text": "\n"
             },
             {
               "translate": "block.meridian_decor.main_ridge.description"
             }
           ]
-        }
+        },
+        "width": 242
       }
     },
     {
@@ -128,13 +134,14 @@
           "translate": "block.meridian_decor.main_ridge_even",
           "extra": [
             {
-              "text": "  "
+              "text": "\n"
             },
             {
               "translate": "block.meridian_decor.main_ridge_even.description"
             }
           ]
-        }
+        },
+        "width": 242
       }
     },
     {
@@ -147,13 +154,14 @@
           "translate": "block.meridian_decor.main_ridge_end",
           "extra": [
             {
-              "text": "  "
+              "text": "\n"
             },
             {
               "translate": "block.meridian_decor.main_ridge_end.description"
             }
           ]
-        }
+        },
+        "width": 242
       }
     },
     {
@@ -166,13 +174,14 @@
           "translate": "block.meridian_decor.sloping_ridge",
           "extra": [
             {
-              "text": "  "
+              "text": "\n"
             },
             {
               "translate": "block.meridian_decor.sloping_ridge.description"
             }
           ]
-        }
+        },
+        "width": 242
       }
     },
     {
@@ -185,13 +194,14 @@
           "translate": "block.meridian_decor.upturned_eave",
           "extra": [
             {
-              "text": "  "
+              "text": "\n"
             },
             {
               "translate": "block.meridian_decor.upturned_eave.description"
             }
           ]
-        }
+        },
+        "width": 242
       }
     },
     {
@@ -204,13 +214,14 @@
           "translate": "block.meridian_decor.upturned_corner",
           "extra": [
             {
-              "text": "  "
+              "text": "\n"
             },
             {
               "translate": "block.meridian_decor.upturned_corner.description"
             }
           ]
-        }
+        },
+        "width": 242
       }
     },
     {
@@ -223,13 +234,14 @@
           "translate": "block.meridian_decor.ridge_beast",
           "extra": [
             {
-              "text": "  "
+              "text": "\n"
             },
             {
               "translate": "block.meridian_decor.ridge_beast.description"
             }
           ]
-        }
+        },
+        "width": 242
       }
     },
     {
@@ -242,13 +254,14 @@
           "translate": "block.meridian_decor.sloping_ridge_beasts",
           "extra": [
             {
-              "text": "  "
+              "text": "\n"
             },
             {
               "translate": "block.meridian_decor.sloping_ridge_beasts.description"
             }
           ]
-        }
+        },
+        "width": 242
       }
     },
     {
@@ -261,13 +274,14 @@
           "translate": "block.meridian_decor.ridge_dragon",
           "extra": [
             {
-              "text": "  "
+              "text": "\n"
             },
             {
               "translate": "block.meridian_decor.ridge_dragon.description"
             }
           ]
-        }
+        },
+        "width": 242
       }
     },
     {
@@ -280,13 +294,14 @@
           "translate": "block.meridian_decor.ridge_dragon_even",
           "extra": [
             {
-              "text": "  "
+              "text": "\n"
             },
             {
               "translate": "block.meridian_decor.ridge_dragon_even.description"
             }
           ]
-        }
+        },
+        "width": 242
       }
     },
     {
@@ -299,13 +314,334 @@
           "translate": "block.meridian_decor.main_ridge_hip_end",
           "extra": [
             {
-              "text": "  "
+              "text": "\n"
             },
             {
               "translate": "block.meridian_decor.main_ridge_hip_end.description"
             }
           ]
-        }
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:glazed_tile_roof_slope"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.glazed_tile_roof_slope",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.glazed_tile_roof_slope.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:glazed_tile_roof_hip"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.glazed_tile_roof_hip",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.glazed_tile_roof_hip.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:glazed_tile_roof_valley"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.glazed_tile_roof_valley",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.glazed_tile_roof_valley.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:glazed_tile_roof_eave"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.glazed_tile_roof_eave",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.glazed_tile_roof_eave.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:glazed_wall_ridge"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.glazed_wall_ridge",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.glazed_wall_ridge.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:glazed_main_ridge"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.glazed_main_ridge",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.glazed_main_ridge.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:glazed_main_ridge_even"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.glazed_main_ridge_even",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.glazed_main_ridge_even.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:glazed_main_ridge_end"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.glazed_main_ridge_end",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.glazed_main_ridge_end.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:glazed_main_ridge_hip_end"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.glazed_main_ridge_hip_end",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.glazed_main_ridge_hip_end.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:glazed_sloping_ridge"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.glazed_sloping_ridge",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.glazed_sloping_ridge.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:glazed_sloping_ridge_beasts"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.glazed_sloping_ridge_beasts",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.glazed_sloping_ridge_beasts.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:glazed_upturned_eave"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.glazed_upturned_eave",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.glazed_upturned_eave.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:glazed_upturned_corner"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.glazed_upturned_corner",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.glazed_upturned_corner.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:glazed_ridge_beast"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.glazed_ridge_beast",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.glazed_ridge_beast.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:glazed_ridge_dragon"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.glazed_ridge_dragon",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.glazed_ridge_dragon.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:glazed_ridge_dragon_even"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.glazed_ridge_dragon_even",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.glazed_ridge_dragon_even.description"
+            }
+          ]
+        },
+        "width": 242
       }
     }
   ]

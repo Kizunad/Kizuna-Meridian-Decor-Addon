@@ -1,0 +1,34 @@
+{
+  "variants": {
+    "facing=north,end=false": {
+      "model": "meridian_decor:block/hanging_silk_plain"
+    },
+    "facing=east,end=false": {
+      "model": "meridian_decor:block/hanging_silk_plain",
+      "y": 90
+    },
+    "facing=south,end=false": {
+      "model": "meridian_decor:block/hanging_silk_plain",
+      "y": 180
+    },
+    "facing=west,end=false": {
+      "model": "meridian_decor:block/hanging_silk_plain",
+      "y": 270
+    },
+    "facing=north,end=true": {
+      "model": "meridian_decor:block/hanging_silk_plain_end"
+    },
+    "facing=east,end=true": {
+      "model": "meridian_decor:block/hanging_silk_plain_end",
+      "y": 90
+    },
+    "facing=south,end=true": {
+      "model": "meridian_decor:block/hanging_silk_plain_end",
+      "y": 180
+    },
+    "facing=west,end=true": {
+      "model": "meridian_decor:block/hanging_silk_plain_end",
+      "y": 270
+    }
+  }
+}

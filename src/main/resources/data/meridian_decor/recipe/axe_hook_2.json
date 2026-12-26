@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "N": "minecraft:iron_nugget",
+    "T": "minecraft:string",
+    "X": "minecraft:iron_axe"
+  },
+  "pattern": [
+    "N",
+    "T",
+    "X"
+  ],
+  "result": {
+    "id": "meridian_decor:axe_hook_2",
+    "count": 1
+  }
+}

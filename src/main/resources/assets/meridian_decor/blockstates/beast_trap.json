@@ -1,0 +1,160 @@
+{
+ "multipart": [
+  {
+   "when": {
+    "facing": "north",
+    "jaws": "open"
+   },
+   "apply": {
+    "model": "meridian_decor:block/beast_trap"
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "jaws": "open"
+   },
+   "apply": {
+    "model": "meridian_decor:block/beast_trap_2"
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "jaws": "open"
+   },
+   "apply": {
+    "model": "meridian_decor:block/beast_trap",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "jaws": "open"
+   },
+   "apply": {
+    "model": "meridian_decor:block/beast_trap_2",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "jaws": "open"
+   },
+   "apply": {
+    "model": "meridian_decor:block/beast_trap",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "jaws": "open"
+   },
+   "apply": {
+    "model": "meridian_decor:block/beast_trap_2",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "jaws": "open"
+   },
+   "apply": {
+    "model": "meridian_decor:block/beast_trap",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "jaws": "open"
+   },
+   "apply": {
+    "model": "meridian_decor:block/beast_trap_2",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "jaws": "biting|shut"
+   },
+   "apply": {
+    "model": "meridian_decor:block/beast_trap_shut"
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "jaws": "biting|shut"
+   },
+   "apply": {
+    "model": "meridian_decor:block/beast_trap_shut_2"
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "jaws": "biting|shut"
+   },
+   "apply": {
+    "model": "meridian_decor:block/beast_trap_shut",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "jaws": "biting|shut"
+   },
+   "apply": {
+    "model": "meridian_decor:block/beast_trap_shut_2",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "jaws": "biting|shut"
+   },
+   "apply": {
+    "model": "meridian_decor:block/beast_trap_shut",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "jaws": "biting|shut"
+   },
+   "apply": {
+    "model": "meridian_decor:block/beast_trap_shut_2",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "jaws": "biting|shut"
+   },
+   "apply": {
+    "model": "meridian_decor:block/beast_trap_shut",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "jaws": "biting|shut"
+   },
+   "apply": {
+    "model": "meridian_decor:block/beast_trap_shut_2",
+    "y": 270
+   }
+  }
+ ]
+}

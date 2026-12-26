@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "D": "minecraft:black_dye",
+    "F": "minecraft:feather",
+    "O": "minecraft:paper"
+  },
+  "pattern": [
+    "FD",
+    "OO"
+  ],
+  "result": {
+    "id": "meridian_decor:writing_set",
+    "count": 1
+  }
+}

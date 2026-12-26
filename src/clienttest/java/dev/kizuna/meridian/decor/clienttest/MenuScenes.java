@@ -12,6 +12,7 @@ import net.fabricmc.fabric.api.client.gametest.v1.FabricClientGameTest;
 import net.fabricmc.fabric.api.client.gametest.v1.context.ClientGameTestContext;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.components.AbstractButton;
+import net.minecraft.client.gui.components.AbstractScrollArea;
 import net.minecraft.client.gui.components.events.ContainerEventHandler;
 import net.minecraft.client.gui.components.events.GuiEventListener;
 import net.minecraft.client.gui.screens.PauseScreen;
@@ -26,7 +27,7 @@ import net.minecraft.server.dialog.DialogListDialog;
 import net.minecraft.world.level.GameType;
 import org.lwjgl.glfw.GLFW;
 
-/** 创造页从头翻到尾，再从暂停菜单点进图鉴，每一类开一页。 */
+/** 创造页从头翻到尾，再从暂停菜单点进图鉴，每一类开头、末尾各拍一屏。 */
 public final class MenuScenes implements FabricClientGameTest {
     private static final Path FRAMES = Path.of("..", "decor-frames");
     private static final int WIDTH = 1280;
@@ -36,12 +37,17 @@ public final class MenuScenes implements FabricClientGameTest {
 
     @Override
     public void runTest(ClientGameTestContext context) {
+        if (ClientFrames.skipped("menu")) {
+            return;
+        }
         try (var world = context.worldBuilder().create()) {
             var host = world.getServer();
             Files.createDirectories(FRAMES);
             host.runOnServer(server -> server.getPlayerList().getPlayers().getFirst().setGameMode(GameType.CREATIVE));
             context.waitFor(client -> client.player.getAbilities().instabuild);
             context.runOnClient(MenuScenes::openTab);
+            // 鼠标停在正中会弹出说明框，挡住两行图标。
+            context.getInput().setCursorPos(0, 0);
             for (int i = 0; i < SCROLLS; i++) {
                 float at = i / (SCROLLS - 1F);
                 context.runOnClient(client -> ((CreativeModeInventoryScreen) client.gui.screen()).getMenu().scrollTo(at));
@@ -67,7 +73,12 @@ public final class MenuScenes implements FabricClientGameTest {
                 host.runOnServer(server -> server.getPlayerList().getPlayers().getFirst()
                         .openDialog(guide(server.registryAccess()).dialogs().get(page)));
                 context.waitFor(client -> client.gui.screen() != null);
+                context.getInput().setCursorPos(0, 0);
                 shoot(context, "menu-guide-" + page);
+                context.runOnClient(client -> widgets(client.gui.screen().children())
+                        .filter(AbstractScrollArea.class::isInstance).map(AbstractScrollArea.class::cast)
+                        .forEach(area -> area.setScrollAmount(area.maxScrollAmount())));
+                shoot(context, "menu-guide-" + page + "-end");
                 context.runOnClient(client -> client.gui.setScreen(null));
                 context.waitTick();
             }
@@ -98,19 +109,15 @@ public final class MenuScenes implements FabricClientGameTest {
     }
 
     private static void press(Minecraft client, Component label) {
-        buttons(client.gui.screen().children())
+        widgets(client.gui.screen().children()).filter(AbstractButton.class::isInstance).map(AbstractButton.class::cast)
                 .filter(button -> button.getMessage().getString().equals(label.getString())).findFirst()
                 .orElseThrow(() -> new AssertionError("菜单里没有按钮 " + label.getString()))
                 .onPress(new KeyEvent(GLFW.GLFW_KEY_ENTER, 0, 0));
     }
 
     /** 列表的按钮套在滚动容器里，要往下找。 */
-    private static Stream<AbstractButton> buttons(List<? extends GuiEventListener> widgets) {
-        return widgets.stream().flatMap(widget -> {
-            if (widget instanceof AbstractButton button) {
-                return Stream.of(button);
-            }
-            return widget instanceof ContainerEventHandler container ? buttons(container.children()) : Stream.empty();
-        });
+    private static Stream<GuiEventListener> widgets(List<? extends GuiEventListener> widgets) {
+        return widgets.stream().flatMap(widget -> Stream.concat(Stream.of(widget),
+                widget instanceof ContainerEventHandler container ? widgets(container.children()) : Stream.empty()));
     }
 }

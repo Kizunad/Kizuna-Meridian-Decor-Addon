@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "L": "#minecraft:logs",
+    "S": "minecraft:stick",
+    "f": "minecraft:flint"
+  },
+  "pattern": [
+    "S S",
+    "LfL"
+  ],
+  "result": {
+    "id": "meridian_decor:sharp_stakes",
+    "count": 2
+  }
+}

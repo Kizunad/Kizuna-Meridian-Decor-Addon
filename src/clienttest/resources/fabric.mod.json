@@ -7,10 +7,21 @@
     "fabric-client-gametest": [
       "dev.kizuna.meridian.decor.clienttest.PropScenes",
       "dev.kizuna.meridian.decor.clienttest.MenuScenes",
+      "dev.kizuna.meridian.decor.clienttest.HouseholdScenes",
+      "dev.kizuna.meridian.decor.clienttest.CourtScenes",
+      "dev.kizuna.meridian.decor.clienttest.SiteScenes",
+      "dev.kizuna.meridian.decor.clienttest.AcquireScenes",
+      "dev.kizuna.meridian.decor.clienttest.RelicScenes",
       "dev.kizuna.meridian.decor.clienttest.HeldPropScenes",
       "dev.kizuna.meridian.decor.clienttest.DecorScenes"
     ]
   },
+  "mixins": [
+    {
+      "config": "meridian_decor_clienttest.mixins.json",
+      "environment": "client"
+    }
+  ],
   "depends": {
     "meridian_decor": "*"
   }

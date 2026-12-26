@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": "minecraft:bamboo",
+    "T": "minecraft:string"
+  },
+  "pattern": [
+    "BBB",
+    "  T"
+  ],
+  "result": {
+    "id": "meridian_decor:dizi",
+    "count": 1
+  }
+}

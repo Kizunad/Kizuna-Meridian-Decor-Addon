@@ -10,14 +10,11 @@ import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.HorizontalDirectionalBlock;
 import net.minecraft.world.level.block.state.BlockState;
-import net.minecraft.world.phys.AABB;
 import net.minecraft.world.phys.BlockHitResult;
 import net.minecraft.world.phys.Vec3;
 
 /** 能坐的：空手或拿着东西右键坐下，潜行起身。长凳坐两个人。 */
 public final class SeatBlock extends DecorBlock {
-    private static final double SAME_PLACE = 0.2;
-
     public SeatBlock(DecorKind kind, Properties properties) {
         super(kind, properties);
     }
@@ -30,29 +27,10 @@ public final class SeatBlock extends DecorBlock {
     @Override
     protected InteractionResult useWithoutItem(BlockState state, Level level, BlockPos pos, Player player,
             BlockHitResult hit) {
-        if (player.isSecondaryUseActive() || player.isPassenger()) {
-            return InteractionResult.PASS;
-        }
-        var free = places(state, pos).stream().filter(place -> !taken(level, place))
-                .min(Comparator.comparingDouble(place -> place.distanceToSqr(hit.getLocation())));
-        if (free.isEmpty()) {
-            return InteractionResult.PASS;
-        }
-        if (!level.isClientSide()) {
-            var seat = new SeatEntity(DecorMod.SEAT, level);
-            seat.snapTo(free.get(), facing(state, pos, player).toYRot(), 0);
-            level.addFreshEntity(seat);
-            if (!player.startRiding(seat)) {
-                seat.discard();
-                return InteractionResult.PASS;
-            }
-        }
-        return InteractionResult.SUCCESS;
-    }
-
-    private static boolean taken(Level level, Vec3 place) {
-        return !level.getEntitiesOfClass(SeatEntity.class, AABB.ofSize(place, SAME_PLACE, SAME_PLACE, SAME_PLACE))
-                .isEmpty();
+        return places(state, pos).stream().filter(place -> !SeatEntity.taken(level, place))
+                .min(Comparator.comparingDouble(place -> place.distanceToSqr(hit.getLocation())))
+                .map(place -> SeatEntity.sit(level, player, place, facing(state, pos, player)))
+                .orElse(InteractionResult.PASS);
     }
 
     /** 坐面上的位置。 */

@@ -60,6 +60,9 @@ public class DecorBlock extends HorizontalDirectionalBlock implements SimpleWate
         var facing = switch (kind.turn) {
             case CORNER -> corner(context.getRotation());
             case ALONG -> end(context.getLevel(), context.getClickedPos(), look);
+            // 柱子在西：点着柱子的侧面放就贴着它，不然贴着人看的那边。
+            case BRACE -> (context.getClickedFace().getAxis().isHorizontal()
+                    ? context.getClickedFace().getOpposite() : look).getClockWise();
             // 美人靠在屋里放，坐面朝着人。
             case SEAT -> kind == DecorKind.LEANING_BENCH_RAIL ? look : look.getOpposite();
             default -> look.getOpposite();
@@ -104,7 +107,7 @@ public class DecorBlock extends HorizontalDirectionalBlock implements SimpleWate
             // 角在两个方向之间：翻东西换到隔壁的角，翻南北换到另一边的角。
             case CORNER -> (facing.getAxis() == Direction.Axis.Z) == (mirror == Mirror.FRONT_BACK)
                     ? facing.getClockWise() : facing.getCounterClockWise();
-            case ALONG -> mirror.mirror(facing.getClockWise()).getCounterClockWise();
+            case ALONG, BRACE -> mirror.mirror(facing.getClockWise()).getCounterClockWise();
             default -> mirror.mirror(facing);
         });
     }

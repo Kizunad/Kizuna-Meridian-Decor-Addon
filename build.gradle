@@ -76,6 +76,9 @@ loom {
             runDir providers.gradleProperty('clienttestRunDir').getOrElse('build/clienttest')
             vmArg '-Dfabric.client.gametest'
             vmArg '-Dfabric.client.gametest.modid=meridian_decor_clienttest'
+            vmArg "-Ddecor.scenes=${providers.gradleProperty('decorScenes').getOrElse('')}"
+            vmArg "-Ddecor.held=${providers.gradleProperty('decorHeld').getOrElse('')}"
+            vmArg "-Ddecor.stills=${providers.gradleProperty('decorStills').getOrElse('')}"
             programArgs '--width', '1280', '--height', '720'
         }
     }

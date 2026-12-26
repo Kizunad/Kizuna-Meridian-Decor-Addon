@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "L": "#minecraft:logs",
+    "T": "minecraft:string"
+  },
+  "pattern": [
+    "T",
+    "L",
+    "L"
+  ],
+  "result": {
+    "id": "meridian_decor:plum_stake",
+    "count": 3
+  }
+}

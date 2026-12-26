@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "meridian_decor:block/water_vat"
+    },
+    "facing=east": {
+      "model": "meridian_decor:block/water_vat",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "meridian_decor:block/water_vat",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "meridian_decor:block/water_vat",
+      "y": 270
+    }
+  }
+}

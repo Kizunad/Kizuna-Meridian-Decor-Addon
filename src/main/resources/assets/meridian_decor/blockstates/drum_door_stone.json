@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "meridian_decor:block/drum_door_stone"
+    },
+    "facing=east": {
+      "model": "meridian_decor:block/drum_door_stone",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "meridian_decor:block/drum_door_stone",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "meridian_decor:block/drum_door_stone",
+      "y": 270
+    }
+  }
+}

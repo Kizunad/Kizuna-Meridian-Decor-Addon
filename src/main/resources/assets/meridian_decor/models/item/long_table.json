@@ -1,0 +1,22 @@
+{
+  "parent": "meridian_decor:block/long_table",
+  "display": {
+    "gui": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        2.88,
+        1.07,
+        0.0
+      ],
+      "scale": [
+        0.51,
+        0.51,
+        0.51
+      ]
+    }
+  }
+}

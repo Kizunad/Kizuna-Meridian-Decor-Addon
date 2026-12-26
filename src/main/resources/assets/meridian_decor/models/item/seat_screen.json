@@ -1,0 +1,22 @@
+{
+  "parent": "meridian_decor:block/seat_screen",
+  "display": {
+    "gui": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        2.1,
+        -1.21,
+        0.0
+      ],
+      "scale": [
+        0.371,
+        0.371,
+        0.371
+      ]
+    }
+  }
+}

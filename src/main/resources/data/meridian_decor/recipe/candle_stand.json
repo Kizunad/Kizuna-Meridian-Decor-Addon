@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "C": "minecraft:candle",
+    "I": "minecraft:iron_ingot",
+    "N": "minecraft:iron_nugget"
+  },
+  "pattern": [
+    "CCC",
+    " N ",
+    " I "
+  ],
+  "result": {
+    "id": "meridian_decor:candle_stand",
+    "count": 1
+  }
+}

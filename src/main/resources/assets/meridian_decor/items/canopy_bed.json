@@ -1,0 +1,15 @@
+{
+  "model": {
+    "type": "minecraft:composite",
+    "models": [
+      {
+        "type": "minecraft:model",
+        "model": "meridian_decor:item/canopy_bed"
+      },
+      {
+        "type": "minecraft:model",
+        "model": "meridian_decor:item/canopy_bed_2"
+      }
+    ]
+  }
+}

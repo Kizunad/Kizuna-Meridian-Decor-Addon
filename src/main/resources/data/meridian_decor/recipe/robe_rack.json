@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "J": "minecraft:blue_wool",
+    "P": "#minecraft:planks",
+    "S": "minecraft:stick"
+  },
+  "pattern": [
+    "SSS",
+    "SJS",
+    "P P"
+  ],
+  "result": {
+    "id": "meridian_decor:robe_rack",
+    "count": 1
+  }
+}

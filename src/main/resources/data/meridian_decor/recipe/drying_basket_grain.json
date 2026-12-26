@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": "minecraft:bamboo",
+    "E": "minecraft:wheat"
+  },
+  "pattern": [
+    "EEE",
+    "BBB"
+  ],
+  "result": {
+    "id": "meridian_decor:drying_basket_grain",
+    "count": 1
+  }
+}

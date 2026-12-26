@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "h": "#minecraft:coals",
+    "k": "minecraft:cobblestone"
+  },
+  "pattern": [
+    "I I",
+    "khk"
+  ],
+  "result": {
+    "id": "meridian_decor:stove_wok",
+    "count": 1
+  }
+}

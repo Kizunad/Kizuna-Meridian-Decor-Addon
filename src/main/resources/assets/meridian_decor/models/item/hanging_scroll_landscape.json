@@ -1,0 +1,22 @@
+{
+  "parent": "meridian_decor:block/hanging_scroll_landscape",
+  "display": {
+    "gui": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        2.41,
+        -4.06,
+        0.0
+      ],
+      "scale": [
+        0.469,
+        0.469,
+        0.469
+      ]
+    }
+  }
+}

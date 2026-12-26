@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=south": {
+      "model": "meridian_decor:block/fish_basket"
+    },
+    "facing=west": {
+      "model": "meridian_decor:block/fish_basket",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "meridian_decor:block/fish_basket",
+      "y": 180
+    },
+    "facing=east": {
+      "model": "meridian_decor:block/fish_basket",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "parent": "meridian_decor:block/moon_gate_1",
+  "display": {
+    "gui": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        0.0,
+        0.0,
+        1.96
+      ],
+      "scale": [
+        0.244,
+        0.244,
+        0.244
+      ]
+    },
+    "ground": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        0.0,
+        5.44,
+        0.0
+      ],
+      "scale": [
+        0.153,
+        0.153,
+        0.153
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        0.0,
+        4.89,
+        0.0
+      ],
+      "scale": [
+        0.306,
+        0.306,
+        0.306
+      ]
+    },
+    "thirdperson_righthand": {
+      "rotation": [
+        75,
+        45,
+        0
+      ],
+      "translation": [
+        0.0,
+        3.45,
+        3.54
+      ],
+      "scale": [
+        0.229,
+        0.229,
+        0.229
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        0,
+        45,
+        0
+      ],
+      "translation": [
+        0.0,
+        3.91,
+        0.0
+      ],
+      "scale": [
+        0.244,
+        0.244,
+        0.244
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        0,
+        225,
+        0
+      ],
+      "translation": [
+        0.0,
+        3.91,
+        0.0
+      ],
+      "scale": [
+        0.244,
+        0.244,
+        0.244
+      ]
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "parent": "meridian_decor:block/sloping_ridge_beasts_right_2",
+  "textures": {
+    "particle": "meridian_decor:block/glazed_roof_2",
+    "p2": "meridian_decor:block/glazed_roof_2",
+    "p13": "meridian_decor:block/glazed_roof_13",
+    "p14": "meridian_decor:block/glazed_roof_14"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "P": "#minecraft:planks",
+    "S": "minecraft:stick",
+    "U": "minecraft:leather"
+  },
+  "pattern": [
+    "PPP",
+    "SUI",
+    "PPP"
+  ],
+  "result": {
+    "id": "meridian_decor:box_bellows",
+    "count": 1
+  }
+}

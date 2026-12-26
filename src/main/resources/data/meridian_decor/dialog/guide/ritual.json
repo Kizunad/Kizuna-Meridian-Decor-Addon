@@ -7,6 +7,106 @@
     {
       "type": "minecraft:item",
       "item": {
+        "id": "meridian_decor:offering_table"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.offering_table",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.offering_table.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:merit_box"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.merit_box",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.merit_box.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:thunder_rain_altar"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.thunder_rain_altar",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.thunder_rain_altar.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:tooth_offering"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.tooth_offering",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.tooth_offering.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:dead_votive_lamps"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.dead_votive_lamps",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.dead_votive_lamps.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
         "id": "meridian_decor:bronze_bell_frame"
       },
       "description": {
@@ -14,13 +114,14 @@
           "translate": "block.meridian_decor.bronze_bell_frame",
           "extra": [
             {
-              "text": "  "
+              "text": "\n"
             },
             {
               "translate": "block.meridian_decor.bronze_bell_frame.description"
             }
           ]
-        }
+        },
+        "width": 242
       }
     },
     {
@@ -33,13 +134,14 @@
           "translate": "block.meridian_decor.bronze_bell_sunken",
           "extra": [
             {
-              "text": "  "
+              "text": "\n"
             },
             {
               "translate": "block.meridian_decor.bronze_bell_sunken.description"
             }
           ]
-        }
+        },
+        "width": 242
       }
     },
     {
@@ -52,13 +154,14 @@
           "translate": "block.meridian_decor.drum_on_stand",
           "extra": [
             {
-              "text": "  "
+              "text": "\n"
             },
             {
               "translate": "block.meridian_decor.drum_on_stand.description"
             }
           ]
-        }
+        },
+        "width": 242
       }
     },
     {
@@ -71,13 +174,14 @@
           "translate": "block.meridian_decor.bronze_bell_hung",
           "extra": [
             {
-              "text": "  "
+              "text": "\n"
             },
             {
               "translate": "block.meridian_decor.bronze_bell_hung.description"
             }
           ]
-        }
+        },
+        "width": 242
       }
     },
     {
@@ -90,13 +194,14 @@
           "translate": "block.meridian_decor.bell_striker",
           "extra": [
             {
-              "text": "  "
+              "text": "\n"
             },
             {
               "translate": "block.meridian_decor.bell_striker.description"
             }
           ]
-        }
+        },
+        "width": 242
       }
     },
     {
@@ -109,13 +214,14 @@
           "translate": "block.meridian_decor.stone_drum_gong",
           "extra": [
             {
-              "text": "  "
+              "text": "\n"
             },
             {
               "translate": "block.meridian_decor.stone_drum_gong.description"
             }
           ]
-        }
+        },
+        "width": 242
       }
     },
     {
@@ -128,13 +234,14 @@
           "translate": "block.meridian_decor.stone_drum_shang",
           "extra": [
             {
-              "text": "  "
+              "text": "\n"
             },
             {
               "translate": "block.meridian_decor.stone_drum_shang.description"
             }
           ]
-        }
+        },
+        "width": 242
       }
     },
     {
@@ -147,13 +254,14 @@
           "translate": "block.meridian_decor.stone_drum_jue",
           "extra": [
             {
-              "text": "  "
+              "text": "\n"
             },
             {
               "translate": "block.meridian_decor.stone_drum_jue.description"
             }
           ]
-        }
+        },
+        "width": 242
       }
     },
     {
@@ -166,13 +274,14 @@
           "translate": "block.meridian_decor.stone_drum_zhi",
           "extra": [
             {
-              "text": "  "
+              "text": "\n"
             },
             {
               "translate": "block.meridian_decor.stone_drum_zhi.description"
             }
           ]
-        }
+        },
+        "width": 242
       }
     },
     {
@@ -185,13 +294,14 @@
           "translate": "block.meridian_decor.stone_drum_yu",
           "extra": [
             {
-              "text": "  "
+              "text": "\n"
             },
             {
               "translate": "block.meridian_decor.stone_drum_yu.description"
             }
           ]
-        }
+        },
+        "width": 242
       }
     },
     {
@@ -204,13 +314,14 @@
           "translate": "block.meridian_decor.incense_burner_stone",
           "extra": [
             {
-              "text": "  "
+              "text": "\n"
             },
             {
               "translate": "block.meridian_decor.incense_burner_stone.description"
             }
           ]
-        }
+        },
+        "width": 242
       }
     },
     {
@@ -223,13 +334,14 @@
           "translate": "block.meridian_decor.incense_burner_large",
           "extra": [
             {
-              "text": "  "
+              "text": "\n"
             },
             {
               "translate": "block.meridian_decor.incense_burner_large.description"
             }
           ]
-        }
+        },
+        "width": 242
       }
     },
     {
@@ -242,13 +354,14 @@
           "translate": "block.meridian_decor.bronze_bell_giant",
           "extra": [
             {
-              "text": "  "
+              "text": "\n"
             },
             {
               "translate": "block.meridian_decor.bronze_bell_giant.description"
             }
           ]
-        }
+        },
+        "width": 242
       }
     },
     {
@@ -261,13 +374,14 @@
           "translate": "block.meridian_decor.drum_giant",
           "extra": [
             {
-              "text": "  "
+              "text": "\n"
             },
             {
               "translate": "block.meridian_decor.drum_giant.description"
             }
           ]
-        }
+        },
+        "width": 242
       }
     },
     {
@@ -280,13 +394,14 @@
           "translate": "block.meridian_decor.armillary_sphere",
           "extra": [
             {
-              "text": "  "
+              "text": "\n"
             },
             {
               "translate": "block.meridian_decor.armillary_sphere.description"
             }
           ]
-        }
+        },
+        "width": 242
       }
     },
     {
@@ -299,13 +414,14 @@
           "translate": "block.meridian_decor.gnomon_scale",
           "extra": [
             {
-              "text": "  "
+              "text": "\n"
             },
             {
               "translate": "block.meridian_decor.gnomon_scale.description"
             }
           ]
-        }
+        },
+        "width": 242
       }
     },
     {
@@ -318,13 +434,14 @@
           "translate": "block.meridian_decor.sundial_stone",
           "extra": [
             {
-              "text": "  "
+              "text": "\n"
             },
             {
               "translate": "block.meridian_decor.sundial_stone.description"
             }
           ]
-        }
+        },
+        "width": 242
       }
     },
     {
@@ -337,13 +454,134 @@
           "translate": "block.meridian_decor.prayer_flag_pole",
           "extra": [
             {
-              "text": "  "
+              "text": "\n"
             },
             {
               "translate": "block.meridian_decor.prayer_flag_pole.description"
             }
           ]
-        }
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:temple_block"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.temple_block",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.temple_block.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:bowl_chime"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.bowl_chime",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.bowl_chime.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:incense_burner_table"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.incense_burner_table",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.incense_burner_table.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:offering_dishes"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.offering_dishes",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.offering_dishes.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:wish_rack"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.wish_rack",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.wish_rack.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:wish_ribbons"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.wish_ribbons",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.wish_ribbons.description"
+            }
+          ]
+        },
+        "width": 242
       }
     }
   ]

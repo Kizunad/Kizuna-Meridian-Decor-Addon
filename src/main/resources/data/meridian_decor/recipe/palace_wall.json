@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "R": "minecraft:red_dye",
+    "Z": "minecraft:red_terracotta"
+  },
+  "pattern": [
+    "ZZZ",
+    "ZRZ",
+    "ZZZ"
+  ],
+  "result": {
+    "id": "meridian_decor:palace_wall",
+    "count": 8
+  }
+}

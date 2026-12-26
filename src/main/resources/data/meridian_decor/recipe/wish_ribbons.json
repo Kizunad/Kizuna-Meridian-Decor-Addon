@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "R": "minecraft:red_wool",
+    "T": "minecraft:string",
+    "c": "minecraft:copper_nugget"
+  },
+  "pattern": [
+    "R R",
+    "TcT"
+  ],
+  "result": {
+    "id": "meridian_decor:wish_ribbons",
+    "count": 1
+  }
+}

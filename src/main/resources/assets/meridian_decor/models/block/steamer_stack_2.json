@@ -1,0 +1,77 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "meridian_decor:block/tabletop_2",
+    "p2": "meridian_decor:block/tabletop_2"
+  },
+  "elements": [
+    {
+      "from": [
+        6.6,
+        12.4,
+        7.4
+      ],
+      "to": [
+        9.4,
+        13.4,
+        8.6
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            4.5,
+            6.5,
+            6.0,
+            7.0
+          ],
+          "texture": "#p2"
+        },
+        "south": {
+          "uv": [
+            4.5,
+            6.5,
+            6.0,
+            7.0
+          ],
+          "texture": "#p2"
+        },
+        "west": {
+          "uv": [
+            10.5,
+            7.0,
+            11.0,
+            7.5
+          ],
+          "texture": "#p2"
+        },
+        "east": {
+          "uv": [
+            10.5,
+            7.0,
+            11.0,
+            7.5
+          ],
+          "texture": "#p2"
+        },
+        "up": {
+          "uv": [
+            6.0,
+            6.5,
+            7.5,
+            7.0
+          ],
+          "texture": "#p2"
+        },
+        "down": {
+          "uv": [
+            7.5,
+            6.5,
+            9.0,
+            7.0
+          ],
+          "texture": "#p2"
+        }
+      }
+    }
+  ]
+}

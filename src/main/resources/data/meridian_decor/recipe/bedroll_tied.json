@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "T": "minecraft:string",
+    "w": "minecraft:light_gray_wool"
+  },
+  "pattern": [
+    "T T",
+    "www"
+  ],
+  "result": {
+    "id": "meridian_decor:bedroll_tied",
+    "count": 1
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "O": "minecraft:paper",
+    "S": "minecraft:stick"
+  },
+  "pattern": [
+    "SOS"
+  ],
+  "result": {
+    "id": "meridian_decor:scroll_open",
+    "count": 1
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": "minecraft:bamboo",
+    "v": "minecraft:vine"
+  },
+  "pattern": [
+    "B",
+    "v"
+  ],
+  "result": {
+    "id": "meridian_decor:vine_hat",
+    "count": 1
+  }
+}

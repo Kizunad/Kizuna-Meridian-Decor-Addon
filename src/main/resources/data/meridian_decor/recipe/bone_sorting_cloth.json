@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "M": "minecraft:bone",
+    "w": "minecraft:light_gray_wool"
+  },
+  "pattern": [
+    "MM",
+    "ww"
+  ],
+  "result": {
+    "id": "meridian_decor:bone_sorting_cloth",
+    "count": 1
+  }
+}

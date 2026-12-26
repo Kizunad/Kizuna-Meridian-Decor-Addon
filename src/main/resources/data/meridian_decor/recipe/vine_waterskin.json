@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "U": "minecraft:leather",
+    "v": "minecraft:vine"
+  },
+  "pattern": [
+    "v",
+    "U",
+    "U"
+  ],
+  "result": {
+    "id": "meridian_decor:vine_waterskin",
+    "count": 1
+  }
+}

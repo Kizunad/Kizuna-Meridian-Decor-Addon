@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "E": "minecraft:wheat",
+    "S": "minecraft:stick"
+  },
+  "pattern": [
+    "S",
+    "E",
+    "E"
+  ],
+  "result": {
+    "id": "meridian_decor:straw_broom",
+    "count": 1
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "parent": "meridian_decor:block/drying_pole",
+  "display": {
+    "gui": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        2.51,
+        0.06,
+        0.0
+      ],
+      "scale": [
+        0.438,
+        0.438,
+        0.438
+      ]
+    }
+  }
+}

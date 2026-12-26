@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": "minecraft:bamboo",
+    "N": "minecraft:iron_nugget"
+  },
+  "pattern": [
+    "N",
+    "B",
+    "B"
+  ],
+  "result": {
+    "id": "meridian_decor:punt_pole",
+    "count": 1
+  }
+}

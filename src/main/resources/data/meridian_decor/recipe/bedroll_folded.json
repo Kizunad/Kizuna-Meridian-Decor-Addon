@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "W": "minecraft:white_wool",
+    "w": "minecraft:light_gray_wool"
+  },
+  "pattern": [
+    "WW",
+    "ww"
+  ],
+  "result": {
+    "id": "meridian_decor:bedroll_folded",
+    "count": 1
+  }
+}

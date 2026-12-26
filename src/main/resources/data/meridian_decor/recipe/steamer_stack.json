@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": "minecraft:bamboo",
+    "S": "minecraft:stick"
+  },
+  "pattern": [
+    "BBB",
+    "S S",
+    "BBB"
+  ],
+  "result": {
+    "id": "meridian_decor:steamer_stack",
+    "count": 1
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=south": {
+      "model": "meridian_decor:block/suona"
+    },
+    "facing=west": {
+      "model": "meridian_decor:block/suona",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "meridian_decor:block/suona",
+      "y": 180
+    },
+    "facing=east": {
+      "model": "meridian_decor:block/suona",
+      "y": 270
+    }
+  }
+}

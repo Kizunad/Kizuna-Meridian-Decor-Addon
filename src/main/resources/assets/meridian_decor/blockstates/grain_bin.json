@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "meridian_decor:block/grain_bin"
+    },
+    "facing=east": {
+      "model": "meridian_decor:block/grain_bin",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "meridian_decor:block/grain_bin",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "meridian_decor:block/grain_bin",
+      "y": 270
+    }
+  }
+}

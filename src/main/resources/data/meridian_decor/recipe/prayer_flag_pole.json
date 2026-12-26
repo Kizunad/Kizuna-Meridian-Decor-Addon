@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "R": "minecraft:red_wool",
+    "S": "minecraft:stick",
+    "u": "minecraft:blue_wool",
+    "y": "minecraft:yellow_wool"
+  },
+  "pattern": [
+    "SR",
+    "Sy",
+    "Su"
+  ],
+  "result": {
+    "id": "meridian_decor:prayer_flag_pole",
+    "count": 1
+  }
+}

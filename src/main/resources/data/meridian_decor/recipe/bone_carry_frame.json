@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "M": "minecraft:bone",
+    "S": "minecraft:stick",
+    "T": "minecraft:string"
+  },
+  "pattern": [
+    "STS",
+    "SMS",
+    "T T"
+  ],
+  "result": {
+    "id": "meridian_decor:bone_carry_frame",
+    "count": 1
+  }
+}

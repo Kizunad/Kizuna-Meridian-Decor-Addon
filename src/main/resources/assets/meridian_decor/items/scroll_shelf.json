@@ -1,0 +1,15 @@
+{
+  "model": {
+    "type": "minecraft:composite",
+    "models": [
+      {
+        "type": "minecraft:model",
+        "model": "meridian_decor:item/scroll_shelf"
+      },
+      {
+        "type": "minecraft:model",
+        "model": "meridian_decor:item/scroll_shelf_2"
+      }
+    ]
+  }
+}

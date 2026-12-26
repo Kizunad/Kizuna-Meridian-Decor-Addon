@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "T": "minecraft:string",
+    "W": "minecraft:red_wool"
+  },
+  "pattern": [
+    "W",
+    "W",
+    "T"
+  ],
+  "result": {
+    "id": "meridian_decor:hanging_silk_red",
+    "count": 6
+  }
+}

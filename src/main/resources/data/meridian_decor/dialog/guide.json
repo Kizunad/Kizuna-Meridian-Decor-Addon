@@ -7,7 +7,12 @@
   "dialogs": [
     "meridian_decor:guide/roof",
     "meridian_decor:guide/carpentry",
+    "meridian_decor:guide/palace",
     "meridian_decor:guide/furnishing",
+    "meridian_decor:guide/lights",
+    "meridian_decor:guide/yard",
+    "meridian_decor:guide/carry",
+    "meridian_decor:guide/training",
     "meridian_decor:guide/arms",
     "meridian_decor:guide/figures",
     "meridian_decor:guide/steles",

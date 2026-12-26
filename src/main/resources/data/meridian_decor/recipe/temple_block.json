@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "L": "#minecraft:logs",
+    "S": "minecraft:stick",
+    "r": "minecraft:red_dye"
+  },
+  "pattern": [
+    "L",
+    "r",
+    "S"
+  ],
+  "result": {
+    "id": "meridian_decor:temple_block",
+    "count": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "variants": {
+    "facing=north,open=false": {
+      "model": "meridian_decor:block/bamboo_blind"
+    },
+    "facing=east,open=false": {
+      "model": "meridian_decor:block/bamboo_blind",
+      "y": 90
+    },
+    "facing=south,open=false": {
+      "model": "meridian_decor:block/bamboo_blind",
+      "y": 180
+    },
+    "facing=west,open=false": {
+      "model": "meridian_decor:block/bamboo_blind",
+      "y": 270
+    },
+    "facing=north,open=true": {
+      "model": "meridian_decor:block/bamboo_blind_rolled"
+    },
+    "facing=east,open=true": {
+      "model": "meridian_decor:block/bamboo_blind_rolled",
+      "y": 90
+    },
+    "facing=south,open=true": {
+      "model": "meridian_decor:block/bamboo_blind_rolled",
+      "y": 180
+    },
+    "facing=west,open=true": {
+      "model": "meridian_decor:block/bamboo_blind_rolled",
+      "y": 270
+    }
+  }
+}

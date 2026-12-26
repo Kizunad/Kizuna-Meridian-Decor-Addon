@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "2": "meridian_decor:hemp_sack"
+  },
+  "pattern": [
+    " 2 ",
+    "2 2"
+  ],
+  "result": {
+    "id": "meridian_decor:hemp_sack_stack",
+    "count": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "variants": {
+    "facing=north,open=true": {
+      "model": "meridian_decor:block/cloth_curtain_drawn"
+    },
+    "facing=east,open=true": {
+      "model": "meridian_decor:block/cloth_curtain_drawn",
+      "y": 90
+    },
+    "facing=south,open=true": {
+      "model": "meridian_decor:block/cloth_curtain_drawn",
+      "y": 180
+    },
+    "facing=west,open=true": {
+      "model": "meridian_decor:block/cloth_curtain_drawn",
+      "y": 270
+    },
+    "facing=north,open=false": {
+      "model": "meridian_decor:block/cloth_curtain"
+    },
+    "facing=east,open=false": {
+      "model": "meridian_decor:block/cloth_curtain",
+      "y": 90
+    },
+    "facing=south,open=false": {
+      "model": "meridian_decor:block/cloth_curtain",
+      "y": 180
+    },
+    "facing=west,open=false": {
+      "model": "meridian_decor:block/cloth_curtain",
+      "y": 270
+    }
+  }
+}

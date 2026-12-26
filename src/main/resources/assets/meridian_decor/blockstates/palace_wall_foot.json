@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "meridian_decor:block/palace_wall_foot"
+    },
+    "facing=east": {
+      "model": "meridian_decor:block/palace_wall_foot",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "meridian_decor:block/palace_wall_foot",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "meridian_decor:block/palace_wall_foot",
+      "y": 270
+    }
+  }
+}

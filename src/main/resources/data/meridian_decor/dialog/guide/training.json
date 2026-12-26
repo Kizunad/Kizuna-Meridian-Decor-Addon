@@ -1,0 +1,128 @@
+{
+  "type": "minecraft:notice",
+  "title": {
+    "translate": "guide.meridian_decor.training"
+  },
+  "body": [
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:wooden_dummy"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.wooden_dummy",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.wooden_dummy.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:plum_stake"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.plum_stake",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.plum_stake.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:sand_bag"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.sand_bag",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.sand_bag.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:archery_target"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.archery_target",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.archery_target.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:training_sandbag"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.training_sandbag",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.training_sandbag.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:stone_barbell"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.stone_barbell",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.stone_barbell.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    }
+  ]
+}

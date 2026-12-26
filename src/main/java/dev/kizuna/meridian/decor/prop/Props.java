@@ -34,7 +34,7 @@ public final class Props {
         for (var spec : PropSpec.load()) {
             var id = Identifier.fromNamespaceAndPath(DecorMod.MOD_ID, spec.id());
             var block = Registry.register(BuiltInRegistries.BLOCK, id,
-                    new PropBlock(spec, properties(spec).setId(ResourceKey.create(Registries.BLOCK, id))));
+                    create(spec, properties(spec).setId(ResourceKey.create(Registries.BLOCK, id))));
             BLOCKS.put(spec.id(), block);
             Registry.register(BuiltInRegistries.ITEM, id, item(block, new Item.Properties()
                     .useBlockDescriptionPrefix().setId(ResourceKey.create(Registries.ITEM, id))
@@ -42,6 +42,10 @@ public final class Props {
                             Component.translatable(block.getDescriptionId() + ".description")
                                     .withStyle(style -> style.withColor(ChatFormatting.GRAY).withItalic(false)))))));
         }
+    }
+
+    private static PropBlock create(PropSpec spec, BlockBehaviour.Properties properties) {
+        return spec.trap() ? new BeastTrapBlock(spec, properties) : new PropBlock(spec, properties);
     }
 
     private static BlockItem item(PropBlock block, Item.Properties properties) {
@@ -60,7 +64,7 @@ public final class Props {
         return block;
     }
 
-    /** 有手绘图标的才进创造页，其余只能用指令拿；车船器械的摆设版排在最后。 */
+    /** 物品图标成样的都进创造页，其余只能用指令拿；车船器械的摆设版排在最后。 */
     public static List<PropBlock> shown() {
         return BLOCKS.values().stream().filter(block -> block.spec().icon())
                 .sorted(Comparator.comparing(block -> block.spec().replica())).toList();

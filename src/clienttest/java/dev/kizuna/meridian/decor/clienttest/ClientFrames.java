@@ -4,6 +4,7 @@ import com.mojang.blaze3d.systems.RenderSystem;
 import java.io.IOException;
 import java.io.UncheckedIOException;
 import java.nio.file.Path;
+import java.util.Set;
 import net.minecraft.client.DeltaTracker;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.Screenshot;
@@ -11,6 +12,12 @@ import net.minecraft.client.Screenshot;
 /** 录像截帧：在客户端线程按指定尺寸把当前画面重画一遍再存图，世界不多走一刻，相邻两帧就是相邻两刻。 */
 final class ClientFrames {
     private ClientFrames() { }
+
+    /** 只拍点了名的场景：-PdecorScenes=held,menu；不写就全拍。 */
+    static boolean skipped(String scene) {
+        var wanted = System.getProperty("decor.scenes", "");
+        return !wanted.isEmpty() && !Set.of(wanted.split(",")).contains(scene);
+    }
 
     static void capture(Minecraft client, Path path, int width, int height) {
         var renderer = client.gameRenderer;

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": "minecraft:copper_ingot",
+    "R": "minecraft:red_wool"
+  },
+  "pattern": [
+    "C C",
+    " C ",
+    " R "
+  ],
+  "result": {
+    "id": "meridian_decor:bowl_chime",
+    "count": 1
+  }
+}

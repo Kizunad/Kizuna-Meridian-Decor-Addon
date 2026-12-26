@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "V": "minecraft:clay_ball",
+    "r": "minecraft:red_dye"
+  },
+  "pattern": [
+    "VrV",
+    "VVV"
+  ],
+  "result": {
+    "id": "meridian_decor:clay_jar_painted",
+    "count": 1
+  }
+}

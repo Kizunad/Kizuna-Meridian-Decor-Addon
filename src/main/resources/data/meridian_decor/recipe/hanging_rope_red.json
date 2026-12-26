@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "R": "minecraft:red_dye",
+    "T": "minecraft:string"
+  },
+  "pattern": [
+    "TR",
+    "T ",
+    "T "
+  ],
+  "result": {
+    "id": "meridian_decor:hanging_rope_red",
+    "count": 6
+  }
+}

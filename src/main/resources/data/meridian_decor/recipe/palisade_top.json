@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "L": "#minecraft:logs",
+    "S": "minecraft:stick",
+    "T": "minecraft:string"
+  },
+  "pattern": [
+    "S S",
+    "LLL",
+    "TTT"
+  ],
+  "result": {
+    "id": "meridian_decor:palisade_top",
+    "count": 6
+  }
+}

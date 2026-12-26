@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "meridian_decor:block/glazed_tile_roof_slope"
+    },
+    "facing=east": {
+      "model": "meridian_decor:block/glazed_tile_roof_slope",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "meridian_decor:block/glazed_tile_roof_slope",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "meridian_decor:block/glazed_tile_roof_slope",
+      "y": 270
+    }
+  }
+}

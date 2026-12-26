@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "J": "minecraft:blue_wool",
+    "O": "minecraft:paper",
+    "S": "minecraft:stick"
+  },
+  "pattern": [
+    "SJS",
+    " O ",
+    "SJS"
+  ],
+  "result": {
+    "id": "meridian_decor:hanging_scroll_blank",
+    "count": 1
+  }
+}

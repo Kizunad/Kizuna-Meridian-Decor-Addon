@@ -1,0 +1,160 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "facing": "north",
+        "side": "left"
+      },
+      "apply": {
+        "model": "meridian_decor:block/glazed_sloping_ridge_beasts_left"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "side": "left"
+      },
+      "apply": {
+        "model": "meridian_decor:block/glazed_sloping_ridge_beasts_left_2"
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "side": "left"
+      },
+      "apply": {
+        "model": "meridian_decor:block/glazed_sloping_ridge_beasts_left",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "side": "left"
+      },
+      "apply": {
+        "model": "meridian_decor:block/glazed_sloping_ridge_beasts_left_2",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "side": "left"
+      },
+      "apply": {
+        "model": "meridian_decor:block/glazed_sloping_ridge_beasts_left",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "side": "left"
+      },
+      "apply": {
+        "model": "meridian_decor:block/glazed_sloping_ridge_beasts_left_2",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "side": "left"
+      },
+      "apply": {
+        "model": "meridian_decor:block/glazed_sloping_ridge_beasts_left",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "side": "left"
+      },
+      "apply": {
+        "model": "meridian_decor:block/glazed_sloping_ridge_beasts_left_2",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "side": "right"
+      },
+      "apply": {
+        "model": "meridian_decor:block/glazed_sloping_ridge_beasts_right"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "side": "right"
+      },
+      "apply": {
+        "model": "meridian_decor:block/glazed_sloping_ridge_beasts_right_2"
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "side": "right"
+      },
+      "apply": {
+        "model": "meridian_decor:block/glazed_sloping_ridge_beasts_right",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "side": "right"
+      },
+      "apply": {
+        "model": "meridian_decor:block/glazed_sloping_ridge_beasts_right_2",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "side": "right"
+      },
+      "apply": {
+        "model": "meridian_decor:block/glazed_sloping_ridge_beasts_right",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "side": "right"
+      },
+      "apply": {
+        "model": "meridian_decor:block/glazed_sloping_ridge_beasts_right_2",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "side": "right"
+      },
+      "apply": {
+        "model": "meridian_decor:block/glazed_sloping_ridge_beasts_right",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "side": "right"
+      },
+      "apply": {
+        "model": "meridian_decor:block/glazed_sloping_ridge_beasts_right_2",
+        "y": 270
+      }
+    }
+  ]
+}

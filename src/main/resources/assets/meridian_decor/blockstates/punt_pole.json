@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=south": {
+      "model": "meridian_decor:block/punt_pole"
+    },
+    "facing=west": {
+      "model": "meridian_decor:block/punt_pole",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "meridian_decor:block/punt_pole",
+      "y": 180
+    },
+    "facing=east": {
+      "model": "meridian_decor:block/punt_pole",
+      "y": 270
+    }
+  }
+}

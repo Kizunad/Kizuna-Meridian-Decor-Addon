@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": "minecraft:bamboo",
+    "J": "minecraft:blue_wool",
+    "T": "minecraft:string",
+    "W": "minecraft:red_wool"
+  },
+  "pattern": [
+    "BBB",
+    "JTW",
+    "B B"
+  ],
+  "result": {
+    "id": "meridian_decor:drying_pole",
+    "count": 1
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "H": "minecraft:white_wool",
+    "T": "minecraft:string"
+  },
+  "pattern": [
+    "H",
+    "H",
+    "T"
+  ],
+  "result": {
+    "id": "meridian_decor:hanging_silk_plain",
+    "count": 6
+  }
+}

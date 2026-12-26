@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "j": "meridian_decor:abacus",
+    "v": "minecraft:vine"
+  },
+  "pattern": [
+    "v",
+    "j"
+  ],
+  "result": {
+    "id": "meridian_decor:vine_abacus",
+    "count": 1
+  }
+}

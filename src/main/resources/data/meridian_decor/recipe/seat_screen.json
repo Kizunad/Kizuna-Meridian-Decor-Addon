@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "D": "minecraft:black_dye",
+    "O": "minecraft:paper",
+    "P": "#minecraft:planks",
+    "S": "minecraft:stick"
+  },
+  "pattern": [
+    "SOS",
+    "SDS",
+    "PPP"
+  ],
+  "result": {
+    "id": "meridian_decor:seat_screen",
+    "count": 1
+  }
+}

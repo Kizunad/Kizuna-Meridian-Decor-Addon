@@ -1,7 +1,9 @@
 package dev.kizuna.meridian.decor.prop;
 
 import com.mojang.serialization.MapCodec;
+import dev.kizuna.meridian.decor.SeatEntity;
 import java.util.ArrayList;
+import java.util.Arrays;
 import java.util.List;
 import java.util.Map;
 import net.minecraft.core.BlockPos;
@@ -10,6 +12,7 @@ import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.resources.Identifier;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.sounds.SoundSource;
+import net.minecraft.tags.BlockTags;
 import net.minecraft.util.Mth;
 import net.minecraft.util.RandomSource;
 import net.minecraft.world.InteractionResult;
@@ -36,6 +39,7 @@ import net.minecraft.world.level.material.FluidState;
 import net.minecraft.world.level.material.Fluids;
 import net.minecraft.world.level.pathfinder.PathComputationType;
 import net.minecraft.world.phys.BlockHitResult;
+import net.minecraft.world.phys.Vec3;
 import net.minecraft.world.phys.shapes.CollisionContext;
 import net.minecraft.world.phys.shapes.Shapes;
 import net.minecraft.world.phys.shapes.VoxelShape;
@@ -44,7 +48,7 @@ import net.minecraft.world.phys.shapes.VoxelShape;
  * 照表登记的多格摆件。每个部件格是一个方块，玩家放一件就铺满，拆任何一格整件都没了、只掉一份。
  * 建筑模板是逐格写的，所以缺了别的格不自毁，只在被拆、被换掉时带走其余各格。
  */
-public final class PropBlock extends HorizontalDirectionalBlock implements SimpleWaterloggedBlock {
+public class PropBlock extends HorizontalDirectionalBlock implements SimpleWaterloggedBlock {
     public static final BooleanProperty WATERLOGGED = BlockStateProperties.WATERLOGGED;
     public static final EnumProperty<PropHead> HEAD = EnumProperty.create("head", PropHead.class);
     /** 八仙桌的桌面比整格矮一点，也要摆得住。 */
@@ -116,7 +120,7 @@ public final class PropBlock extends HorizontalDirectionalBlock implements Simpl
     public BlockState getStateForPlacement(BlockPlaceContext context) {
         var level = context.getLevel();
         var pos = context.getClickedPos();
-        var state = defaultBlockState().setValue(FACING, context.getHorizontalDirection().getOpposite())
+        var state = defaultBlockState()
                 .setValue(WATERLOGGED, level.getFluidState(pos).is(Fluids.WATER));
         if (part != null) {
             state = state.setValue(part, spec.footing());
@@ -125,13 +129,53 @@ public final class PropBlock extends HorizontalDirectionalBlock implements Simpl
             // 照位置挑头，成排放下去自然是混的；缺头的只由模板和指令放。
             state = state.setValue(HEAD, PropHead.values()[Math.floorMod(Long.hashCode(Mth.getSeed(pos)), 3)]);
         }
-        for (var cell : cells(pos, state)) {
-            if (level.isOutsideBuildHeight(cell) || !level.getWorldBorder().isWithinBounds(cell)
-                    || !cell.equals(pos) && !level.getBlockState(cell).canBeReplaced()) {
-                return null;
+        for (var facing : facings(context)) {
+            var turned = state.setValue(FACING, facing);
+            if (fits(turned, level, pos)) {
+                return turned;
             }
         }
-        return state;
+        return null;
+    }
+
+    /** 贴墙的从眼前的墙挑起，哪面墙撑得住就贴哪面；别的正面朝着人。 */
+    private List<Direction> facings(BlockPlaceContext context) {
+        if (spec.mount() != PropSpec.Mount.WALL) {
+            return List.of(context.getHorizontalDirection().getOpposite());
+        }
+        return Arrays.stream(context.getNearestLookingDirections()).filter(side -> side.getAxis().isHorizontal())
+                .map(Direction::getOpposite).toList();
+    }
+
+    private boolean fits(BlockState state, Level level, BlockPos pos) {
+        var cells = cells(pos, state);
+        for (int i = 0; i < cells.size(); i++) {
+            var cell = cells.get(i);
+            if (level.isOutsideBuildHeight(cell) || !level.getWorldBorder().isWithinBounds(cell)
+                    || !cell.equals(pos) && !level.getBlockState(cell).canBeReplaced()
+                    || !held(state.getValue(FACING), i, level, cell)) {
+                return false;
+            }
+        }
+        return true;
+    }
+
+    /** 第 i 格有没有依托；挂着的只看系绳的那一格，别的格由它带着。 */
+    private boolean held(Direction facing, int i, LevelReader level, BlockPos cell) {
+        return switch (spec.mount()) {
+            case GROUND -> true;
+            case WALL -> {
+                var wall = cell.relative(facing.getOpposite());
+                yield level.getBlockState(wall).isFaceSturdy(level, wall, facing);
+            }
+            case HANG -> i != spec.footing() || beam(level, cell.above());
+        };
+    }
+
+    /** 挂得住东西的：有碰撞的方块，或藤蔓这类没有碰撞、但人能攀的。 */
+    private static boolean beam(LevelReader level, BlockPos pos) {
+        var state = level.getBlockState(pos);
+        return !state.getCollisionShape(level, pos).isEmpty() || state.is(BlockTags.CLIMBABLE);
     }
 
     @Override
@@ -168,6 +212,11 @@ public final class PropBlock extends HorizontalDirectionalBlock implements Simpl
     @Override
     protected InteractionResult useWithoutItem(BlockState state, Level level, BlockPos pos, Player player,
             BlockHitResult hit) {
+        if (spec.seat() != null) {
+            var facing = state.getValue(FACING);
+            return SeatEntity.sit(level, player, Vec3.atBottomCenterOf(cells(pos, state).getFirst())
+                    .add(0, spec.seat().y, 0).subtract(facing.getUnitVec3().scale(spec.seat().z)), facing);
+        }
         if (spec.sound().isEmpty()) {
             return super.useWithoutItem(state, level, pos, player, hit);
         }
@@ -179,7 +228,7 @@ public final class PropBlock extends HorizontalDirectionalBlock implements Simpl
     @Override
     protected boolean canSurvive(BlockState state, LevelReader level, BlockPos pos) {
         if (!spec.handheld()) {
-            return super.canSurvive(state, level, pos);
+            return held(state.getValue(FACING), part(state), level, pos);
         }
         var below = pos.below();
         var top = level.getBlockState(below).getCollisionShape(level, below);
@@ -189,7 +238,12 @@ public final class PropBlock extends HorizontalDirectionalBlock implements Simpl
     @Override
     protected BlockState updateShape(BlockState state, LevelReader level, ScheduledTickAccess ticks, BlockPos pos,
             Direction side, BlockPos neighborPos, BlockState neighbor, RandomSource random) {
-        if (spec.handheld() && side == Direction.DOWN && !canSurvive(state, level, pos)) {
+        var support = switch (spec.mount()) {
+            case WALL -> state.getValue(FACING).getOpposite();
+            case HANG -> Direction.UP;
+            case GROUND -> spec.handheld() ? Direction.DOWN : null;
+        };
+        if (side == support && !canSurvive(state, level, pos)) {
             return Blocks.AIR.defaultBlockState();
         }
         if (state.getValue(WATERLOGGED)) {

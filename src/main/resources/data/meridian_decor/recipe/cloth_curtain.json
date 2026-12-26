@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "J": "minecraft:blue_wool",
+    "S": "minecraft:stick",
+    "T": "minecraft:string"
+  },
+  "pattern": [
+    "SSS",
+    "JJJ",
+    "T T"
+  ],
+  "result": {
+    "id": "meridian_decor:cloth_curtain",
+    "count": 2
+  }
+}

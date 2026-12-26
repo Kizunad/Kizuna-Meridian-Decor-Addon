@@ -1,0 +1,22 @@
+{
+  "parent": "meridian_decor:block/glazed_sloping_ridge_right",
+  "display": {
+    "gui": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        -0.24,
+        -0.2,
+        0
+      ],
+      "scale": [
+        0.537,
+        0.537,
+        0.537
+      ]
+    }
+  }
+}

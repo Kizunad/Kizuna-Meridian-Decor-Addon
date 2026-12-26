@@ -1,0 +1,11 @@
+{
+  "parent": "meridian_decor:block/main_ridge_hip_end_2",
+  "textures": {
+    "particle": "meridian_decor:block/glazed_roof_2",
+    "p2": "meridian_decor:block/glazed_roof_2",
+    "p12": "meridian_decor:block/glazed_roof_12",
+    "p14": "meridian_decor:block/glazed_roof_14",
+    "p15": "meridian_decor:block/glazed_roof_15",
+    "p16": "meridian_decor:block/glazed_roof_16"
+  }
+}

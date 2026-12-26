@@ -14,13 +14,14 @@
           "translate": "block.meridian_decor.weapon_rack",
           "extra": [
             {
-              "text": "  "
+              "text": "\n"
             },
             {
               "translate": "block.meridian_decor.weapon_rack.description"
             }
           ]
-        }
+        },
+        "width": 242
       }
     },
     {
@@ -33,32 +34,174 @@
           "translate": "block.meridian_decor.weapon_rack_filled",
           "extra": [
             {
-              "text": "  "
+              "text": "\n"
             },
             {
               "translate": "block.meridian_decor.weapon_rack_filled.description"
             }
           ]
-        }
+        },
+        "width": 242
       }
     },
     {
       "type": "minecraft:item",
       "item": {
-        "id": "meridian_decor:wooden_dummy"
+        "id": "meridian_decor:sharp_stakes"
       },
       "description": {
         "contents": {
-          "translate": "block.meridian_decor.wooden_dummy",
+          "translate": "block.meridian_decor.sharp_stakes",
           "extra": [
             {
-              "text": "  "
+              "text": "\n"
             },
             {
-              "translate": "block.meridian_decor.wooden_dummy.description"
+              "translate": "block.meridian_decor.sharp_stakes.description"
             }
           ]
-        }
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:false_turf"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.false_turf",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.false_turf.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:wedged_sword"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.wedged_sword",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.wedged_sword.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:wedged_spear"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.wedged_spear",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.wedged_spear.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:wedged_saber"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.wedged_saber",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.wedged_saber.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:wedged_arrows"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.wedged_arrows",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.wedged_arrows.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:iron_piton"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.iron_piton",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.iron_piton.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:fallen_claw"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.fallen_claw",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.fallen_claw.description"
+            }
+          ]
+        },
+        "width": 242
       }
     },
     {
@@ -71,13 +214,214 @@
           "translate": "block.meridian_decor.sword_throne",
           "extra": [
             {
-              "text": "  "
+              "text": "\n"
             },
             {
               "translate": "block.meridian_decor.sword_throne.description"
             }
           ]
-        }
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:frost_sword_cradle"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.frost_sword_cradle",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.frost_sword_cradle.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:ice_bound_arms"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.ice_bound_arms",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.ice_bound_arms.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:frost_bedside_rack"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.frost_bedside_rack",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.frost_bedside_rack.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:thunder_sword_stone"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.thunder_sword_stone",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.thunder_sword_stone.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:thunder_sword_stone_split"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.thunder_sword_stone_split",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.thunder_sword_stone_split.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:thunder_chain_stake"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.thunder_chain_stake",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.thunder_chain_stake.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:chief_blade_stand"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.chief_blade_stand",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.chief_blade_stand.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:chief_trophy_rack"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.chief_trophy_rack",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.chief_trophy_rack.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:chief_arms_chain"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.chief_arms_chain",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.chief_arms_chain.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:niche_broken_chain"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.niche_broken_chain",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.niche_broken_chain.description"
+            }
+          ]
+        },
+        "width": 242
       }
     },
     {
@@ -90,13 +434,14 @@
           "translate": "block.meridian_decor.broken_sword_ground",
           "extra": [
             {
-              "text": "  "
+              "text": "\n"
             },
             {
               "translate": "block.meridian_decor.broken_sword_ground.description"
             }
           ]
-        }
+        },
+        "width": 242
       }
     },
     {
@@ -109,13 +454,14 @@
           "translate": "block.meridian_decor.broken_sword_leaning",
           "extra": [
             {
-              "text": "  "
+              "text": "\n"
             },
             {
               "translate": "block.meridian_decor.broken_sword_leaning.description"
             }
           ]
-        }
+        },
+        "width": 242
       }
     },
     {
@@ -128,13 +474,14 @@
           "translate": "block.meridian_decor.broken_sword_lying",
           "extra": [
             {
-              "text": "  "
+              "text": "\n"
             },
             {
               "translate": "block.meridian_decor.broken_sword_lying.description"
             }
           ]
-        }
+        },
+        "width": 242
       }
     },
     {
@@ -147,13 +494,14 @@
           "translate": "block.meridian_decor.broken_sword_cliff",
           "extra": [
             {
-              "text": "  "
+              "text": "\n"
             },
             {
               "translate": "block.meridian_decor.broken_sword_cliff.description"
             }
           ]
-        }
+        },
+        "width": 242
       }
     },
     {
@@ -166,13 +514,14 @@
           "translate": "block.meridian_decor.halberd_broken",
           "extra": [
             {
-              "text": "  "
+              "text": "\n"
             },
             {
               "translate": "block.meridian_decor.halberd_broken.description"
             }
           ]
-        }
+        },
+        "width": 242
       }
     },
     {
@@ -185,13 +534,14 @@
           "translate": "block.meridian_decor.halberd_broken_low",
           "extra": [
             {
-              "text": "  "
+              "text": "\n"
             },
             {
               "translate": "block.meridian_decor.halberd_broken_low.description"
             }
           ]
-        }
+        },
+        "width": 242
       }
     },
     {
@@ -204,32 +554,14 @@
           "translate": "block.meridian_decor.war_drum",
           "extra": [
             {
-              "text": "  "
+              "text": "\n"
             },
             {
               "translate": "block.meridian_decor.war_drum.description"
             }
           ]
-        }
-      }
-    },
-    {
-      "type": "minecraft:item",
-      "item": {
-        "id": "meridian_decor:archery_target"
-      },
-      "description": {
-        "contents": {
-          "translate": "block.meridian_decor.archery_target",
-          "extra": [
-            {
-              "text": "  "
-            },
-            {
-              "translate": "block.meridian_decor.archery_target.description"
-            }
-          ]
-        }
+        },
+        "width": 242
       }
     },
     {
@@ -242,13 +574,14 @@
           "translate": "block.meridian_decor.torture_rack",
           "extra": [
             {
-              "text": "  "
+              "text": "\n"
             },
             {
               "translate": "block.meridian_decor.torture_rack.description"
             }
           ]
-        }
+        },
+        "width": 242
       }
     },
     {
@@ -261,13 +594,54 @@
           "translate": "block.meridian_decor.escort_flag",
           "extra": [
             {
-              "text": "  "
+              "text": "\n"
             },
             {
               "translate": "block.meridian_decor.escort_flag.description"
             }
           ]
-        }
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:greatsword_in_burl"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.greatsword_in_burl",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.greatsword_in_burl.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:beast_trap"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.beast_trap",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.beast_trap.description"
+            }
+          ]
+        },
+        "width": 242
       }
     },
     {
@@ -280,13 +654,14 @@
           "translate": "block.meridian_decor.barricade_spiked_3",
           "extra": [
             {
-              "text": "  "
+              "text": "\n"
             },
             {
               "translate": "block.meridian_decor.barricade_spiked_3.description"
             }
           ]
-        }
+        },
+        "width": 242
       }
     },
     {
@@ -299,13 +674,14 @@
           "translate": "block.meridian_decor.barricade_spiked_5",
           "extra": [
             {
-              "text": "  "
+              "text": "\n"
             },
             {
               "translate": "block.meridian_decor.barricade_spiked_5.description"
             }
           ]
-        }
+        },
+        "width": 242
       }
     }
   ]

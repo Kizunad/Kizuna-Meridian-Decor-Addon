@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "N": "minecraft:book",
+    "O": "minecraft:paper",
+    "P": "#minecraft:planks"
+  },
+  "pattern": [
+    "PPP",
+    "NON",
+    "PPP"
+  ],
+  "result": {
+    "id": "meridian_decor:scroll_shelf",
+    "count": 1
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "meridian_decor:block/hanging_0",
+    "p0": "meridian_decor:block/hanging_0",
+    "p1": "meridian_decor:block/hanging_1"
+  },
+  "elements": [
+    {
+      "from": [
+        7.2,
+        0.0,
+        7.2
+      ],
+      "to": [
+        8.8,
+        16.0,
+        8.8
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            13.0,
+            0.0,
+            14.0,
+            8.0
+          ],
+          "texture": "#p0"
+        },
+        "south": {
+          "uv": [
+            13.0,
+            0.0,
+            14.0,
+            8.0
+          ],
+          "texture": "#p0"
+        },
+        "west": {
+          "uv": [
+            13.0,
+            0.0,
+            14.0,
+            8.0
+          ],
+          "texture": "#p0"
+        },
+        "east": {
+          "uv": [
+            13.0,
+            0.0,
+            14.0,
+            8.0
+          ],
+          "texture": "#p0"
+        },
+        "up": {
+          "uv": [
+            12.5,
+            0.0,
+            13.5,
+            1.0
+          ],
+          "texture": "#p1",
+          "cullface": "up"
+        },
+        "down": {
+          "uv": [
+            12.5,
+            0.0,
+            13.5,
+            1.0
+          ],
+          "texture": "#p1",
+          "cullface": "down"
+        }
+      }
+    }
+  ]
+}

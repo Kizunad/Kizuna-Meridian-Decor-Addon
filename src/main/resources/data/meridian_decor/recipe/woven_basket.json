@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": "minecraft:bamboo",
+    "a": "minecraft:apple"
+  },
+  "pattern": [
+    "B B",
+    "BaB",
+    "BBB"
+  ],
+  "result": {
+    "id": "meridian_decor:woven_basket",
+    "count": 2
+  }
+}

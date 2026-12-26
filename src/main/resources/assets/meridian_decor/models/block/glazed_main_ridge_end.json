@@ -1,0 +1,20 @@
+{
+  "parent": "meridian_decor:block/main_ridge_end",
+  "textures": {
+    "particle": "meridian_decor:block/glazed_roof_0",
+    "p0": "meridian_decor:block/glazed_roof_0",
+    "p3": "meridian_decor:block/glazed_roof_3",
+    "p4": "meridian_decor:block/glazed_roof_4",
+    "p5": "meridian_decor:block/glazed_roof_5",
+    "p6": "meridian_decor:block/glazed_roof_6",
+    "p7": "meridian_decor:block/glazed_roof_7",
+    "p9": "meridian_decor:block/glazed_roof_9",
+    "p10": "meridian_decor:block/glazed_roof_10",
+    "p11": "meridian_decor:block/glazed_roof_11",
+    "p12": "meridian_decor:block/glazed_roof_12",
+    "p13": "meridian_decor:block/glazed_roof_13",
+    "p14": "meridian_decor:block/glazed_roof_14",
+    "p15": "meridian_decor:block/glazed_roof_15",
+    "p16": "meridian_decor:block/glazed_roof_16"
+  }
+}

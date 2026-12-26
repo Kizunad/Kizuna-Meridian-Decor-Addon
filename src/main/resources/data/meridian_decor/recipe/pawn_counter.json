@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "L": "#minecraft:logs",
+    "N": "minecraft:iron_nugget",
+    "P": "#minecraft:planks"
+  },
+  "pattern": [
+    "NNN",
+    "PPP",
+    "LLL"
+  ],
+  "result": {
+    "id": "meridian_decor:pawn_counter",
+    "count": 1
+  }
+}

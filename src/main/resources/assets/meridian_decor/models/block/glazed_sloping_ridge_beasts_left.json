@@ -1,0 +1,18 @@
+{
+  "parent": "meridian_decor:block/sloping_ridge_beasts_left",
+  "textures": {
+    "particle": "meridian_decor:block/glazed_roof_0",
+    "p0": "meridian_decor:block/glazed_roof_0",
+    "p1": "meridian_decor:block/glazed_roof_1",
+    "p2": "meridian_decor:block/glazed_roof_2",
+    "p3": "meridian_decor:block/glazed_roof_3",
+    "p6": "meridian_decor:block/glazed_roof_6",
+    "p7": "meridian_decor:block/glazed_roof_7",
+    "p9": "meridian_decor:block/glazed_roof_9",
+    "p11": "meridian_decor:block/glazed_roof_11",
+    "p13": "meridian_decor:block/glazed_roof_13",
+    "p14": "meridian_decor:block/glazed_roof_14",
+    "p15": "meridian_decor:block/glazed_roof_15",
+    "p16": "meridian_decor:block/glazed_roof_16"
+  }
+}

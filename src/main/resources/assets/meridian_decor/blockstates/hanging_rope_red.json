@@ -1,0 +1,34 @@
+{
+  "variants": {
+    "facing=north,end=false": {
+      "model": "meridian_decor:block/hanging_rope_red"
+    },
+    "facing=east,end=false": {
+      "model": "meridian_decor:block/hanging_rope_red",
+      "y": 90
+    },
+    "facing=south,end=false": {
+      "model": "meridian_decor:block/hanging_rope_red",
+      "y": 180
+    },
+    "facing=west,end=false": {
+      "model": "meridian_decor:block/hanging_rope_red",
+      "y": 270
+    },
+    "facing=north,end=true": {
+      "model": "meridian_decor:block/hanging_rope_red_end"
+    },
+    "facing=east,end=true": {
+      "model": "meridian_decor:block/hanging_rope_red_end",
+      "y": 90
+    },
+    "facing=south,end=true": {
+      "model": "meridian_decor:block/hanging_rope_red_end",
+      "y": 180
+    },
+    "facing=west,end=true": {
+      "model": "meridian_decor:block/hanging_rope_red_end",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "meridian_decor:block/false_turf"
+    },
+    "facing=east": {
+      "model": "meridian_decor:block/false_turf",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "meridian_decor:block/false_turf",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "meridian_decor:block/false_turf",
+      "y": 270
+    }
+  }
+}

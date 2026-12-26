@@ -1,0 +1,34 @@
+{
+  "variants": {
+    "facing=north,end=true": {
+      "model": "meridian_decor:block/plum_stake_top"
+    },
+    "facing=east,end=true": {
+      "model": "meridian_decor:block/plum_stake_top",
+      "y": 90
+    },
+    "facing=south,end=true": {
+      "model": "meridian_decor:block/plum_stake_top",
+      "y": 180
+    },
+    "facing=west,end=true": {
+      "model": "meridian_decor:block/plum_stake_top",
+      "y": 270
+    },
+    "facing=north,end=false": {
+      "model": "meridian_decor:block/plum_stake"
+    },
+    "facing=east,end=false": {
+      "model": "meridian_decor:block/plum_stake",
+      "y": 90
+    },
+    "facing=south,end=false": {
+      "model": "meridian_decor:block/plum_stake",
+      "y": 180
+    },
+    "facing=west,end=false": {
+      "model": "meridian_decor:block/plum_stake",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "K": "minecraft:stone",
+    "Q": "minecraft:stone_bricks"
+  },
+  "pattern": [
+    "K",
+    "K",
+    "Q"
+  ],
+  "result": {
+    "id": "meridian_decor:stele_blank",
+    "count": 1
+  }
+}

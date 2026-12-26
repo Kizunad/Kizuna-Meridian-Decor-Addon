@@ -1,0 +1,212 @@
+{
+ "tile_roof_slope": [
+  "筒瓦坡面",
+  "Tile Roof Slope",
+  "四十五度的瓦坡，一格升一格，正面朝檐口。",
+  "A full-pitch run of roof tile, facing down toward the eaves."
+ ],
+ "tile_roof_hip": [
+  "筒瓦外转角",
+  "Tile Roof Hip",
+  "两面瓦坡在外角相交，斜脊压缝。",
+  "Where two slopes meet at an outside corner, capped by a hip ridge."
+ ],
+ "tile_roof_valley": [
+  "筒瓦天沟",
+  "Tile Roof Valley",
+  "两面瓦坡在内角相交，雨水顺沟走。",
+  "Where two slopes meet at an inside corner and shed rain down a gutter."
+ ],
+ "tile_roof_eave": [
+  "檐口",
+  "Tile Roof Eave",
+  "瓦当滴水齐全的最下一排，檐下露出椽头。",
+  "The lowest course, with end caps, drip tiles and rafter ends beneath."
+ ],
+ "wall_ridge": [
+  "墙脊",
+  "Wall Ridge",
+  "压在墙头上的一段瓦脊。",
+  "A length of tiled ridge to cap a wall."
+ ],
+ "main_ridge": [
+  "正脊",
+  "Main Ridge",
+  "屋顶最高的那道脊，两边自带半格瓦坡，用在进深为单数的屋顶。",
+  "The crown of the roof with a half slope on either side, for roofs an odd number of blocks deep."
+ ],
+ "main_ridge_even": [
+  "骑缝正脊",
+  "Seam Main Ridge",
+  "放在最上一排瓦坡的头顶，脊落在两格之间，用在进深为双数的屋顶。",
+  "Sits above the top slope and straddles the seam, for roofs an even number of blocks deep."
+ ],
+ "main_ridge_end": [
+  "正脊端头",
+  "Main Ridge End",
+  "正脊到山墙收头的一段，挂着博风板。",
+  "The last length of main ridge at a gable, with bargeboards."
+ ],
+ "sloping_ridge": [
+  "垂脊",
+  "Sloping Ridge",
+  "顺着山墙边往下走的脊，外侧挂博风板，分左右。",
+  "A ridge running down the gable edge over a bargeboard. Comes left or right."
+ ],
+ "upturned_eave": [
+  "翘角",
+  "Upturned Eave",
+  "檐口尽头挑起来的那一角，分左右。",
+  "The lifted end of an eave. Comes left or right."
+ ],
+ "upturned_corner": [
+  "转角翘角",
+  "Upturned Corner",
+  "两面檐口在屋角会合，斜着挑出去。",
+  "Two eaves meet at the corner of the building and sweep up and out."
+ ],
+ "ridge_beast": [
+  "蹲脊兽",
+  "Ridge Beast",
+  "独角小兽，蹲在脊上望着远处。",
+  "A small horned beast that keeps watch from a ridge."
+ ],
+ "sloping_ridge_beasts": [
+  "垂脊走兽",
+  "Sloping Ridge with Beasts",
+  "蹲着两只走兽的垂脊，分左右。",
+  "A sloping ridge with two beasts in file. Comes left or right."
+ ],
+ "ridge_dragon": [
+  "鸱吻",
+  "Ridge Dragon",
+  "张口咬住正脊，尾巴卷向天。搁在正脊端头的上一格。",
+  "It bites down on the main ridge, tail curled skyward. Place it above the ridge end."
+ ],
+ "ridge_dragon_even": [
+  "骑缝鸱吻",
+  "Seam Ridge Dragon",
+  "配骑缝正脊用的鸱吻，顶替最末一段脊。",
+  "A ridge dragon for the seam ridge, taking the place of its last length."
+ ],
+ "bracket_set": [
+  "柱头斗拱",
+  "Bracket Set",
+  "层层出跳，把屋檐的分量送到柱子上。",
+  "Stacked arms that step outward and hand the weight of the eaves to the column."
+ ],
+ "bracket_set_corner": [
+  "转角斗拱",
+  "Corner Bracket Set",
+  "屋角的斗拱，三个方向一起出跳。",
+  "The bracket set for a corner, reaching out three ways at once."
+ ],
+ "ice_crack_window": [
+  "冰裂纹花窗",
+  "Cracked-Ice Window",
+  "窗棂碎得没有规矩，看久了又觉得处处有规矩。",
+  "Its bars break like ice on a pond, and only look careless."
+ ],
+ "stepped_lattice_window": [
+  "步步锦花窗",
+  "Stepped Lattice Window",
+  "横竖棂条一步套一步，取步步高升的意思。",
+  "Bars set square within square, a wish for steady rise."
+ ],
+ "mullion_window": [
+  "直棂窗",
+  "Mullion Window",
+  "几根斜棱木条竖着一排，老房子和庙里多见。",
+  "A plain row of upright bars, common in temples and old houses."
+ ],
+ "railing": [
+  "寻杖栏杆",
+  "Handrail Balustrade",
+  "上有扶手，下有透空的华板。",
+  "A rounded handrail over openwork panels."
+ ],
+ "railing_post": [
+  "栏杆望柱",
+  "Balustrade Post",
+  "栏杆两头和转弯处的立柱。",
+  "The post that ends or turns a balustrade."
+ ],
+ "leaning_bench_rail": [
+  "美人靠",
+  "Leaning Bench Rail",
+  "坐在里头，背靠着往外弯的栏杆看水看街。",
+  "Sit inside and lean back over the water or the street."
+ ],
+ "eight_immortals_table": [
+  "八仙桌",
+  "Eight Immortals Table",
+  "四方大桌，一边坐两个人。",
+  "A broad square table that seats two to a side."
+ ],
+ "long_bench": [
+  "长凳",
+  "Long Bench",
+  "两人合坐，一人起身时另一人要留神。",
+  "Seats two. Mind yourself when the other one stands up."
+ ],
+ "square_stool": [
+  "方凳",
+  "Square Stool",
+  "不占地方，哪儿缺座就搬到哪儿。",
+  "Takes no room and goes wherever a seat is short."
+ ],
+ "round_back_chair": [
+  "圈椅",
+  "Round-Back Chair",
+  "椅圈从肩后一直顺到手边。",
+  "One curved rail runs from behind the shoulders down to the hands."
+ ],
+ "official_hat_chair": [
+  "官帽椅",
+  "Official's Hat Chair",
+  "搭脑两头出挑，像顶官帽，坐着不得不挺直腰。",
+  "The top rail juts out like an official's cap, and the back keeps you upright."
+ ],
+ "wine_jar": [
+  "酒坛",
+  "Wine Jar",
+  "红布扎口，肚上贴着方红纸。",
+  "Tied off with red cloth, with a square of red paper on its belly."
+ ],
+ "wine_jar_sealed": [
+  "泥封酒坛",
+  "Sealed Wine Jar",
+  "黄泥封口，还没到开坛的时候。",
+  "Stopped with clay. Its day has not come yet."
+ ],
+ "wine_jar_stack": [
+  "叠放酒坛",
+  "Stacked Wine Jars",
+  "两坛垫底，搁块木板再压一坛。",
+  "Two below, a plank across, and one more on top."
+ ],
+ "weapon_rack": [
+  "兵器架",
+  "Weapon Rack",
+  "空着的木架，卡口磨得发亮。",
+  "An empty wooden rack, its notches worn smooth."
+ ],
+ "weapon_rack_filled": [
+  "满架兵器",
+  "Stocked Weapon Rack",
+  "枪、朴刀、剑、棍各占一格。只作摆设。",
+  "Spear, long-hafted blade, sword and staff, one to a notch. For show only."
+ ],
+ "wooden_dummy": [
+  "木人桩",
+  "Wooden Dummy",
+  "三手一脚，挨打最多的那一段已经磨白。",
+  "Three arms and a leg, worn pale where the blows land."
+ ],
+ "main_ridge_hip_end": [
+  "四坡正脊端头",
+  "Hipped Ridge End",
+  "四面坡的屋顶上，正脊两头用它收住第三面瓦坡。",
+  "Closes the third slope at either end of the ridge on a hipped roof."
+ ]
+}

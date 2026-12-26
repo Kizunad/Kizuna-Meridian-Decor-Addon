@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": "minecraft:bamboo",
+    "T": "minecraft:string"
+  },
+  "pattern": [
+    "BBB",
+    "T T"
+  ],
+  "result": {
+    "id": "meridian_decor:shoulder_pole",
+    "count": 1
+  }
+}

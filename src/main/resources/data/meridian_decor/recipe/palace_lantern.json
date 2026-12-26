@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "H": "minecraft:torch",
+    "O": "minecraft:paper",
+    "P": "#minecraft:planks",
+    "S": "minecraft:stick",
+    "T": "minecraft:string"
+  },
+  "pattern": [
+    "PSP",
+    "OHO",
+    "PTP"
+  ],
+  "result": {
+    "id": "meridian_decor:palace_lantern",
+    "count": 1
+  }
+}

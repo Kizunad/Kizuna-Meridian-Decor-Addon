@@ -40,6 +40,15 @@ public final class DecorScenes implements FabricClientGameTest {
 
     @Override
     public void runTest(ClientGameTestContext context) {
+        if (ClientFrames.skipped("decor")) {
+            // 总结果由最后一个场景写：前面哪个没过都到不了这里。
+            try {
+                Files.writeString(Path.of("..", "decor-client-results.txt"), "success=true\n");
+            } catch (IOException failure) {
+                throw new UncheckedIOException(failure);
+            }
+            return;
+        }
         try (var world = context.worldBuilder().create()) {
             world.getConnection().waitForChunksRender();
             var host = world.getServer();

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "F": "minecraft:flower_pot",
+    "P": "#minecraft:planks"
+  },
+  "pattern": [
+    "PPP",
+    "F F",
+    "PPP"
+  ],
+  "result": {
+    "id": "meridian_decor:curio_shelf",
+    "count": 1
+  }
+}

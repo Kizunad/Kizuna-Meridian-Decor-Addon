@@ -1,0 +1,168 @@
+{
+  "type": "minecraft:notice",
+  "title": {
+    "translate": "guide.meridian_decor.palace"
+  },
+  "body": [
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:palace_wall"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.palace_wall",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.palace_wall.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:palace_wall_foot"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.palace_wall_foot",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.palace_wall_foot.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:terrace_edge"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.terrace_edge",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.terrace_edge.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:terrace_corner"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.terrace_corner",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.terrace_corner.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:terrace_inner_corner"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.terrace_inner_corner",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.terrace_inner_corner.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:terrace_spout"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.terrace_spout",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.terrace_spout.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:terrace_steps"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.terrace_steps",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.terrace_steps.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:terrace_ramp"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.terrace_ramp",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.terrace_ramp.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "meridian_decor:block/door_knocker"
+    },
+    "facing=east": {
+      "model": "meridian_decor:block/door_knocker",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "meridian_decor:block/door_knocker",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "meridian_decor:block/door_knocker",
+      "y": 270
+    }
+  }
+}

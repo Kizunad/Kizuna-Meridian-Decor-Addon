@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "L": "#minecraft:logs",
+    "T": "minecraft:string"
+  },
+  "pattern": [
+    "L",
+    "T",
+    "L"
+  ],
+  "result": {
+    "id": "meridian_decor:hitching_post",
+    "count": 1
+  }
+}

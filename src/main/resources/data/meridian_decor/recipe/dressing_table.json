@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": "#minecraft:planks",
+    "S": "minecraft:stick",
+    "X": "minecraft:chest",
+    "Y": "minecraft:copper_ingot"
+  },
+  "pattern": [
+    " Y ",
+    "PPP",
+    "SXS"
+  ],
+  "result": {
+    "id": "meridian_decor:dressing_table",
+    "count": 1
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=south": {
+      "model": "meridian_decor:block/abacus"
+    },
+    "facing=west": {
+      "model": "meridian_decor:block/abacus",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "meridian_decor:block/abacus",
+      "y": 180
+    },
+    "facing=east": {
+      "model": "meridian_decor:block/abacus",
+      "y": 270
+    }
+  }
+}

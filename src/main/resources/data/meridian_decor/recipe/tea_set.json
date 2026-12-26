@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": "#minecraft:planks",
+    "V": "minecraft:clay_ball"
+  },
+  "pattern": [
+    "VVV",
+    "PPP"
+  ],
+  "result": {
+    "id": "meridian_decor:tea_set",
+    "count": 1
+  }
+}

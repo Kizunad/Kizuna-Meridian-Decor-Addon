@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": "minecraft:candle",
+    "P": "#minecraft:planks",
+    "S": "minecraft:stick",
+    "W": "minecraft:red_wool",
+    "Y": "minecraft:copper_ingot"
+  },
+  "pattern": [
+    "CYC",
+    "PWP",
+    "S S"
+  ],
+  "result": {
+    "id": "meridian_decor:offering_table",
+    "count": 1
+  }
+}

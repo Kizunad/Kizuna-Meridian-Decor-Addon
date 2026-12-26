@@ -1,0 +1,22 @@
+{
+  "parent": "meridian_decor:block/palace_wall_foot",
+  "display": {
+    "gui": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.596,
+        0.596,
+        0.596
+      ]
+    }
+  }
+}

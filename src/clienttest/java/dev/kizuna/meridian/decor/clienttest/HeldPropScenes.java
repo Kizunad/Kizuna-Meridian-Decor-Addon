@@ -6,6 +6,8 @@ import java.io.IOException;
 import java.io.UncheckedIOException;
 import java.nio.file.Files;
 import java.nio.file.Path;
+import java.util.List;
+import java.util.Set;
 import net.fabricmc.fabric.api.client.gametest.v1.FabricClientGameTest;
 import net.fabricmc.fabric.api.client.gametest.v1.context.ClientGameTestContext;
 import net.fabricmc.fabric.api.client.gametest.v1.context.TestServerContext;
@@ -20,23 +22,26 @@ import net.minecraft.world.level.levelgen.Heightmap;
 import net.minecraft.world.phys.BlockHitResult;
 import net.minecraft.world.phys.Vec3;
 
-/** 手持物实拍：第一人称拿着、第三人称前后看、右键摆上桌、绕桌一圈、敲一下收走；会发光的再在夜里摆一遍。每刻一帧。 */
+/** 手持物实拍：第三人称前后看、右键摆上桌、绕桌一圈、敲一下收走；会发光的再在夜里摆一遍。每刻一帧。 */
 public final class HeldPropScenes implements FabricClientGameTest {
     private static final Path FRAMES = Path.of("..", "decor-frames");
     private static final int WIDTH = 1280;
     private static final int HEIGHT = 720;
     private static final int GROUND = 12;
     private static final int SETTLE = 40;
-    private static final int HOLD = 40;
-    private static final int ORBIT = 100;
-    private static final int CLICK = 10;
-    private static final int LOOK_UP = 20;
+    private static final int HOLD = 24;
+    private static final int ORBIT = 48;
+    private static final int CLICK = 6;
+    private static final int LOOK_UP = 14;
     private static final int DAY = 3000;
     private static final int NIGHT = 18000;
     private static final double EYE = 1.62;
 
     @Override
     public void runTest(ClientGameTestContext context) {
+        if (ClientFrames.skipped("held")) {
+            return;
+        }
         try (var world = context.worldBuilder().create()) {
             world.getConnection().waitForChunksRender();
             var host = world.getServer();
@@ -57,8 +62,11 @@ public final class HeldPropScenes implements FabricClientGameTest {
             context.runOnClient(client -> client.gui.setScreen(null));
             context.runOnClient(ClientFrames::hideHud);
             Files.createDirectories(FRAMES);
+            // 只拍点了名的：-PdecorHeld=guqin,xiao；不写就全拍。
+            var wanted = System.getProperty("decor.held", "");
             for (var block : Props.all()) {
-                if (block.spec().handheld()) {
+                if (block.spec().handheld()
+                        && (wanted.isEmpty() || Set.of(wanted.split(",")).contains(block.spec().id()))) {
                     film(context, host, table, block);
                 }
             }
@@ -131,20 +139,13 @@ public final class HeldPropScenes implements FabricClientGameTest {
         stand(host, surface);
         context.runOnClient(ClientFrames::showHud);
         context.waitTicks(SETTLE);
-        for (var camera : CameraType.values()) {
-            if (camera == CameraType.THIRD_PERSON_BACK) {
-                // 转身背着桌子走开几步，前后两个机位都不被桌子挡。
-                look(host, surface.add(0, -1, 6), surface.add(0, 1.2, 10));
-                context.runOnClient(ClientFrames::hideHud);
-            }
+        // 转身背着桌子走开几步，前后两个机位都不被桌子挡。第一人称整包里看不到手，不拍。
+        look(host, surface.add(0, -1, 6), surface.add(0, 1.2, 10));
+        context.runOnClient(ClientFrames::hideHud);
+        for (var camera : List.of(CameraType.THIRD_PERSON_BACK, CameraType.THIRD_PERSON_FRONT)) {
             context.runOnClient(client -> client.options.setCameraType(camera));
             context.waitTicks(camera == CameraType.THIRD_PERSON_BACK ? SETTLE : 4);
             for (int i = 0; i < HOLD; i++) {
-                if (camera == CameraType.FIRST_PERSON) {
-                    // 整包里第一人称画的是全身，手垂在视野下面：慢慢低头，把手和东西看进来。
-                    double down = Math.min(1, 2.0 * i / HOLD);
-                    look(host, surface.add(0, -1, 2.4), surface.add(0, .1 - .7 * down, 1.7 * down));
-                }
                 shoot(context, take + camera.ordinal(), i);
             }
         }

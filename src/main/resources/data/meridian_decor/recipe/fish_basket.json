@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": "minecraft:bamboo",
+    "T": "minecraft:string",
+    "f": "#minecraft:fishes"
+  },
+  "pattern": [
+    "BTB",
+    "BfB",
+    " B "
+  ],
+  "result": {
+    "id": "meridian_decor:fish_basket",
+    "count": 1
+  }
+}

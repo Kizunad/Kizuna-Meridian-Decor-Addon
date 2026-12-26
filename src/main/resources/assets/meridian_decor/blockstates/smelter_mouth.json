@@ -1,0 +1,34 @@
+{
+  "variants": {
+    "facing=north,lit=true": {
+      "model": "meridian_decor:block/smelter_mouth"
+    },
+    "facing=east,lit=true": {
+      "model": "meridian_decor:block/smelter_mouth",
+      "y": 90
+    },
+    "facing=south,lit=true": {
+      "model": "meridian_decor:block/smelter_mouth",
+      "y": 180
+    },
+    "facing=west,lit=true": {
+      "model": "meridian_decor:block/smelter_mouth",
+      "y": 270
+    },
+    "facing=north,lit=false": {
+      "model": "meridian_decor:block/smelter_mouth_cold"
+    },
+    "facing=east,lit=false": {
+      "model": "meridian_decor:block/smelter_mouth_cold",
+      "y": 90
+    },
+    "facing=south,lit=false": {
+      "model": "meridian_decor:block/smelter_mouth_cold",
+      "y": 180
+    },
+    "facing=west,lit=false": {
+      "model": "meridian_decor:block/smelter_mouth_cold",
+      "y": 270
+    }
+  }
+}

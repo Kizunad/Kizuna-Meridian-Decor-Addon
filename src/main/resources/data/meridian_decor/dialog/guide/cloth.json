@@ -7,6 +7,86 @@
     {
       "type": "minecraft:item",
       "item": {
+        "id": "meridian_decor:hanging_rope_red"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.hanging_rope_red",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.hanging_rope_red.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:hanging_rope_plain"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.hanging_rope_plain",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.hanging_rope_plain.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:hanging_silk_red"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.hanging_silk_red",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.hanging_silk_red.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:hanging_silk_plain"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.hanging_silk_plain",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.hanging_silk_plain.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
         "id": "meridian_decor:cloth_bolt_hanging_indigo"
       },
       "description": {
@@ -14,13 +94,14 @@
           "translate": "block.meridian_decor.cloth_bolt_hanging_indigo",
           "extra": [
             {
-              "text": "  "
+              "text": "\n"
             },
             {
               "translate": "block.meridian_decor.cloth_bolt_hanging_indigo.description"
             }
           ]
-        }
+        },
+        "width": 242
       }
     },
     {
@@ -33,13 +114,14 @@
           "translate": "block.meridian_decor.cloth_bolt_hanging_slate",
           "extra": [
             {
-              "text": "  "
+              "text": "\n"
             },
             {
               "translate": "block.meridian_decor.cloth_bolt_hanging_slate.description"
             }
           ]
-        }
+        },
+        "width": 242
       }
     },
     {
@@ -52,13 +134,14 @@
           "translate": "block.meridian_decor.cloth_bolt_hanging_madder",
           "extra": [
             {
-              "text": "  "
+              "text": "\n"
             },
             {
               "translate": "block.meridian_decor.cloth_bolt_hanging_madder.description"
             }
           ]
-        }
+        },
+        "width": 242
       }
     },
     {
@@ -71,13 +154,14 @@
           "translate": "block.meridian_decor.cloth_bolt_hanging_rose",
           "extra": [
             {
-              "text": "  "
+              "text": "\n"
             },
             {
               "translate": "block.meridian_decor.cloth_bolt_hanging_rose.description"
             }
           ]
-        }
+        },
+        "width": 242
       }
     },
     {
@@ -90,13 +174,14 @@
           "translate": "block.meridian_decor.cloth_bolt_hanging_gardenia",
           "extra": [
             {
-              "text": "  "
+              "text": "\n"
             },
             {
               "translate": "block.meridian_decor.cloth_bolt_hanging_gardenia.description"
             }
           ]
-        }
+        },
+        "width": 242
       }
     },
     {
@@ -109,13 +194,14 @@
           "translate": "block.meridian_decor.cloth_bolt_hanging_plain",
           "extra": [
             {
-              "text": "  "
+              "text": "\n"
             },
             {
               "translate": "block.meridian_decor.cloth_bolt_hanging_plain.description"
             }
           ]
-        }
+        },
+        "width": 242
       }
     },
     {
@@ -128,13 +214,14 @@
           "translate": "block.meridian_decor.cloth_awning_sag_cream",
           "extra": [
             {
-              "text": "  "
+              "text": "\n"
             },
             {
               "translate": "block.meridian_decor.cloth_awning_sag_cream.description"
             }
           ]
-        }
+        },
+        "width": 242
       }
     },
     {
@@ -147,13 +234,14 @@
           "translate": "block.meridian_decor.cloth_awning_sag_ochre",
           "extra": [
             {
-              "text": "  "
+              "text": "\n"
             },
             {
               "translate": "block.meridian_decor.cloth_awning_sag_ochre.description"
             }
           ]
-        }
+        },
+        "width": 242
       }
     },
     {
@@ -166,13 +254,14 @@
           "translate": "block.meridian_decor.cloth_awning_sag_slate",
           "extra": [
             {
-              "text": "  "
+              "text": "\n"
             },
             {
               "translate": "block.meridian_decor.cloth_awning_sag_slate.description"
             }
           ]
-        }
+        },
+        "width": 242
       }
     },
     {
@@ -185,13 +274,14 @@
           "translate": "block.meridian_decor.cloth_awning_lean_cream",
           "extra": [
             {
-              "text": "  "
+              "text": "\n"
             },
             {
               "translate": "block.meridian_decor.cloth_awning_lean_cream.description"
             }
           ]
-        }
+        },
+        "width": 242
       }
     },
     {
@@ -204,13 +294,14 @@
           "translate": "block.meridian_decor.cloth_awning_lean_ochre",
           "extra": [
             {
-              "text": "  "
+              "text": "\n"
             },
             {
               "translate": "block.meridian_decor.cloth_awning_lean_ochre.description"
             }
           ]
-        }
+        },
+        "width": 242
       }
     },
     {
@@ -223,13 +314,14 @@
           "translate": "block.meridian_decor.cloth_awning_lean_slate",
           "extra": [
             {
-              "text": "  "
+              "text": "\n"
             },
             {
               "translate": "block.meridian_decor.cloth_awning_lean_slate.description"
             }
           ]
-        }
+        },
+        "width": 242
       }
     },
     {
@@ -242,13 +334,14 @@
           "translate": "block.meridian_decor.cloth_awning_gable_cream",
           "extra": [
             {
-              "text": "  "
+              "text": "\n"
             },
             {
               "translate": "block.meridian_decor.cloth_awning_gable_cream.description"
             }
           ]
-        }
+        },
+        "width": 242
       }
     },
     {
@@ -261,13 +354,14 @@
           "translate": "block.meridian_decor.cloth_awning_gable_ochre",
           "extra": [
             {
-              "text": "  "
+              "text": "\n"
             },
             {
               "translate": "block.meridian_decor.cloth_awning_gable_ochre.description"
             }
           ]
-        }
+        },
+        "width": 242
       }
     },
     {
@@ -280,13 +374,14 @@
           "translate": "block.meridian_decor.cloth_awning_gable_slate",
           "extra": [
             {
-              "text": "  "
+              "text": "\n"
             },
             {
               "translate": "block.meridian_decor.cloth_awning_gable_slate.description"
             }
           ]
-        }
+        },
+        "width": 242
       }
     }
   ]

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "T": "minecraft:string",
+    "V": "minecraft:clay_ball"
+  },
+  "pattern": [
+    " T ",
+    "V V",
+    " V "
+  ],
+  "result": {
+    "id": "meridian_decor:oil_lamp",
+    "count": 2
+  }
+}

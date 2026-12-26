@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "L": "#minecraft:logs",
+    "T": "minecraft:string"
+  },
+  "pattern": [
+    "LLL",
+    "TTT",
+    "LLL"
+  ],
+  "result": {
+    "id": "meridian_decor:palisade",
+    "count": 6
+  }
+}

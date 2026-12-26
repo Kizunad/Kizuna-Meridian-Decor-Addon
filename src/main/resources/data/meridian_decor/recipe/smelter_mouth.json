@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "C": "minecraft:campfire",
+    "K": "minecraft:bricks"
+  },
+  "pattern": [
+    "KKK",
+    "KCK",
+    "KKK"
+  ],
+  "result": {
+    "id": "meridian_decor:smelter_mouth",
+    "count": 1
+  }
+}

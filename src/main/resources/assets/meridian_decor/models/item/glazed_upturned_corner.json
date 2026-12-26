@@ -1,0 +1,22 @@
+{
+  "parent": "meridian_decor:block/glazed_upturned_corner",
+  "display": {
+    "gui": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        -2.46,
+        0.7,
+        0
+      ],
+      "scale": [
+        0.435,
+        0.435,
+        0.435
+      ]
+    }
+  }
+}

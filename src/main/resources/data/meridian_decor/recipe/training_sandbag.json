@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "L": "#minecraft:logs",
+    "U": "minecraft:leather",
+    "s": "minecraft:sand"
+  },
+  "pattern": [
+    "LLL",
+    "LUL",
+    "LsL"
+  ],
+  "result": {
+    "id": "meridian_decor:training_sandbag",
+    "count": 1
+  }
+}

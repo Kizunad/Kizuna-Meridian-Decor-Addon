@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "B": "minecraft:bamboo",
+    "S": "minecraft:stick",
+    "T": "minecraft:string"
+  },
+  "pattern": [
+    "SSS",
+    "BTB",
+    "BTB"
+  ],
+  "result": {
+    "id": "meridian_decor:bamboo_blind",
+    "count": 2
+  }
+}

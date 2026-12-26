@@ -14,13 +14,14 @@
           "translate": "block.meridian_decor.bracket_set",
           "extra": [
             {
-              "text": "  "
+              "text": "\n"
             },
             {
               "translate": "block.meridian_decor.bracket_set.description"
             }
           ]
-        }
+        },
+        "width": 242
       }
     },
     {
@@ -33,13 +34,14 @@
           "translate": "block.meridian_decor.bracket_set_corner",
           "extra": [
             {
-              "text": "  "
+              "text": "\n"
             },
             {
               "translate": "block.meridian_decor.bracket_set_corner.description"
             }
           ]
-        }
+        },
+        "width": 242
       }
     },
     {
@@ -52,13 +54,14 @@
           "translate": "block.meridian_decor.ice_crack_window",
           "extra": [
             {
-              "text": "  "
+              "text": "\n"
             },
             {
               "translate": "block.meridian_decor.ice_crack_window.description"
             }
           ]
-        }
+        },
+        "width": 242
       }
     },
     {
@@ -71,13 +74,14 @@
           "translate": "block.meridian_decor.stepped_lattice_window",
           "extra": [
             {
-              "text": "  "
+              "text": "\n"
             },
             {
               "translate": "block.meridian_decor.stepped_lattice_window.description"
             }
           ]
-        }
+        },
+        "width": 242
       }
     },
     {
@@ -90,13 +94,14 @@
           "translate": "block.meridian_decor.mullion_window",
           "extra": [
             {
-              "text": "  "
+              "text": "\n"
             },
             {
               "translate": "block.meridian_decor.mullion_window.description"
             }
           ]
-        }
+        },
+        "width": 242
       }
     },
     {
@@ -109,13 +114,14 @@
           "translate": "block.meridian_decor.railing",
           "extra": [
             {
-              "text": "  "
+              "text": "\n"
             },
             {
               "translate": "block.meridian_decor.railing.description"
             }
           ]
-        }
+        },
+        "width": 242
       }
     },
     {
@@ -128,13 +134,14 @@
           "translate": "block.meridian_decor.railing_post",
           "extra": [
             {
-              "text": "  "
+              "text": "\n"
             },
             {
               "translate": "block.meridian_decor.railing_post.description"
             }
           ]
-        }
+        },
+        "width": 242
       }
     },
     {
@@ -147,13 +154,234 @@
           "translate": "block.meridian_decor.leaning_bench_rail",
           "extra": [
             {
-              "text": "  "
+              "text": "\n"
             },
             {
               "translate": "block.meridian_decor.leaning_bench_rail.description"
             }
           ]
-        }
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:lattice_door"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.lattice_door",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.lattice_door.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:bamboo_blind"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.bamboo_blind",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.bamboo_blind.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:stone_railing"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.stone_railing",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.stone_railing.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:stone_railing_post"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.stone_railing_post",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.stone_railing_post.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:beam_brace"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.beam_brace",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.beam_brace.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:palisade"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.palisade",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.palisade.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:palisade_top"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.palisade_top",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.palisade_top.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:cloth_curtain"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.cloth_curtain",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.cloth_curtain.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:paper_window"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.paper_window",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.paper_window.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:moon_gate"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.moon_gate",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.moon_gate.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:drum_door_stone"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.drum_door_stone",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.drum_door_stone.description"
+            }
+          ]
+        },
+        "width": 242
       }
     }
   ]

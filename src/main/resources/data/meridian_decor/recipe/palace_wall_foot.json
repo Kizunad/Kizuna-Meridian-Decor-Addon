@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "K": "minecraft:stone_bricks",
+    "Z": "minecraft:red_terracotta"
+  },
+  "pattern": [
+    "ZZZ",
+    "KKK",
+    "KKK"
+  ],
+  "result": {
+    "id": "meridian_decor:palace_wall_foot",
+    "count": 6
+  }
+}

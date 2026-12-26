@@ -1,0 +1,49 @@
+{
+ "parts": {
+  "lattice_door": ["隔扇门", "Lattice Door", "上半糊纸透光，下半是实心裙板，一推就开。", "Papered lattice above to let in the light, solid panels below. Opens at a push."],
+  "bamboo_blind": ["竹帘", "Bamboo Blind", "挂在梁下遮日头。右键卷起，再点放下。", "Hangs from a beam against the sun. Right-click to roll it up or let it down."],
+  "stone_railing": ["白石栏杆", "White Stone Balustrade", "整块白石凿出扶手和栏板，多用在高台四周。", "Handrail and panel cut from a single slab, set around high terraces."],
+  "stone_railing_post": ["白石望柱", "White Stone Post", "柱头圆润，自己接上旁边的白石栏杆。", "Round-capped, and joins the white stone balustrades beside it."],
+  "beam_brace": ["雀替", "Beam Brace", "撑在柱子和横梁的夹角里。点着柱子的侧面放。", "Fills the corner between column and beam. Place it against the side of a column."],
+  "palisade": ["寨墙木桩", "Palisade Logs", "去了枝的整根圆木，三根一捆扎成墙。", "Whole trimmed logs, lashed three abreast into a wall."],
+  "palisade_top": ["寨墙尖桩", "Palisade Points", "寨墙最上面那一截，桩头削尖，翻不过去。", "The sharpened top course of a palisade. Nobody hops over it."],
+  "smelter_mouth": ["炉口", "Smelter Mouth", "膛里还压着余火。用锹盖灭，用打火石再点着。", "Embers still glow inside. Smother them with a shovel, or relight them with flint and steel."],
+  "hanging_rope_red": ["垂绳（红）", "Hanging Rope (Red)", "一段接一段往下挂，最末一段自己带穗。能攀。", "Hang it length below length; the last one grows a tassel. Can be climbed."],
+  "hanging_rope_plain": ["垂绳（素）", "Hanging Rope (Plain)", "井口、货栈、崖边都用得上的粗麻绳。能攀。", "Coarse hemp for wells, warehouses and cliff edges. Can be climbed."],
+  "hanging_silk_red": ["垂绸（红）", "Hanging Silk (Red)", "逢喜事从檐下一直垂到门口。", "Let down from the eaves to the door on happy days."],
+  "hanging_silk_plain": ["垂绸（素）", "Hanging Silk (Plain)", "没染过的绸子，灵堂和静室里常见。", "Undyed silk, for mourning halls and quiet rooms."]
+ },
+ "props": {
+  "moon_gate": ["月洞门", "Moon Gate", "粉墙上开一个满月，人从月亮里走过去。", "A full moon cut through a white wall, and you walk through it."],
+  "salt_sack": ["盐包", "Salt Sack", "口子缝死，贴着红封，一路不能沾水。", "Sewn shut under a red seal, and kept dry the whole way."],
+  "salt_sack_stack": ["盐包（三包）", "Salt Sacks (Three)", "卸船时随手撂下的三包，等人来点数。", "Three dropped off the boat, waiting for someone to count them."],
+  "hemp_sack": ["麻袋", "Hemp Sack", "装满粮食扎紧口，立在墙角自己站得住。", "Full of grain and tied at the neck, it stands up by itself."],
+  "hemp_sack_stack": ["麻袋（三只）", "Hemp Sacks (Three)", "底下两只压扁了，上头那只还在往下滑。", "The lower two have gone flat and the top one is still sliding."],
+  "box_bellows": ["手拉风箱", "Box Bellows", "推拉都出风。风嘴对着炉口摆，右键拉一下。", "Blows on both strokes. Point the nozzle at a smelter and right-click to pull."],
+  "drum_door_stone": ["石鼓门墩", "Drum Door Stone", "立在大门两侧，鼓面被摸得发亮。", "Stands at either side of a gate, its face rubbed smooth by hands."],
+  "folding_screen": ["屏风", "Folding Screen", "两扇一折，画着远山。几架接着摆就是一长道。", "Two leaves painted with far hills. Set several in a row for a longer one."],
+  "long_table": ["条案", "Long Side Table", "两头翘起，靠墙摆，上头供瓶供炉。", "Upturned at the ends and set along a wall, for vases and burners."],
+  "scroll_shelf": ["书架", "Scroll Shelf", "线装书平放，画轴斜插，主人自己才找得着。", "Bound books lie flat and scrolls go where they fit. Only the owner can find anything."],
+  "curio_shelf": ["博古架", "Curio Shelf", "格子大小不一，各放一件舍不得收起来的东西。", "Uneven niches, each holding something too dear to put away."],
+  "medicine_cabinet": ["百子药柜", "Medicine Cabinet", "一屉一味药，抓药的伙计闭着眼也拉得准。", "One drawer, one herb. The clerk can find them with eyes shut."],
+  "shop_counter": ["柜台", "Shop Counter", "对着客人的一面是整块挡板，几个并排就是一条长柜。", "A solid front faces the customer. Set several side by side for a long counter."]
+ },
+ "glazed": {
+  "tile_roof_slope": ["黄琉璃坡面", "Yellow Glazed Roof Slope", "上了黄釉的瓦坡，日头底下晃眼。", "Yellow-glazed roofing that dazzles in the sun."],
+  "tile_roof_hip": ["黄琉璃外转角", "Yellow Glazed Roof Hip", "两面黄瓦在屋角外侧相交，斜脊盖住接缝。", "Two yellow slopes meeting at an outside corner under a hip ridge."],
+  "tile_roof_valley": ["黄琉璃天沟", "Yellow Glazed Roof Valley", "两面黄瓦往里相交，雨水从这条沟里流下去。", "Two yellow slopes meeting inward, with a gutter for the rain."],
+  "tile_roof_eave": ["黄琉璃檐口", "Yellow Glazed Roof Eave", "最下一排黄瓦，瓦当和滴水也都上了釉。", "The lowest yellow course, its end caps and drip tiles glazed too."],
+  "wall_ridge": ["黄琉璃墙脊", "Yellow Glazed Wall Ridge", "宫墙顶上压的那道黄脊。", "The yellow ridge that caps a palace wall."],
+  "main_ridge": ["黄琉璃正脊", "Yellow Glazed Main Ridge", "殿顶最高的一道黄脊，用在进深为单数的屋顶。", "The yellow crown of a hall, for roofs an odd number of blocks deep."],
+  "main_ridge_even": ["黄琉璃骑缝正脊", "Yellow Glazed Seam Ridge", "脊落在两格之间，用在进深为双数的黄瓦顶。", "Straddles the seam, for yellow roofs an even number of blocks deep."],
+  "main_ridge_end": ["黄琉璃正脊端头", "Yellow Glazed Ridge End", "黄脊到山墙收头，底下挂博风板。", "Where the yellow ridge stops at a gable, over its bargeboards."],
+  "main_ridge_hip_end": ["黄琉璃四坡正脊端头", "Yellow Glazed Hipped Ridge End", "四坡黄瓦顶的正脊在这里收住，接两道斜脊。", "Ends the ridge of a hipped yellow roof, where two hip ridges run up to it."],
+  "sloping_ridge": ["黄琉璃垂脊", "Yellow Glazed Sloping Ridge", "沿黄瓦顶的山墙边垂下来，分左右。", "Runs down the gable edge of a yellow roof. Comes left or right."],
+  "sloping_ridge_beasts": ["黄琉璃垂脊走兽", "Yellow Glazed Ridge with Beasts", "两只上了黄釉的走兽，一前一后蹲在垂脊上，分左右。", "Two glazed beasts in file down a sloping ridge. Comes left or right."],
+  "upturned_eave": ["黄琉璃翘角", "Yellow Glazed Upturned Eave", "黄瓦檐口的尽头，底下露出彩画的梁头，分左右。", "The lifted end of a yellow eave, a painted beam end beneath. Comes left or right."],
+  "upturned_corner": ["黄琉璃转角翘角", "Yellow Glazed Upturned Corner", "两面黄檐在屋角会合，挑得老远。", "Two yellow eaves meet at the corner and sweep far out."],
+  "ridge_beast": ["黄琉璃蹲脊兽", "Yellow Glazed Ridge Beast", "披一身黄釉，蹲在宫墙头上不挪窝。", "Glazed yellow all over, it has not moved from the palace wall."],
+  "ridge_dragon": ["黄琉璃鸱吻", "Yellow Glazed Ridge Dragon", "殿脊两头的大吻，防火的念想全在它身上。搁在正脊端头的上一格。", "Guards a hall against fire from the end of its ridge. Place it above the ridge end."],
+  "ridge_dragon_even": ["黄琉璃骑缝鸱吻", "Yellow Glazed Seam Dragon", "配黄琉璃骑缝正脊，顶替最末一段。", "Goes with the yellow seam ridge, in place of its last length."]
+ }
+}

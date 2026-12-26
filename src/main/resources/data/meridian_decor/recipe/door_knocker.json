@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "G": "minecraft:gold_nugget",
+    "Y": "minecraft:copper_ingot"
+  },
+  "pattern": [
+    "GYG",
+    " Y "
+  ],
+  "result": {
+    "id": "meridian_decor:door_knocker",
+    "count": 2
+  }
+}
