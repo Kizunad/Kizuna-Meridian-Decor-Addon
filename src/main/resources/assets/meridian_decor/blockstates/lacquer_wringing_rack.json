@@ -1,0 +1,39 @@
+{
+ "multipart": [
+  {
+   "when": {
+    "facing": "north"
+   },
+   "apply": {
+    "model": "meridian_decor:block/lacquer_wringing_rack",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "east"
+   },
+   "apply": {
+    "model": "meridian_decor:block/lacquer_wringing_rack",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "south"
+   },
+   "apply": {
+    "model": "meridian_decor:block/lacquer_wringing_rack"
+   }
+  },
+  {
+   "when": {
+    "facing": "west"
+   },
+   "apply": {
+    "model": "meridian_decor:block/lacquer_wringing_rack",
+    "y": 90
+   }
+  }
+ ]
+}

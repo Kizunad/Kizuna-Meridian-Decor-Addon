@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "E": "minecraft:wheat",
+    "F": "minecraft:feather",
+    "P": "#minecraft:planks",
+    "S": "minecraft:stick"
+  },
+  "pattern": [
+    "EEE",
+    "PFP",
+    "S S"
+  ],
+  "result": {
+    "id": "meridian_decor:hen_coop",
+    "count": 1
+  }
+}

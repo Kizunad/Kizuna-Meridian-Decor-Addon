@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": "minecraft:copper_ingot",
+    "P": "#minecraft:planks",
+    "c": "minecraft:copper_nugget"
+  },
+  "pattern": [
+    "cCc",
+    "PPP",
+    "cCc"
+  ],
+  "result": {
+    "id": "meridian_decor:gear_peg_rack",
+    "count": 1
+  }
+}

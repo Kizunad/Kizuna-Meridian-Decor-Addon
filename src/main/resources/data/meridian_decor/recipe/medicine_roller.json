@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "K": "minecraft:stone",
+    "N": "minecraft:iron_nugget",
+    "S": "minecraft:stick"
+  },
+  "pattern": [
+    " S ",
+    "NIN",
+    " K "
+  ],
+  "result": {
+    "id": "meridian_decor:medicine_roller",
+    "count": 1
+  }
+}

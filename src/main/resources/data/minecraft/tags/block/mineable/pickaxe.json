@@ -55,6 +55,10 @@
     "#meridian_decor:jianmu_pickaxe",
     "#meridian_decor:relics_a_pickaxe",
     "#meridian_decor:relics_c_pickaxe",
-    "#meridian_decor:training_pickaxe"
+    "#meridian_decor:training_pickaxe",
+    "#meridian_decor:sects_a_pickaxe",
+    "#meridian_decor:warprops_pickaxe",
+    "#meridian_decor:sectprops_b_pickaxe",
+    "#meridian_decor:sectprops_c_pickaxe"
   ]
 }

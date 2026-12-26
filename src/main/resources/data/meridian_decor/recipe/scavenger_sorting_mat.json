@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "N": "minecraft:iron_nugget",
+    "c": "minecraft:copper_nugget",
+    "w": "minecraft:light_gray_wool"
+  },
+  "pattern": [
+    "NcN",
+    "www"
+  ],
+  "result": {
+    "id": "meridian_decor:scavenger_sorting_mat",
+    "count": 1
+  }
+}

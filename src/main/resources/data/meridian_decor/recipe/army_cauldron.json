@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": "minecraft:copper_ingot",
+    "I": "minecraft:iron_ingot",
+    "h": "#minecraft:coals"
+  },
+  "pattern": [
+    "I I",
+    "ChC",
+    "III"
+  ],
+  "result": {
+    "id": "meridian_decor:army_cauldron",
+    "count": 1
+  }
+}

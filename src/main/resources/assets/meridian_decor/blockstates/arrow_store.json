@@ -1,0 +1,179 @@
+{
+ "multipart": [
+  {
+   "when": {
+    "facing": "north"
+   },
+   "apply": {
+    "model": "meridian_decor:block/arrow_store"
+   }
+  },
+  {
+   "when": {
+    "facing": "north"
+   },
+   "apply": {
+    "model": "meridian_decor:block/arrow_store_2"
+   }
+  },
+  {
+   "when": {
+    "facing": "north"
+   },
+   "apply": {
+    "model": "meridian_decor:block/arrow_store_3"
+   }
+  },
+  {
+   "when": {
+    "facing": "north"
+   },
+   "apply": {
+    "model": "meridian_decor:block/arrow_store_4"
+   }
+  },
+  {
+   "when": {
+    "facing": "north"
+   },
+   "apply": {
+    "model": "meridian_decor:block/arrow_store_5"
+   }
+  },
+  {
+   "when": {
+    "facing": "east"
+   },
+   "apply": {
+    "model": "meridian_decor:block/arrow_store",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east"
+   },
+   "apply": {
+    "model": "meridian_decor:block/arrow_store_2",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east"
+   },
+   "apply": {
+    "model": "meridian_decor:block/arrow_store_3",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east"
+   },
+   "apply": {
+    "model": "meridian_decor:block/arrow_store_4",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east"
+   },
+   "apply": {
+    "model": "meridian_decor:block/arrow_store_5",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "south"
+   },
+   "apply": {
+    "model": "meridian_decor:block/arrow_store",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south"
+   },
+   "apply": {
+    "model": "meridian_decor:block/arrow_store_2",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south"
+   },
+   "apply": {
+    "model": "meridian_decor:block/arrow_store_3",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south"
+   },
+   "apply": {
+    "model": "meridian_decor:block/arrow_store_4",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south"
+   },
+   "apply": {
+    "model": "meridian_decor:block/arrow_store_5",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "west"
+   },
+   "apply": {
+    "model": "meridian_decor:block/arrow_store",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west"
+   },
+   "apply": {
+    "model": "meridian_decor:block/arrow_store_2",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west"
+   },
+   "apply": {
+    "model": "meridian_decor:block/arrow_store_3",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west"
+   },
+   "apply": {
+    "model": "meridian_decor:block/arrow_store_4",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west"
+   },
+   "apply": {
+    "model": "meridian_decor:block/arrow_store_5",
+    "y": 270
+   }
+  }
+ ]
+}

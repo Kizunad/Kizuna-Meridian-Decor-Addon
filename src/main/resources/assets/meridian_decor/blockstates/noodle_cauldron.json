@@ -1,0 +1,316 @@
+{
+ "multipart": [
+  {
+   "when": {
+    "facing": "north",
+    "part": "0"
+   },
+   "apply": {
+    "model": "meridian_decor:block/noodle_cauldron"
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "part": "0"
+   },
+   "apply": {
+    "model": "meridian_decor:block/noodle_cauldron_2"
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "part": "0"
+   },
+   "apply": {
+    "model": "meridian_decor:block/noodle_cauldron_3"
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "part": "0"
+   },
+   "apply": {
+    "model": "meridian_decor:block/noodle_cauldron_4"
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "part": "0"
+   },
+   "apply": {
+    "model": "meridian_decor:block/noodle_cauldron_5"
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "part": "0"
+   },
+   "apply": {
+    "model": "meridian_decor:block/noodle_cauldron_6"
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "part": "0"
+   },
+   "apply": {
+    "model": "meridian_decor:block/noodle_cauldron_7"
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "part": "0"
+   },
+   "apply": {
+    "model": "meridian_decor:block/noodle_cauldron_8"
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "part": "0"
+   },
+   "apply": {
+    "model": "meridian_decor:block/noodle_cauldron",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "part": "0"
+   },
+   "apply": {
+    "model": "meridian_decor:block/noodle_cauldron_2",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "part": "0"
+   },
+   "apply": {
+    "model": "meridian_decor:block/noodle_cauldron_3",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "part": "0"
+   },
+   "apply": {
+    "model": "meridian_decor:block/noodle_cauldron_4",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "part": "0"
+   },
+   "apply": {
+    "model": "meridian_decor:block/noodle_cauldron_5",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "part": "0"
+   },
+   "apply": {
+    "model": "meridian_decor:block/noodle_cauldron_6",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "part": "0"
+   },
+   "apply": {
+    "model": "meridian_decor:block/noodle_cauldron_7",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "part": "0"
+   },
+   "apply": {
+    "model": "meridian_decor:block/noodle_cauldron_8",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "part": "0"
+   },
+   "apply": {
+    "model": "meridian_decor:block/noodle_cauldron",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "part": "0"
+   },
+   "apply": {
+    "model": "meridian_decor:block/noodle_cauldron_2",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "part": "0"
+   },
+   "apply": {
+    "model": "meridian_decor:block/noodle_cauldron_3",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "part": "0"
+   },
+   "apply": {
+    "model": "meridian_decor:block/noodle_cauldron_4",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "part": "0"
+   },
+   "apply": {
+    "model": "meridian_decor:block/noodle_cauldron_5",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "part": "0"
+   },
+   "apply": {
+    "model": "meridian_decor:block/noodle_cauldron_6",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "part": "0"
+   },
+   "apply": {
+    "model": "meridian_decor:block/noodle_cauldron_7",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "part": "0"
+   },
+   "apply": {
+    "model": "meridian_decor:block/noodle_cauldron_8",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "part": "0"
+   },
+   "apply": {
+    "model": "meridian_decor:block/noodle_cauldron",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "part": "0"
+   },
+   "apply": {
+    "model": "meridian_decor:block/noodle_cauldron_2",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "part": "0"
+   },
+   "apply": {
+    "model": "meridian_decor:block/noodle_cauldron_3",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "part": "0"
+   },
+   "apply": {
+    "model": "meridian_decor:block/noodle_cauldron_4",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "part": "0"
+   },
+   "apply": {
+    "model": "meridian_decor:block/noodle_cauldron_5",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "part": "0"
+   },
+   "apply": {
+    "model": "meridian_decor:block/noodle_cauldron_6",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "part": "0"
+   },
+   "apply": {
+    "model": "meridian_decor:block/noodle_cauldron_7",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "part": "0"
+   },
+   "apply": {
+    "model": "meridian_decor:block/noodle_cauldron_8",
+    "y": 270
+   }
+  }
+ ]
+}

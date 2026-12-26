@@ -867,6 +867,546 @@
     {
       "type": "minecraft:item",
       "item": {
+        "id": "meridian_decor:herb_dengzi"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.herb_dengzi",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.herb_dengzi.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:pulse_pillow"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.pulse_pillow",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.pulse_pillow.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:splint_rack"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.splint_rack",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.splint_rack.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:herb_chart_scroll"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.herb_chart_scroll",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.herb_chart_scroll.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:medicine_jar_row"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.medicine_jar_row",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.medicine_jar_row.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:hanging_medicine_pouches"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.hanging_medicine_pouches",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.hanging_medicine_pouches.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:scolding_letters"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.scolding_letters",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.scolding_letters.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:saber_manual"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.saber_manual",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.saber_manual.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:printing_blocks"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.printing_blocks",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.printing_blocks.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:library_ladder"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.library_ladder",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.library_ladder.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:mountain_river_map"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.mountain_river_map",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.mountain_river_map.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:borrowed_book_box"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.borrowed_book_box",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.borrowed_book_box.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:wen_book_casket"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.wen_book_casket",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.wen_book_casket.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:gift_box_pile"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.gift_box_pile",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.gift_box_pile.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:motto_board"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.motto_board",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.motto_board.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:refectory_table"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.refectory_table",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.refectory_table.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:refectory_bench"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.refectory_bench",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.refectory_bench.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:medicine_cabinet_tall"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.medicine_cabinet_tall",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.medicine_cabinet_tall.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:scholar_desk"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.scholar_desk",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.scholar_desk.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:tiger_chair"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.tiger_chair",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.tiger_chair.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:ledger_long_table"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.ledger_long_table",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.ledger_long_table.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:terrace_table"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.terrace_table",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.terrace_table.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:sickbed"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.sickbed",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.sickbed.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:roll_book"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.roll_book",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.roll_book.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:bowl_table"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.bowl_table",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.bowl_table.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:star_ledger_shelf"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.star_ledger_shelf",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.star_ledger_shelf.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:healer_price_board"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.healer_price_board",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.healer_price_board.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
         "id": "meridian_decor:kite_large"
       },
       "description": {

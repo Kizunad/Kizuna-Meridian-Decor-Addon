@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "L": "#minecraft:logs",
+    "S": "minecraft:stick",
+    "h": "#minecraft:coals",
+    "k": "minecraft:cobblestone"
+  },
+  "pattern": [
+    "S S",
+    "LhL",
+    "kLk"
+  ],
+  "result": {
+    "id": "meridian_decor:camp_bonfire",
+    "count": 1
+  }
+}

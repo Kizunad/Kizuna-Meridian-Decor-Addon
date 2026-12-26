@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "O": "minecraft:paper",
+    "P": "#minecraft:planks",
+    "y": "minecraft:yellow_wool"
+  },
+  "pattern": [
+    "OOO",
+    "PyP"
+  ],
+  "result": {
+    "id": "meridian_decor:scripture_box",
+    "count": 1
+  }
+}

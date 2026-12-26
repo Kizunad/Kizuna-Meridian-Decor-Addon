@@ -32,7 +32,7 @@ public final class MenuScenes implements FabricClientGameTest {
     private static final Path FRAMES = Path.of("..", "decor-frames");
     private static final int WIDTH = 1280;
     private static final int HEIGHT = 720;
-    private static final int SCROLLS = 6;
+    private static final int SCROLLS = 20;
     private static final int SETTLE = 10;
 
     @Override

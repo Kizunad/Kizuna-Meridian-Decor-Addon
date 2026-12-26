@@ -1,6 +1,7 @@
 """python3 tools/acquire.py <树的资源目录> [输出资源目录]：摆件的来路——配方、扛不走的场景敲碎掉料、古物标签。
 各家再并资源会把掉落表冲回「掉自己」，并完要重跑。进不了创造页的不出配方。扛不走的带精准采集敲才掉它自己，和原版玻璃一样。"""
 import glob, json, pathlib, sys
+import packs
 NS = "meridian_decor"; R = pathlib.Path(sys.argv[1]); O = pathlib.Path(sys.argv[2] if len(sys.argv) > 2 else sys.argv[1])
 K = {"P": "#minecraft:planks", "L": "#minecraft:logs", "S": "minecraft:stick", "B": "minecraft:bamboo", "T": "minecraft:string", "O": "minecraft:paper",
      "U": "minecraft:leather", "I": "minecraft:iron_ingot", "N": "minecraft:iron_nugget", "C": "minecraft:copper_ingot", "c": "minecraft:copper_nugget", "G": "minecraft:gold_nugget",
@@ -28,7 +29,7 @@ SHAPED = {  # 件名: 行用 / 隔开，末尾 *n 是一次出几件
     # 布料与杂货
     "kite_large": "OSO/SOS/ T ", "clay_jar_painted": "VrV/VVV", "drying_basket_grain": "EEE/BBB", "drying_basket_chili": "rrr/BBB", "escort_flag": "WWS/WWS/  S", "shoes_row": "EUw", "straw_sandal_broken": "ET", "ledger_open": "OOO/ D ",
     # 建木下、练功院里也做得出来的
-    "axe_hook_empty": "N/T", "axe_hook_1": "N/T/x", "axe_hook_2": "N/T/X", "axe_hook_new": "NR/T /x ", "bedroll_tied": "T T/www", "bedroll_folded": "WW/ww",
+    "axe_hook_empty": "N/T", "axe_hook_1": "N/T/x", "axe_hook_2": "N/T/X", "axe_hook_new": "NR/T /x ", "bedroll_tied": "www/T T/www", "bedroll_folded": "WW/ww",
     "vine_hat": "B/v", "vine_waterskin": "v/U/U", "vine_abacus": "v/j", "bone_carry_frame": "STS/SMS/T T", "bone_sorting_cloth": "MM/ww", "training_sandbag": "LLL/LUL/LsL",
     **{f"cloth_bolt_hanging_{n}": f"S/{w}/{w}" for n, w in dict(indigo="u", slate="n", madder="R", rose="p", gardenia="y", plain="W").items()},
     **{f"cloth_awning_{k}_{n}": p.replace("*", w) for k, p in dict(sag="***/***/S S", lean="** /***/S S", gable=" * /*S*/* *").items() for n, w in dict(cream="W", ochre="o", slate="n").items()},
@@ -67,6 +68,8 @@ FOUND = ("axe_hook_3 hanging_fruit_s hanging_fruit_m hanging_fruit_l hollow_offe
          "sutra_stone_case_open dead_votive_lamps jade_sword_case jade_sword_case_open cormorant_perched cormorant_drying").split()
 RELICS = ("broken_sword_ground broken_sword_leaning broken_sword_lying broken_sword_cliff halberd_broken halberd_broken_low bronze_jue bronze_zun bronze_ding lacquer_ear_cups "
           "figurine_maid figurine_musician figurine_dancer tomb_beast clay_urn_broken burial_chest bone_pile bird_nest").split()
+
+SHAPED |= packs.SHAPED; CUT |= packs.CUT; DEBRIS |= packs.DEBRIS; FOUND += packs.FOUND; RELICS += packs.RELICS
 
 def w(p, o): p = O / p; p.parent.mkdir(parents=True, exist_ok=True); p.write_text(json.dumps(o, ensure_ascii=False, indent=2) + "\n")
 props = {}

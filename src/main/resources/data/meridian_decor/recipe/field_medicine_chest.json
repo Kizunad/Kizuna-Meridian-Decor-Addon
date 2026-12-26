@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "P": "#minecraft:planks",
+    "n": "minecraft:cyan_wool"
+  },
+  "pattern": [
+    "PnP",
+    "PIP",
+    "PPP"
+  ],
+  "result": {
+    "id": "meridian_decor:field_medicine_chest",
+    "count": 1
+  }
+}

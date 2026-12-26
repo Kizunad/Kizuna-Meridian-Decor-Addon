@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "E": "minecraft:wheat",
+    "S": "minecraft:stick",
+    "Y": "minecraft:hay_block"
+  },
+  "pattern": [
+    "EYE",
+    " S "
+  ],
+  "result": {
+    "id": "meridian_decor:dummy_straw",
+    "count": 1
+  }
+}

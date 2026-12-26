@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "L": "#minecraft:logs",
+    "P": "#minecraft:planks",
+    "S": "minecraft:stick"
+  },
+  "pattern": [
+    " L ",
+    "SLS",
+    "PLP"
+  ],
+  "result": {
+    "id": "meridian_decor:alley_dummy",
+    "count": 1
+  }
+}

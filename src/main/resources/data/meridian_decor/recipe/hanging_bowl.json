@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "T": "minecraft:string",
+    "V": "minecraft:clay_ball"
+  },
+  "pattern": [
+    "T",
+    "V"
+  ],
+  "result": {
+    "id": "meridian_decor:hanging_bowl",
+    "count": 1
+  }
+}

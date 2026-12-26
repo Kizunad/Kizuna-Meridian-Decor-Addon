@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "V": "minecraft:clay_ball"
+  },
+  "pattern": [
+    "V V",
+    "VVV",
+    "V V"
+  ],
+  "result": {
+    "id": "meridian_decor:saggar_stack",
+    "count": 1
+  }
+}

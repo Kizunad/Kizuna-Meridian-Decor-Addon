@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "F": "minecraft:feather",
+    "P": "#minecraft:planks",
+    "S": "minecraft:stick",
+    "T": "minecraft:string"
+  },
+  "pattern": [
+    "FTF",
+    "PPP",
+    "S S"
+  ],
+  "result": {
+    "id": "meridian_decor:fletcher_bench",
+    "count": 1
+  }
+}

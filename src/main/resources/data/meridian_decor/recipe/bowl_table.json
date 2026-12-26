@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": "#minecraft:planks",
+    "S": "minecraft:stick",
+    "V": "minecraft:clay_ball"
+  },
+  "pattern": [
+    "VVV",
+    "PPP",
+    "S S"
+  ],
+  "result": {
+    "id": "meridian_decor:bowl_table",
+    "count": 1
+  }
+}

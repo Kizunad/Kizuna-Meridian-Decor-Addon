@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "E": "minecraft:wheat",
+    "T": "minecraft:string",
+    "w": "minecraft:light_gray_wool"
+  },
+  "pattern": [
+    " T ",
+    "wEw"
+  ],
+  "result": {
+    "id": "meridian_decor:hanging_medicine_pouches",
+    "count": 1
+  }
+}

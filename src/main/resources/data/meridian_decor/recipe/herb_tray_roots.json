@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": "minecraft:bamboo",
+    "v": "minecraft:vine"
+  },
+  "pattern": [
+    "vBv"
+  ],
+  "result": {
+    "id": "meridian_decor:herb_tray_roots",
+    "count": 1
+  }
+}

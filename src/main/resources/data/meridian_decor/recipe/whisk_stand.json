@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": "#minecraft:planks",
+    "S": "minecraft:stick",
+    "W": "minecraft:white_wool"
+  },
+  "pattern": [
+    "W",
+    "S",
+    "P"
+  ],
+  "result": {
+    "id": "meridian_decor:whisk_stand",
+    "count": 1
+  }
+}

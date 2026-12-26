@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "L": "#minecraft:logs",
+    "S": "minecraft:stick",
+    "k": "minecraft:cobblestone"
+  },
+  "pattern": [
+    "SLS",
+    "SLS",
+    " k "
+  ],
+  "result": {
+    "id": "meridian_decor:dummy_spinning",
+    "count": 1
+  }
+}

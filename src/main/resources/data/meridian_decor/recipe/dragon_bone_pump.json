@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "L": "#minecraft:logs",
+    "P": "#minecraft:planks",
+    "S": "minecraft:stick",
+    "T": "minecraft:string"
+  },
+  "pattern": [
+    "SLS",
+    "PTP",
+    "PPP"
+  ],
+  "result": {
+    "id": "meridian_decor:dragon_bone_pump",
+    "count": 1
+  }
+}

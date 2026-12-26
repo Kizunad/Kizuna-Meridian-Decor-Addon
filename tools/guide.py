@@ -1,6 +1,7 @@
 """python3 tools/guide.py <树的资源目录> [输出资源目录]：按构件表和各家摆件表生成图鉴（暂停菜单里的对话框，分类一页一页），并重写 wiki 里的清单。
 只收进得了创造页的。新件没归类会报错。输出目录省略就写回树里。"""
 import glob, json, pathlib, sys
+import packs
 NS = "meridian_decor"; R = pathlib.Path(sys.argv[1]); O = pathlib.Path(sys.argv[2] if len(sys.argv) > 2 else sys.argv[1])
 CATS = [  # (页, 中文, 英文, 构件名, 摆件名开头)
     ("roof", "瓦作与屋脊", "Roof Tiles and Ridges", "tile_ wall_ridge main_ridge sloping_ upturned_ ridge_ glazed_", ""),
@@ -24,12 +25,16 @@ CATS = [  # (页, 中文, 英文, 构件名, 摆件名开头)
     ("transport", "车船与攻城器械（摆设）", "Carts, Boats and Siege Engines (Decorative)", "",
      "escort_cart prison_cart ox_cart wheelbarrow carriage sedan_ litter awning_boat ferry fishing_boat raft pleasure_boat bed_crossbow stone_thrower siege_ battering_ram"),
 ]
+CATS = [(k, zh, en, a, b + " " + packs.PREFIXES.get(k, "")) for k, zh, en, a, b in CATS[:-1] + [(*p, "", "") for p in packs.PAGES] + CATS[-1:]]
 ROW = 26  # 图鉴一行几个汉字：一字 9 宽，两边各留 4
 def w(p, o): p = O / p; p.parent.mkdir(parents=True, exist_ok=True); p.write_text(json.dumps(o, ensure_ascii=False, indent=2) + "\n")
 lang = {}
 for f in glob.glob(str(R / "assets/*/lang/zh_cn.json")): lang |= json.loads(pathlib.Path(f).read_text())
 props = {}
-for f in sorted((R / f"data/{NS}/prop").glob("*.json")): props |= json.loads(f.read_text())
+whole = {}  # 整包归一页的件
+for f in sorted((R / f"data/{NS}/prop").glob("*.json")):
+    table = json.loads(f.read_text()); props |= table
+    if f.stem in packs.TABLE_PAGE: whole |= dict.fromkeys(table, packs.TABLE_PAGE[f.stem])
 parts = [k.split(".")[2] for k in json.loads((R / f"assets/{NS}/lang/zh_cn.json").read_text()) if k.startswith("block.") and k.count(".") == 2]
 def cat(id, col):
     # 名字最长的那个开头说了算：war_drum 归兵器，stone_drum 归钟鼓
@@ -38,7 +43,7 @@ def cat(id, col):
 pages = {c[0]: [] for c in CATS}
 for id in parts: pages[cat(id, 3)].append(id)
 for id, spec in props.items():
-    c = cat(id, 4)
+    c = whole.get(id) or cat(id, 4)
     # 摆设版要写明，免得和 Vehicles 仓里能用的那件混
     assert not spec.get("replica") or lang[f"block.{NS}.{id}"].endswith("（摆设）"), id
     if spec.get("icon"): pages[c].append(id)

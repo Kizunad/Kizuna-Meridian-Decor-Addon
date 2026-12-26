@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": "minecraft:copper_ingot",
+    "D": "minecraft:black_dye",
+    "Z": "minecraft:white_dye"
+  },
+  "pattern": [
+    "CDC",
+    "CZC"
+  ],
+  "result": {
+    "id": "meridian_decor:bagua_burner",
+    "count": 1
+  }
+}

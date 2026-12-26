@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": "#minecraft:planks",
+    "S": "minecraft:stick",
+    "T": "minecraft:string"
+  },
+  "pattern": [
+    "STS",
+    "SSS",
+    "P P"
+  ],
+  "result": {
+    "id": "meridian_decor:crossbow_rack",
+    "count": 1
+  }
+}

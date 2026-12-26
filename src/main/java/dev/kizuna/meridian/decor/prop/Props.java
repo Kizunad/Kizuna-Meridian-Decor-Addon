@@ -8,6 +8,8 @@ import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
 import net.minecraft.ChatFormatting;
+import net.minecraft.core.BlockPos;
+import net.minecraft.core.Direction;
 import net.minecraft.core.Registry;
 import net.minecraft.core.component.DataComponents;
 import net.minecraft.core.registries.BuiltInRegistries;
@@ -15,12 +17,17 @@ import net.minecraft.core.registries.Registries;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
+import net.minecraft.util.RandomSource;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.PlaceOnWaterBlockItem;
 import net.minecraft.world.item.component.ItemLore;
+import net.minecraft.world.level.ServerLevelAccessor;
+import net.minecraft.world.level.block.Mirror;
+import net.minecraft.world.level.block.Rotation;
 import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.state.BlockBehaviour;
+import net.minecraft.world.level.levelgen.structure.BoundingBox;
 import net.minecraft.world.level.material.MapColor;
 import net.minecraft.world.level.material.PushReaction;
 
@@ -68,6 +75,20 @@ public final class Props {
     public static List<PropBlock> shown() {
         return BLOCKS.values().stream().filter(block -> block.spec().icon())
                 .sorted(Comparator.comparing(block -> block.spec().replica())).toList();
+    }
+
+    /** 单放一件，和玩家手放一样挑剔：有一格写不了、被占着或没有依托，就整件不放，返回 false。 */
+    public static boolean place(ServerLevelAccessor level, BlockPos head, Identifier id, Direction facing) {
+        return PropPlacer.place(level, head, id, facing);
+    }
+
+    /**
+     * 把一座建筑的摆件写进 chunk 这个范围，生成到哪个区块就调一次，random 每次都要从同一个种子起。
+     * 落在范围外的格留给那个区块自己那一趟；不查有没有被占，模板里要留好空。
+     */
+    public static void placeAll(ServerLevelAccessor level, BoundingBox chunk, BlockPos origin, Rotation rotation,
+            Mirror mirror, List<PropPlacement> props, RandomSource random) {
+        PropPlacer.placeAll(level, chunk, origin, rotation, mirror, props, random);
     }
 
     private static BlockBehaviour.Properties properties(PropSpec spec) {

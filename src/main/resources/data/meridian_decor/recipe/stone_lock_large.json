@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "K": "minecraft:stone",
+    "S": "minecraft:stick"
+  },
+  "pattern": [
+    "SSS",
+    "KKK"
+  ],
+  "result": {
+    "id": "meridian_decor:stone_lock_large",
+    "count": 1
+  }
+}

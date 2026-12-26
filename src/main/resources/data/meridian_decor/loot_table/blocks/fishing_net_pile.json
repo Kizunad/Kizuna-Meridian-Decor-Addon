@@ -1,0 +1,20 @@
+{
+ "type": "minecraft:block",
+ "pools": [
+  {
+   "rolls": 1.0,
+   "conditions": [
+    {
+     "condition": "minecraft:survives_explosion"
+    }
+   ],
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "meridian_decor:fishing_net_pile"
+    }
+   ]
+  }
+ ],
+ "random_sequence": "meridian_decor:blocks/fishing_net_pile"
+}

@@ -18,6 +18,10 @@
     "meridian_decor:guide/steles",
     "meridian_decor:guide/ritual",
     "meridian_decor:guide/cloth",
+    "meridian_decor:guide/temple",
+    "meridian_decor:guide/camp",
+    "meridian_decor:guide/cult",
+    "meridian_decor:guide/craft",
     "meridian_decor:guide/transport"
   ]
 }

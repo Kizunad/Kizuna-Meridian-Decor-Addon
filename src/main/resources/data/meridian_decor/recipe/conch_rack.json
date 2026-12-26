@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "M": "minecraft:bone",
+    "S": "minecraft:stick"
+  },
+  "pattern": [
+    "SMS",
+    "S S"
+  ],
+  "result": {
+    "id": "meridian_decor:conch_rack",
+    "count": 1
+  }
+}

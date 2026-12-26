@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "R": "minecraft:red_wool",
+    "S": "minecraft:stick",
+    "y": "minecraft:yellow_wool"
+  },
+  "pattern": [
+    "Sy ",
+    "Sy ",
+    "SR "
+  ],
+  "result": {
+    "id": "meridian_decor:temple_banner_long",
+    "count": 1
+  }
+}

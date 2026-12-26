@@ -807,26 +807,6 @@
     {
       "type": "minecraft:item",
       "item": {
-        "id": "meridian_decor:lacquer_ear_cups"
-      },
-      "description": {
-        "contents": {
-          "translate": "block.meridian_decor.lacquer_ear_cups",
-          "extra": [
-            {
-              "text": "\n"
-            },
-            {
-              "translate": "block.meridian_decor.lacquer_ear_cups.description"
-            }
-          ]
-        },
-        "width": 242
-      }
-    },
-    {
-      "type": "minecraft:item",
-      "item": {
         "id": "meridian_decor:clay_jar_painted"
       },
       "description": {

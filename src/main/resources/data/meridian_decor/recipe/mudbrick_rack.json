@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "E": "minecraft:wheat",
+    "P": "#minecraft:planks",
+    "V": "minecraft:clay_ball"
+  },
+  "pattern": [
+    "VEV",
+    "PPP",
+    "VEV"
+  ],
+  "result": {
+    "id": "meridian_decor:mudbrick_rack",
+    "count": 1
+  }
+}

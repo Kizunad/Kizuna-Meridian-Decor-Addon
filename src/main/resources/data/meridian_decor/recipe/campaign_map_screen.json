@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "O": "minecraft:paper",
+    "P": "#minecraft:planks",
+    "S": "minecraft:stick"
+  },
+  "pattern": [
+    "SOS",
+    "OOO",
+    "P P"
+  ],
+  "result": {
+    "id": "meridian_decor:campaign_map_screen",
+    "count": 1
+  }
+}

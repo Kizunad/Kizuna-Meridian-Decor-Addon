@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "E": "minecraft:wheat",
+    "I": "minecraft:iron_ingot",
+    "h": "#minecraft:coals",
+    "k": "minecraft:cobblestone"
+  },
+  "pattern": [
+    "I I",
+    "EkE",
+    "khk"
+  ],
+  "result": {
+    "id": "meridian_decor:noodle_cauldron",
+    "count": 1
+  }
+}

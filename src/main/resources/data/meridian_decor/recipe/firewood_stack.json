@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "L": "#minecraft:logs",
+    "S": "minecraft:stick"
+  },
+  "pattern": [
+    "SLS",
+    "LLL"
+  ],
+  "result": {
+    "id": "meridian_decor:firewood_stack",
+    "count": 1
+  }
+}

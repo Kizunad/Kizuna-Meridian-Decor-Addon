@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "N": "minecraft:iron_nugget",
+    "P": "#minecraft:planks",
+    "c": "minecraft:copper_nugget"
+  },
+  "pattern": [
+    "PNP",
+    "PcP",
+    "PPP"
+  ],
+  "result": {
+    "id": "meridian_decor:merit_chest",
+    "count": 1
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "L": "#minecraft:logs",
+    "P": "#minecraft:planks",
+    "k": "minecraft:cobblestone"
+  },
+  "pattern": [
+    "k  ",
+    "PPP",
+    "L L"
+  ],
+  "result": {
+    "id": "meridian_decor:boulder_chute",
+    "count": 1
+  }
+}

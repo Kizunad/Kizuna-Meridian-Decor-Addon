@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "N": "minecraft:iron_nugget",
+    "P": "#minecraft:planks"
+  },
+  "pattern": [
+    "PNP",
+    "PPP",
+    "P  "
+  ],
+  "result": {
+    "id": "meridian_decor:food_chute",
+    "count": 1
+  }
+}

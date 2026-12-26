@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": "#minecraft:planks",
+    "S": "minecraft:stick"
+  },
+  "pattern": [
+    "S S",
+    "SSS",
+    "P P"
+  ],
+  "result": {
+    "id": "meridian_decor:water_buckets",
+    "count": 1
+  }
+}

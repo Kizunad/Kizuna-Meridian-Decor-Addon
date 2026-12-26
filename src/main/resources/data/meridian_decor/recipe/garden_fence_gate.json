@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "S": "minecraft:stick",
+    "v": "minecraft:vine"
+  },
+  "pattern": [
+    "S S",
+    "SvS"
+  ],
+  "result": {
+    "id": "meridian_decor:garden_fence_gate",
+    "count": 1
+  }
+}

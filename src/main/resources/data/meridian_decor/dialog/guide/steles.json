@@ -167,6 +167,86 @@
     {
       "type": "minecraft:item",
       "item": {
+        "id": "meridian_decor:cliff_plea_sign"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.cliff_plea_sign",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.cliff_plea_sign.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:nameless_grave_tablet"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.nameless_grave_tablet",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.nameless_grave_tablet.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:valley_stone"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.valley_stone",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.valley_stone.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:beggar_rules_wall"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.beggar_rules_wall",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.beggar_rules_wall.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
         "id": "meridian_decor:turtle_stele"
       },
       "description": {

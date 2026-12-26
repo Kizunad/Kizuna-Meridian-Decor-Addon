@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": "minecraft:bamboo",
+    "E": "minecraft:wheat",
+    "P": "#minecraft:planks"
+  },
+  "pattern": [
+    "BBB",
+    "PEP",
+    "PPP"
+  ],
+  "result": {
+    "id": "meridian_decor:threshing_tub",
+    "count": 1
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": "minecraft:bamboo",
+    "F": "minecraft:feather",
+    "S": "minecraft:stick",
+    "r": "minecraft:red_dye"
+  },
+  "pattern": [
+    "SFS",
+    "BrB",
+    "BBB"
+  ],
+  "result": {
+    "id": "meridian_decor:command_arrow_tube",
+    "count": 1
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "P": "#minecraft:planks",
+    "S": "minecraft:stick"
+  },
+  "pattern": [
+    "SIS",
+    "PPP",
+    "SIS"
+  ],
+  "result": {
+    "id": "meridian_decor:sword_rack_twelve",
+    "count": 1
+  }
+}

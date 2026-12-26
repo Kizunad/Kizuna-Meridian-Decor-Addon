@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": "minecraft:bamboo",
+    "S": "minecraft:stick"
+  },
+  "pattern": [
+    " S ",
+    "BBB",
+    "BBB"
+  ],
+  "result": {
+    "id": "meridian_decor:great_snow_broom",
+    "count": 1
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "K": "minecraft:stone"
+  },
+  "pattern": [
+    "I",
+    "K",
+    "K"
+  ],
+  "result": {
+    "id": "meridian_decor:sword_test_stone",
+    "count": 1
+  }
+}

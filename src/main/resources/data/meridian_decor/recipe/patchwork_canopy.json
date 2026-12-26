@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "R": "minecraft:red_wool",
+    "S": "minecraft:stick",
+    "W": "minecraft:white_wool",
+    "u": "minecraft:blue_wool"
+  },
+  "pattern": [
+    "RuW",
+    "S S",
+    "S S"
+  ],
+  "result": {
+    "id": "meridian_decor:patchwork_canopy",
+    "count": 1
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "E": "minecraft:wheat",
+    "P": "#minecraft:planks",
+    "W": "minecraft:white_wool"
+  },
+  "pattern": [
+    "W  ",
+    "EEE",
+    "PPP"
+  ],
+  "result": {
+    "id": "meridian_decor:sickbed",
+    "count": 1
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "S": "minecraft:stick",
+    "Z": "minecraft:white_dye",
+    "n": "minecraft:cyan_wool"
+  },
+  "pattern": [
+    "Sn ",
+    "Sn ",
+    "SZ "
+  ],
+  "result": {
+    "id": "meridian_decor:daoist_banner",
+    "count": 1
+  }
+}

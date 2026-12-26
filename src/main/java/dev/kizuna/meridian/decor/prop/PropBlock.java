@@ -4,6 +4,7 @@ import com.mojang.serialization.MapCodec;
 import dev.kizuna.meridian.decor.SeatEntity;
 import java.util.ArrayList;
 import java.util.Arrays;
+import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
 import net.minecraft.core.BlockPos;
@@ -126,8 +127,7 @@ public class PropBlock extends HorizontalDirectionalBlock implements SimpleWater
             state = state.setValue(part, spec.footing());
         }
         if (spec.heads()) {
-            // 照位置挑头，成排放下去自然是混的；缺头的只由模板和指令放。
-            state = state.setValue(HEAD, PropHead.values()[Math.floorMod(Long.hashCode(Mth.getSeed(pos)), 3)]);
+            state = state.setValue(HEAD, headAt(pos));
         }
         for (var facing : facings(context)) {
             var turned = state.setValue(FACING, facing);
@@ -136,6 +136,24 @@ public class PropBlock extends HorizontalDirectionalBlock implements SimpleWater
             }
         }
         return null;
+    }
+
+    /** 照位置挑头，成排放下去自然是混的；缺头的只由模板和指令放。 */
+    static PropHead headAt(BlockPos pos) {
+        return PropHead.values()[Math.floorMod(Long.hashCode(Mth.getSeed(pos)), 3)];
+    }
+
+    /** 头格放在 pos、别的属性照 state 时，整件各格该是什么。 */
+    Map<BlockPos, BlockState> spread(BlockPos pos, BlockState state) {
+        if (part == null) {
+            return Map.of(pos, state);
+        }
+        var cells = cells(pos, state.setValue(part, spec.footing()));
+        var spread = new LinkedHashMap<BlockPos, BlockState>();
+        for (int i = 0; i < cells.size(); i++) {
+            spread.put(cells.get(i), state.setValue(part, i));
+        }
+        return spread;
     }
 
     /** 贴墙的从眼前的墙挑起，哪面墙撑得住就贴哪面；别的正面朝着人。 */

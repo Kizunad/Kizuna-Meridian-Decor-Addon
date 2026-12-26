@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": "#minecraft:planks",
+    "S": "minecraft:stick",
+    "T": "minecraft:string"
+  },
+  "pattern": [
+    "SSS",
+    "T T",
+    "P P"
+  ],
+  "result": {
+    "id": "meridian_decor:carry_load",
+    "count": 1
+  }
+}

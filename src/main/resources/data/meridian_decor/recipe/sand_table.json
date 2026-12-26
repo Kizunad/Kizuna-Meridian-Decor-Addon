@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "E": "minecraft:wheat",
+    "L": "#minecraft:logs",
+    "P": "#minecraft:planks",
+    "b": "minecraft:blue_dye",
+    "r": "minecraft:red_dye"
+  },
+  "pattern": [
+    "bEr",
+    "PPP",
+    "L L"
+  ],
+  "result": {
+    "id": "meridian_decor:sand_table",
+    "count": 1
+  }
+}

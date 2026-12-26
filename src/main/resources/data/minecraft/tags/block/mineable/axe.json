@@ -52,6 +52,10 @@
     "#meridian_decor:jianmu_axe",
     "#meridian_decor:relics_a_axe",
     "#meridian_decor:relics_c_axe",
-    "#meridian_decor:training_axe"
+    "#meridian_decor:training_axe",
+    "#meridian_decor:sects_a_axe",
+    "#meridian_decor:warprops_axe",
+    "#meridian_decor:sectprops_b_axe",
+    "#meridian_decor:sectprops_c_axe"
   ]
 }

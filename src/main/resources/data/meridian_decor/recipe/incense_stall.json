@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "H": "minecraft:torch",
+    "P": "#minecraft:planks",
+    "R": "minecraft:red_wool",
+    "S": "minecraft:stick",
+    "W": "minecraft:white_wool"
+  },
+  "pattern": [
+    "RWR",
+    "SHS",
+    "PPP"
+  ],
+  "result": {
+    "id": "meridian_decor:incense_stall",
+    "count": 1
+  }
+}

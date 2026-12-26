@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "O": "minecraft:paper",
+    "P": "#minecraft:planks",
+    "b": "minecraft:blue_dye"
+  },
+  "pattern": [
+    "PPP",
+    "ObO",
+    "PPP"
+  ],
+  "result": {
+    "id": "meridian_decor:star_ledger_shelf",
+    "count": 1
+  }
+}

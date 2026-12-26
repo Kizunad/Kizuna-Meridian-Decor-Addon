@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "E": "minecraft:wheat",
+    "U": "minecraft:leather",
+    "W": "minecraft:white_wool"
+  },
+  "pattern": [
+    "EEE",
+    "WWU"
+  ],
+  "result": {
+    "id": "meridian_decor:patient_mat",
+    "count": 1
+  }
+}

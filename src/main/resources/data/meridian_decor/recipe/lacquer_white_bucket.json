@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": "#minecraft:planks",
+    "Z": "minecraft:white_dye"
+  },
+  "pattern": [
+    "PZP",
+    " P "
+  ],
+  "result": {
+    "id": "meridian_decor:lacquer_white_bucket",
+    "count": 1
+  }
+}

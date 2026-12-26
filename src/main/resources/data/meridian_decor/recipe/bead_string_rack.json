@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "L": "#minecraft:logs",
+    "S": "minecraft:stick",
+    "T": "minecraft:string"
+  },
+  "pattern": [
+    "STS",
+    "LLL",
+    "S S"
+  ],
+  "result": {
+    "id": "meridian_decor:bead_string_rack",
+    "count": 1
+  }
+}

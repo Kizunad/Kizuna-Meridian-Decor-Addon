@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "T": "minecraft:string",
+    "s": "minecraft:sand",
+    "w": "minecraft:light_gray_wool"
+  },
+  "pattern": [
+    "TwT",
+    "wsw"
+  ],
+  "result": {
+    "id": "meridian_decor:sandbag_wall",
+    "count": 1
+  }
+}

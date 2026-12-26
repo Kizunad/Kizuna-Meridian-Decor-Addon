@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "O": "minecraft:paper",
+    "P": "#minecraft:planks"
+  },
+  "pattern": [
+    "PPP",
+    "OOO",
+    "PPP"
+  ],
+  "result": {
+    "id": "meridian_decor:sutra_shelf",
+    "count": 1
+  }
+}

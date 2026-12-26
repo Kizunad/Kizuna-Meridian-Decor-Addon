@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "H": "minecraft:torch",
+    "O": "minecraft:paper",
+    "S": "minecraft:stick",
+    "T": "minecraft:string"
+  },
+  "pattern": [
+    "STS",
+    "SOH",
+    "SOH"
+  ],
+  "result": {
+    "id": "meridian_decor:camp_lantern_pole",
+    "count": 1
+  }
+}

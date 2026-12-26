@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": "minecraft:copper_ingot",
+    "H": "minecraft:torch",
+    "c": "minecraft:copper_nugget"
+  },
+  "pattern": [
+    "H H",
+    "cCc"
+  ],
+  "result": {
+    "id": "meridian_decor:altar_set",
+    "count": 1
+  }
+}

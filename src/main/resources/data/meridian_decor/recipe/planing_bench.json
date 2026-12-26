@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "L": "#minecraft:logs",
+    "P": "#minecraft:planks"
+  },
+  "pattern": [
+    "PIP",
+    "L L"
+  ],
+  "result": {
+    "id": "meridian_decor:planing_bench",
+    "count": 1
+  }
+}

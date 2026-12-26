@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "S": "minecraft:stick",
+    "T": "minecraft:string",
+    "W": "minecraft:white_wool"
+  },
+  "pattern": [
+    " S ",
+    "WTW",
+    "WSW"
+  ],
+  "result": {
+    "id": "meridian_decor:tent_pup",
+    "count": 1
+  }
+}

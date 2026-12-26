@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "F": "minecraft:feather",
+    "O": "minecraft:paper",
+    "P": "#minecraft:planks"
+  },
+  "pattern": [
+    " OF",
+    "PPP"
+  ],
+  "result": {
+    "id": "meridian_decor:roll_book",
+    "count": 1
+  }
+}

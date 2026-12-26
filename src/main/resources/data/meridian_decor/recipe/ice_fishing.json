@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": "#minecraft:planks",
+    "S": "minecraft:stick",
+    "T": "minecraft:string",
+    "k": "minecraft:cobblestone"
+  },
+  "pattern": [
+    " S ",
+    "ST ",
+    "PkP"
+  ],
+  "result": {
+    "id": "meridian_decor:ice_fishing",
+    "count": 1
+  }
+}

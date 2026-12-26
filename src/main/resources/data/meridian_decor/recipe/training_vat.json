@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "V": "minecraft:clay_ball"
+  },
+  "pattern": [
+    "V V",
+    "V V",
+    "VVV"
+  ],
+  "result": {
+    "id": "meridian_decor:training_vat",
+    "count": 1
+  }
+}

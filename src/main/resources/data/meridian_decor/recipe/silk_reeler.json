@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "L": "#minecraft:logs",
+    "S": "minecraft:stick",
+    "T": "minecraft:string",
+    "V": "minecraft:clay_ball",
+    "h": "#minecraft:coals"
+  },
+  "pattern": [
+    "SLS",
+    "TVT",
+    "VhV"
+  ],
+  "result": {
+    "id": "meridian_decor:silk_reeler",
+    "count": 1
+  }
+}

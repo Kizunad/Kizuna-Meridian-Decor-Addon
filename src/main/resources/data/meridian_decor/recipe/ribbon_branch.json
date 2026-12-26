@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "R": "minecraft:red_wool",
+    "S": "minecraft:stick",
+    "W": "minecraft:white_wool",
+    "k": "minecraft:cobblestone"
+  },
+  "pattern": [
+    "RSW",
+    " S ",
+    "kkk"
+  ],
+  "result": {
+    "id": "meridian_decor:ribbon_branch",
+    "count": 1
+  }
+}

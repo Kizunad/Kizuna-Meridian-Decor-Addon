@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "O": "minecraft:paper",
+    "S": "minecraft:stick",
+    "v": "minecraft:vine"
+  },
+  "pattern": [
+    "S",
+    "O",
+    "v"
+  ],
+  "result": {
+    "id": "meridian_decor:herb_chart_scroll",
+    "count": 1
+  }
+}

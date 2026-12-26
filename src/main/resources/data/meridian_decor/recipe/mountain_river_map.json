@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "O": "minecraft:paper",
+    "b": "minecraft:blue_dye"
+  },
+  "pattern": [
+    "OOO",
+    "ObO",
+    "OOO"
+  ],
+  "result": {
+    "id": "meridian_decor:mountain_river_map",
+    "count": 1
+  }
+}

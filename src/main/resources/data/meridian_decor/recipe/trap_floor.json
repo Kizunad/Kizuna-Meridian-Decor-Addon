@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "N": "minecraft:iron_nugget",
+    "P": "#minecraft:planks"
+  },
+  "pattern": [
+    "PPP",
+    " N ",
+    "PPP"
+  ],
+  "result": {
+    "id": "meridian_decor:trap_floor",
+    "count": 1
+  }
+}

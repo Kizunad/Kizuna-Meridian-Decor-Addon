@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "U": "minecraft:leather",
+    "h": "#minecraft:coals",
+    "k": "minecraft:cobblestone"
+  },
+  "pattern": [
+    "UhU",
+    "kIk",
+    "kkk"
+  ],
+  "result": {
+    "id": "meridian_decor:field_forge",
+    "count": 1
+  }
+}

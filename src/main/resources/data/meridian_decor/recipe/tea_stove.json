@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "N": "minecraft:iron_nugget",
+    "V": "minecraft:clay_ball",
+    "h": "#minecraft:coals",
+    "k": "minecraft:cobblestone"
+  },
+  "pattern": [
+    "N N",
+    "VkV",
+    "VhV"
+  ],
+  "result": {
+    "id": "meridian_decor:tea_stove",
+    "count": 1
+  }
+}

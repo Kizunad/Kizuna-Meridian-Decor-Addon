@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": "minecraft:bamboo",
+    "W": "minecraft:white_wool"
+  },
+  "pattern": [
+    "BWB",
+    "BWB",
+    "BWB"
+  ],
+  "result": {
+    "id": "meridian_decor:silkworm_tray_rack",
+    "count": 1
+  }
+}

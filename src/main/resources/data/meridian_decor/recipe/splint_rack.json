@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": "#minecraft:planks",
+    "S": "minecraft:stick",
+    "W": "minecraft:white_wool"
+  },
+  "pattern": [
+    "SSS",
+    "PWP",
+    "S S"
+  ],
+  "result": {
+    "id": "meridian_decor:splint_rack",
+    "count": 1
+  }
+}

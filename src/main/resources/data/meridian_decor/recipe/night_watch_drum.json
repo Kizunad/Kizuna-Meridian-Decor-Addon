@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": "minecraft:bamboo",
+    "S": "minecraft:stick",
+    "T": "minecraft:string",
+    "k": "minecraft:cobblestone"
+  },
+  "pattern": [
+    "SST",
+    "S B",
+    "k  "
+  ],
+  "result": {
+    "id": "meridian_decor:night_watch_drum",
+    "count": 1
+  }
+}

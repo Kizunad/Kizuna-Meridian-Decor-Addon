@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": "#minecraft:planks",
+    "R": "minecraft:red_wool"
+  },
+  "pattern": [
+    "RPR",
+    "PPP"
+  ],
+  "result": {
+    "id": "meridian_decor:gift_box_pile",
+    "count": 1
+  }
+}

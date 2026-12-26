@@ -12,6 +12,7 @@
       "dev.kizuna.meridian.decor.clienttest.SiteScenes",
       "dev.kizuna.meridian.decor.clienttest.AcquireScenes",
       "dev.kizuna.meridian.decor.clienttest.RelicScenes",
+      "dev.kizuna.meridian.decor.clienttest.WaveScenes",
       "dev.kizuna.meridian.decor.clienttest.HeldPropScenes",
       "dev.kizuna.meridian.decor.clienttest.DecorScenes"
     ]

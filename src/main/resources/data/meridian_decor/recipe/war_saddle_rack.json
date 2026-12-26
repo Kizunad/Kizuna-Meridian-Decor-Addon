@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "L": "#minecraft:logs",
+    "S": "minecraft:stick",
+    "U": "minecraft:leather"
+  },
+  "pattern": [
+    "U U",
+    "SLS",
+    "S S"
+  ],
+  "result": {
+    "id": "meridian_decor:war_saddle_rack",
+    "count": 1
+  }
+}

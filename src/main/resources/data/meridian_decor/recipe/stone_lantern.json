@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "H": "minecraft:torch",
+    "Q": "minecraft:stone_bricks"
+  },
+  "pattern": [
+    "QQQ",
+    "QHQ",
+    " Q "
+  ],
+  "result": {
+    "id": "meridian_decor:stone_lantern",
+    "count": 1
+  }
+}

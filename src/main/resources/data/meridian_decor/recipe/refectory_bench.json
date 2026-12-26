@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": "#minecraft:planks",
+    "S": "minecraft:stick",
+    "T": "minecraft:string"
+  },
+  "pattern": [
+    "PPP",
+    "T T",
+    "S S"
+  ],
+  "result": {
+    "id": "meridian_decor:refectory_bench",
+    "count": 1
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "T": "minecraft:string",
+    "k": "minecraft:cobblestone"
+  },
+  "pattern": [
+    "TTT",
+    "TkT"
+  ],
+  "result": {
+    "id": "meridian_decor:fishing_net_pile",
+    "count": 1
+  }
+}

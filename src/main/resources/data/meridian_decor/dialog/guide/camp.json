@@ -1,0 +1,2408 @@
+{
+  "type": "minecraft:notice",
+  "title": {
+    "translate": "guide.meridian_decor.camp"
+  },
+  "body": [
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:command_arrow_tube"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.command_arrow_tube",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.command_arrow_tube.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:abatis"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.abatis",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.abatis.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:commander_banner"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.commander_banner",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.commander_banner.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:sand_table"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.sand_table",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.sand_table.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:drum_cart"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.drum_cart",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.drum_cart.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:stretcher"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.stretcher",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.stretcher.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:field_medicine_chest"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.field_medicine_chest",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.field_medicine_chest.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:camp_bonfire"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.camp_bonfire",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.camp_bonfire.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:army_cauldron"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.army_cauldron",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.army_cauldron.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:arrow_store"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.arrow_store",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.arrow_store.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:rolling_logs"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.rolling_logs",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.rolling_logs.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:boulder_heap"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.boulder_heap",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.boulder_heap.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:standing_pavise"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.standing_pavise",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.standing_pavise.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:armor_stand_general"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.armor_stand_general",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.armor_stand_general.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:campaign_map_screen"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.campaign_map_screen",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.campaign_map_screen.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:ration_stack"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.ration_stack",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.ration_stack.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:gate_blade_cart"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.gate_blade_cart",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.gate_blade_cart.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:mantlet_cart"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.mantlet_cart",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.mantlet_cart.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:nest_cart"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.nest_cart",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.nest_cart.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:wolf_fang_slab"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.wolf_fang_slab",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.wolf_fang_slab.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:fire_oil_engine"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.fire_oil_engine",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.fire_oil_engine.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:scaling_ladder"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.scaling_ladder",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.scaling_ladder.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:sect_banner_temple"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.sect_banner_temple",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.sect_banner_temple.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:sect_banner_taoist"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.sect_banner_taoist",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.sect_banner_taoist.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:sect_banner_peak"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.sect_banner_peak",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.sect_banner_peak.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:sect_banner_snow"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.sect_banner_snow",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.sect_banner_snow.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:sect_banner_twin"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.sect_banner_twin",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.sect_banner_twin.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:sect_banner_sail"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.sect_banner_sail",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.sect_banner_sail.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:sect_banner_healer"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.sect_banner_healer",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.sect_banner_healer.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:sect_banner_scholar"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.sect_banner_scholar",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.sect_banner_scholar.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:relic_sword_1"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.relic_sword_1",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.relic_sword_1.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:relic_sword_2"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.relic_sword_2",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.relic_sword_2.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:relic_sword_3"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.relic_sword_3",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.relic_sword_3.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:relic_sword_4"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.relic_sword_4",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.relic_sword_4.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:relic_sword_5"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.relic_sword_5",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.relic_sword_5.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:relic_sword_6"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.relic_sword_6",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.relic_sword_6.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:relic_sword_7"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.relic_sword_7",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.relic_sword_7.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:relic_sword_8"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.relic_sword_8",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.relic_sword_8.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:relic_sword_9"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.relic_sword_9",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.relic_sword_9.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:relic_sword_10"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.relic_sword_10",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.relic_sword_10.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:relic_intact_jian"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.relic_intact_jian",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.relic_intact_jian.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:relic_intact_saber"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.relic_intact_saber",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.relic_intact_saber.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:relic_intact_spear"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.relic_intact_spear",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.relic_intact_spear.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:relic_intact_pair"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.relic_intact_pair",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.relic_intact_pair.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:surrendered_arms"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.surrendered_arms",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.surrendered_arms.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:torn_standard"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.torn_standard",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.torn_standard.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:fallen_standard"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.fallen_standard",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.fallen_standard.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:shattered_armor"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.shattered_armor",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.shattered_armor.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:buried_war_drum"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.buried_war_drum",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.buried_war_drum.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:nameless_stone_1"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.nameless_stone_1",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.nameless_stone_1.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:nameless_stone_2"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.nameless_stone_2",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.nameless_stone_2.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:nameless_stone_3"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.nameless_stone_3",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.nameless_stone_3.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:pagoda_finial"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.pagoda_finial",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.pagoda_finial.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:pagoda_finial_fallen"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.pagoda_finial_fallen",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.pagoda_finial_fallen.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:wind_bell"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.wind_bell",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.wind_bell.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:wind_bell_fallen"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.wind_bell_fallen",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.wind_bell_fallen.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:chain_anchor"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.chain_anchor",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.chain_anchor.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:broken_giant_chain"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.broken_giant_chain",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.broken_giant_chain.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:broken_spear_thicket"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.broken_spear_thicket",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.broken_spear_thicket.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:rotted_siege_wreck"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.rotted_siege_wreck",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.rotted_siege_wreck.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:arrow_ridden_post"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.arrow_ridden_post",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.arrow_ridden_post.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:dropped_arms"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.dropped_arms",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.dropped_arms.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:named_grave_stone"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.named_grave_stone",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.named_grave_stone.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:tent_pup"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.tent_pup",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.tent_pup.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:tent_squad"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.tent_squad",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.tent_squad.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:tent_captain"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.tent_captain",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.tent_captain.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:tent_infirmary"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.tent_infirmary",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.tent_infirmary.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:bandage_line"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.bandage_line",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.bandage_line.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:patient_mat"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.patient_mat",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.patient_mat.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:grain_cart"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.grain_cart",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.grain_cart.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:water_cart"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.water_cart",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.water_cart.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:horse_trough"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.horse_trough",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.horse_trough.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:fodder_rack"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.fodder_rack",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.fodder_rack.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:spear_stack"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.spear_stack",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.spear_stack.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:shield_stack"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.shield_stack",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.shield_stack.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:crossbow_rack"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.crossbow_rack",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.crossbow_rack.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:camp_flagpole"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.camp_flagpole",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.camp_flagpole.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:camp_lantern_pole"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.camp_lantern_pole",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.camp_lantern_pole.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:field_forge"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.field_forge",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.field_forge.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:spent_oil_lamp"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.spent_oil_lamp",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.spent_oil_lamp.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:war_saddle_rack"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.war_saddle_rack",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.war_saddle_rack.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:army_waterskin_rack"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.army_waterskin_rack",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.army_waterskin_rack.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:picket_rope"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.picket_rope",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.picket_rope.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:boots_by_fire"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.boots_by_fire",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.boots_by_fire.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:camp_latrine_screen"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.camp_latrine_screen",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.camp_latrine_screen.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:fletcher_bench"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.fletcher_bench",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.fletcher_bench.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:armor_mending_bench"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.armor_mending_bench",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.armor_mending_bench.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:letter_table"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.letter_table",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.letter_table.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:folded_tent_bundle"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.folded_tent_bundle",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.folded_tent_bundle.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:night_watch_drum"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.night_watch_drum",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.night_watch_drum.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:earth_gabion"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.earth_gabion",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.earth_gabion.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:sandbag_wall"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.sandbag_wall",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.sandbag_wall.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:stake_wall"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.stake_wall",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.stake_wall.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:stake_wall_breach"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.stake_wall_breach",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.stake_wall_breach.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:caltrop_scatter"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.caltrop_scatter",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.caltrop_scatter.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:spent_arrows"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.spent_arrows",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.spent_arrows.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:burnt_tent"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.burnt_tent",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.burnt_tent.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:collapsed_tent"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.collapsed_tent",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.collapsed_tent.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:overturned_cart"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.overturned_cart",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.overturned_cart.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:split_ram_log"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.split_ram_log",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.split_ram_log.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:helmet_bird_nest"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.helmet_bird_nest",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.helmet_bird_nest.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:sword_in_trunk"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.sword_in_trunk",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.sword_in_trunk.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:cauldron_garden"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.cauldron_garden",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.cauldron_garden.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:wheel_half_sunk"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.wheel_half_sunk",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.wheel_half_sunk.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:rusted_arms_pile"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.rusted_arms_pile",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.rusted_arms_pile.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:scavenger_sorting_mat"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.scavenger_sorting_mat",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.scavenger_sorting_mat.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:grave_offering_row"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.grave_offering_row",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.grave_offering_row.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:ribbon_branch"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.ribbon_branch",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.ribbon_branch.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:trench_overgrown"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.trench_overgrown",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.trench_overgrown.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:returned_letter_jar"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.returned_letter_jar",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.returned_letter_jar.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:unclaimed_belongings_rows"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.unclaimed_belongings_rows",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.unclaimed_belongings_rows.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:helmets_on_stakes"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.helmets_on_stakes",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.helmets_on_stakes.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:returned_armband_basket"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.returned_armband_basket",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.returned_armband_basket.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:shroud_cloth_cutting_spot"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.shroud_cloth_cutting_spot",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.shroud_cloth_cutting_spot.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:lamp_collecting_crate"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.lamp_collecting_crate",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.lamp_collecting_crate.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:horse_waiting_saddle"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.horse_waiting_saddle",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.horse_waiting_saddle.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:gravediggers_resting_shovels"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.gravediggers_resting_shovels",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.gravediggers_resting_shovels.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:grain_returned_sacks"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.grain_returned_sacks",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.grain_returned_sacks.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:burned_banner_ash_ring"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.burned_banner_ash_ring",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.burned_banner_ash_ring.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:new_grass_arrow_field"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.new_grass_arrow_field",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.new_grass_arrow_field.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    }
+  ]
+}

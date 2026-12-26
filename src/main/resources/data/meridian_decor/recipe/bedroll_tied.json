@@ -6,6 +6,7 @@
     "w": "minecraft:light_gray_wool"
   },
   "pattern": [
+    "www",
     "T T",
     "www"
   ],

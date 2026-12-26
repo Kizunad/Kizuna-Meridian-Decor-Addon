@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "K": "minecraft:stone",
+    "N": "minecraft:iron_nugget",
+    "Q": "minecraft:stone_bricks"
+  },
+  "pattern": [
+    "K K",
+    "QNQ",
+    "K K"
+  ],
+  "result": {
+    "id": "meridian_decor:step_plates",
+    "count": 1
+  }
+}

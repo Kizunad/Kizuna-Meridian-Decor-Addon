@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "O": "minecraft:paper",
+    "S": "minecraft:stick"
+  },
+  "pattern": [
+    "OOO",
+    "S S",
+    "S S"
+  ],
+  "result": {
+    "id": "meridian_decor:sutra_drying_rack",
+    "count": 1
+  }
+}

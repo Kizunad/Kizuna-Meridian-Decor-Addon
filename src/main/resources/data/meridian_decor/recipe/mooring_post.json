@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "L": "#minecraft:logs",
+    "T": "minecraft:string"
+  },
+  "pattern": [
+    " T ",
+    "TLT",
+    " L "
+  ],
+  "result": {
+    "id": "meridian_decor:mooring_post",
+    "count": 1
+  }
+}

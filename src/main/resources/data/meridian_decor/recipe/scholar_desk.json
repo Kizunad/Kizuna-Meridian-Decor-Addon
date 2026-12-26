@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "D": "minecraft:black_dye",
+    "F": "minecraft:feather",
+    "O": "minecraft:paper",
+    "P": "#minecraft:planks",
+    "S": "minecraft:stick"
+  },
+  "pattern": [
+    "ODF",
+    "PPP",
+    "S S"
+  ],
+  "result": {
+    "id": "meridian_decor:scholar_desk",
+    "count": 1
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "L": "#minecraft:logs",
+    "O": "minecraft:paper",
+    "P": "#minecraft:planks"
+  },
+  "pattern": [
+    "O O",
+    "PPP",
+    "L L"
+  ],
+  "result": {
+    "id": "meridian_decor:ledger_long_table",
+    "count": 1
+  }
+}

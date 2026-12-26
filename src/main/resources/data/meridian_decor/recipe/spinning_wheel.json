@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": "#minecraft:planks",
+    "S": "minecraft:stick",
+    "T": "minecraft:string"
+  },
+  "pattern": [
+    "STS",
+    "PTP"
+  ],
+  "result": {
+    "id": "meridian_decor:spinning_wheel",
+    "count": 1
+  }
+}

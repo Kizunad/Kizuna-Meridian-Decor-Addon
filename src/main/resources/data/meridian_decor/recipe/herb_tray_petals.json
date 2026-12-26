@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": "minecraft:bamboo",
+    "r": "minecraft:red_dye",
+    "y": "minecraft:yellow_wool"
+  },
+  "pattern": [
+    "rBy"
+  ],
+  "result": {
+    "id": "meridian_decor:herb_tray_petals",
+    "count": 1
+  }
+}

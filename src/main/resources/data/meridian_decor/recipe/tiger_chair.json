@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": "#minecraft:planks",
+    "S": "minecraft:stick",
+    "U": "minecraft:leather",
+    "o": "minecraft:orange_wool"
+  },
+  "pattern": [
+    "PoP",
+    "PUP",
+    "S S"
+  ],
+  "result": {
+    "id": "meridian_decor:tiger_chair",
+    "count": 1
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": "minecraft:copper_ingot",
+    "T": "minecraft:string"
+  },
+  "pattern": [
+    "TTT",
+    "CCC",
+    " C "
+  ],
+  "result": {
+    "id": "meridian_decor:cloud_gong",
+    "count": 1
+  }
+}

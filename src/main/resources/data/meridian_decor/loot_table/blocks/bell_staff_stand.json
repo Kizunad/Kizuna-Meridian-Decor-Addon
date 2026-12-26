@@ -1,0 +1,20 @@
+{
+ "type": "minecraft:block",
+ "pools": [
+  {
+   "rolls": 1.0,
+   "conditions": [
+    {
+     "condition": "minecraft:survives_explosion"
+    }
+   ],
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "meridian_decor:bell_staff_stand"
+    }
+   ]
+  }
+ ],
+ "random_sequence": "meridian_decor:blocks/bell_staff_stand"
+}

@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": "minecraft:bamboo",
+    "D": "minecraft:black_dye"
+  },
+  "pattern": [
+    "BD"
+  ],
+  "result": {
+    "id": "meridian_decor:herb_name_slip",
+    "count": 1
+  }
+}

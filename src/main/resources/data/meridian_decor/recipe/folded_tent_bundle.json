@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "S": "minecraft:stick",
+    "T": "minecraft:string",
+    "W": "minecraft:white_wool"
+  },
+  "pattern": [
+    "TWT",
+    "WSW",
+    "TWT"
+  ],
+  "result": {
+    "id": "meridian_decor:folded_tent_bundle",
+    "count": 1
+  }
+}

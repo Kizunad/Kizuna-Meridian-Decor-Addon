@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": "#minecraft:planks",
+    "S": "minecraft:stick"
+  },
+  "pattern": [
+    "SPS",
+    "S S",
+    "SPS"
+  ],
+  "result": {
+    "id": "meridian_decor:library_ladder",
+    "count": 1
+  }
+}

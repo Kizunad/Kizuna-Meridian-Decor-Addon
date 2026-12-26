@@ -1,0 +1,1 @@
+{"parent":"minecraft:block/block","textures":{"particle":"meridian_decor:block/arhat_mural_east_53","p53":"meridian_decor:block/arhat_mural_east_53","p63":"meridian_decor:block/arhat_mural_east_63"},"elements":[{"from":[-7.0,0.0,12.4],"to":[9.0,3.0,13.8],"faces":{"north":{"uv":[0.0,12.0,16.0,15.0],"texture":"#p53"},"up":{"uv":[0.0,3.0,16.0,4.5],"texture":"#p63"}}}]}

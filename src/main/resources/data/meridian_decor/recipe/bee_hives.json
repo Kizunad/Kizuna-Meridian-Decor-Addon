@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": "minecraft:bamboo",
+    "P": "#minecraft:planks",
+    "Y": "minecraft:hay_block"
+  },
+  "pattern": [
+    "BYB",
+    "PPP"
+  ],
+  "result": {
+    "id": "meridian_decor:bee_hives",
+    "count": 1
+  }
+}

@@ -6,7 +6,8 @@
   "entrypoints": {
     "fabric-gametest": [
       "dev.kizuna.meridian.decor.DecorGameTest",
-      "dev.kizuna.meridian.decor.PropGameTest"
+      "dev.kizuna.meridian.decor.PropGameTest",
+      "dev.kizuna.meridian.decor.PropPlacementGameTest"
     ]
   },
   "depends": {

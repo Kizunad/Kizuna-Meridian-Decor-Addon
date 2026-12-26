@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "N": "minecraft:iron_nugget",
+    "k": "minecraft:cobblestone"
+  },
+  "pattern": [
+    "N N",
+    "III",
+    "kkk"
+  ],
+  "result": {
+    "id": "meridian_decor:refectory_cauldron",
+    "count": 1
+  }
+}

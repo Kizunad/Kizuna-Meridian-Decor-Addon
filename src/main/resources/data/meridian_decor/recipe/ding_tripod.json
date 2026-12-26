@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": "minecraft:copper_ingot",
+    "c": "minecraft:copper_nugget"
+  },
+  "pattern": [
+    "C C",
+    "CCC",
+    "c c"
+  ],
+  "result": {
+    "id": "meridian_decor:ding_tripod",
+    "count": 1
+  }
+}

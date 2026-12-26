@@ -1,0 +1,1 @@
+{"parent":"minecraft:block/block","textures":{"particle":"meridian_decor:block/zhenwu_great_60","p60":"meridian_decor:block/zhenwu_great_60","p61":"meridian_decor:block/zhenwu_great_61"},"elements":[{"from":[8.0,-4.1,26.45],"to":[25.5,15.95,29.0],"faces":{"north":{"uv":[0.0,0.0,12.0,13.5],"texture":"#p60"},"south":{"uv":[0.0,0.0,12.0,13.5],"texture":"#p61"}}}]}

@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "E": "minecraft:wheat",
+    "u": "minecraft:blue_wool"
+  },
+  "pattern": [
+    "uEu"
+  ],
+  "result": {
+    "id": "meridian_decor:pulse_pillow",
+    "count": 1
+  }
+}

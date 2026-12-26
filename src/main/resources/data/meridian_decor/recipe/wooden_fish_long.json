@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "L": "#minecraft:logs",
+    "P": "#minecraft:planks",
+    "T": "minecraft:string"
+  },
+  "pattern": [
+    "T T",
+    "LPL"
+  ],
+  "result": {
+    "id": "meridian_decor:wooden_fish_long",
+    "count": 1
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "L": "#minecraft:logs",
+    "S": "minecraft:stick",
+    "T": "minecraft:string"
+  },
+  "pattern": [
+    "LSL",
+    "STS",
+    "L L"
+  ],
+  "result": {
+    "id": "meridian_decor:ropeway_pulley_frame",
+    "count": 1
+  }
+}

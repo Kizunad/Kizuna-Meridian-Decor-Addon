@@ -51,6 +51,10 @@ public final class RelicScenes implements FabricClientGameTest {
             }, new Vec3(2, 0, -4), new Vec3(2, 1, 1), false),
             new Group("cloth", (level, at) -> row(level, at, 3, "robe_rack", "drying_pole", "merit_box", "feed_trough",
                     "millstone", "winnowing_tray", "signpost"), new Vec3(9.5, 1.5, -7), new Vec3(9.5, 0.5, 0), false),
+            new Group("drums", (level, at) -> row(level, at, 4, "stone_drum_gong", "stone_drum_shang", "stone_drum_jue",
+                    "stone_drum_zhi", "stone_drum_yu"), new Vec3(8.5, 1.5, -8), new Vec3(8.5, 1, 0), false),
+            new Group("bell", (level, at) -> prop(level, at.offset(4, 0, 4), "bronze_bell_sunken"),
+                    new Vec3(4.5, 3, -9), new Vec3(4.5, 3.5, 4), false),
             new Group("fruit", (level, at) -> {
                 bough(level, at, 8);
                 prop(level, at.above(BOUGH - 1), "hanging_fruit_s");

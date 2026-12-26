@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": "minecraft:bamboo",
+    "P": "#minecraft:planks"
+  },
+  "pattern": [
+    "B B",
+    "B B",
+    "PPP"
+  ],
+  "result": {
+    "id": "meridian_decor:dog_staff_rack",
+    "count": 1
+  }
+}

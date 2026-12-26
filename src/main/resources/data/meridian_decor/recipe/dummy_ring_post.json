@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": "minecraft:copper_ingot",
+    "L": "#minecraft:logs"
+  },
+  "pattern": [
+    "CLC",
+    " L "
+  ],
+  "result": {
+    "id": "meridian_decor:dummy_ring_post",
+    "count": 1
+  }
+}
