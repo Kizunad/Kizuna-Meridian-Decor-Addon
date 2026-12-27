@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": "minecraft:copper_ingot",
+    "N": "minecraft:iron_nugget",
+    "w": "minecraft:light_gray_wool"
+  },
+  "pattern": [
+    "w  ",
+    "NCN",
+    " N "
+  ],
+  "result": {
+    "id": "meridian_decor:oil_pot",
+    "count": 1
+  }
+}

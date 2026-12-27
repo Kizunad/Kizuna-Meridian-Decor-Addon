@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": "minecraft:bamboo",
+    "S": "minecraft:stick",
+    "v": "minecraft:vine"
+  },
+  "pattern": [
+    "S S",
+    "SSS",
+    "SBv"
+  ],
+  "result": {
+    "id": "meridian_decor:mulberry_ladder_basket",
+    "count": 1
+  }
+}

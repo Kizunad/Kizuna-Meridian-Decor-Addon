@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "N": "minecraft:iron_nugget",
+    "O": "minecraft:paper",
+    "P": "#minecraft:planks",
+    "S": "minecraft:stick"
+  },
+  "pattern": [
+    " O ",
+    "PNP",
+    " S "
+  ],
+  "result": {
+    "id": "meridian_decor:sword_manual_reading_stand",
+    "count": 1
+  }
+}

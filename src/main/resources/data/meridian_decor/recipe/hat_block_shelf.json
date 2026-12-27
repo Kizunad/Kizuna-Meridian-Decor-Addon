@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": "minecraft:bamboo",
+    "P": "#minecraft:planks",
+    "S": "minecraft:stick",
+    "w": "minecraft:light_gray_wool"
+  },
+  "pattern": [
+    "wBw",
+    "S S",
+    "PPP"
+  ],
+  "result": {
+    "id": "meridian_decor:hat_block_shelf",
+    "count": 1
+  }
+}

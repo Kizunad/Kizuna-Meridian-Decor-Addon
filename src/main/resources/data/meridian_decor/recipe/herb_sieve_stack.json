@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": "#minecraft:planks",
+    "S": "minecraft:stick",
+    "T": "minecraft:string",
+    "W": "minecraft:white_wool"
+  },
+  "pattern": [
+    "TWT",
+    "S S",
+    "PPP"
+  ],
+  "result": {
+    "id": "meridian_decor:herb_sieve_stack",
+    "count": 1
+  }
+}

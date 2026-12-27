@@ -1,0 +1,82 @@
+{
+ "multipart": [
+  {
+   "when": {
+    "facing": "north",
+    "part": "0"
+   },
+   "apply": {
+    "model": "meridian_decor:block/chamber_pot_screen"
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "part": "0"
+   },
+   "apply": {
+    "model": "meridian_decor:block/chamber_pot_screen_2"
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "part": "0"
+   },
+   "apply": {
+    "model": "meridian_decor:block/chamber_pot_screen",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "part": "0"
+   },
+   "apply": {
+    "model": "meridian_decor:block/chamber_pot_screen_2",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "part": "0"
+   },
+   "apply": {
+    "model": "meridian_decor:block/chamber_pot_screen",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "part": "0"
+   },
+   "apply": {
+    "model": "meridian_decor:block/chamber_pot_screen_2",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "part": "0"
+   },
+   "apply": {
+    "model": "meridian_decor:block/chamber_pot_screen",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "part": "0"
+   },
+   "apply": {
+    "model": "meridian_decor:block/chamber_pot_screen_2",
+    "y": 270
+   }
+  }
+ ]
+}

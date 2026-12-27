@@ -1,0 +1,82 @@
+{
+ "multipart": [
+  {
+   "when": {
+    "facing": "north",
+    "part": "0"
+   },
+   "apply": {
+    "model": "meridian_decor:block/stage_mask_board"
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "part": "0"
+   },
+   "apply": {
+    "model": "meridian_decor:block/stage_mask_board_2"
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "part": "0"
+   },
+   "apply": {
+    "model": "meridian_decor:block/stage_mask_board",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "part": "0"
+   },
+   "apply": {
+    "model": "meridian_decor:block/stage_mask_board_2",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "part": "0"
+   },
+   "apply": {
+    "model": "meridian_decor:block/stage_mask_board",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "part": "0"
+   },
+   "apply": {
+    "model": "meridian_decor:block/stage_mask_board_2",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "part": "0"
+   },
+   "apply": {
+    "model": "meridian_decor:block/stage_mask_board",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "part": "0"
+   },
+   "apply": {
+    "model": "meridian_decor:block/stage_mask_board_2",
+    "y": 270
+   }
+  }
+ ]
+}

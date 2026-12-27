@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": "#minecraft:planks",
+    "S": "minecraft:stick",
+    "T": "minecraft:string",
+    "V": "minecraft:clay_ball"
+  },
+  "pattern": [
+    "STV",
+    "PPP"
+  ],
+  "result": {
+    "id": "meridian_decor:caulking_kit_tray",
+    "count": 1
+  }
+}

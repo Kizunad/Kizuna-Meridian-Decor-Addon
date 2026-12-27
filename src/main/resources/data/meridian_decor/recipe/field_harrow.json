@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "N": "minecraft:iron_nugget",
+    "P": "#minecraft:planks",
+    "S": "minecraft:stick",
+    "k": "minecraft:cobblestone"
+  },
+  "pattern": [
+    "SPS",
+    "SkS",
+    "NNN"
+  ],
+  "result": {
+    "id": "meridian_decor:field_harrow",
+    "count": 1
+  }
+}

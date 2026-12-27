@@ -1,0 +1,20 @@
+{
+ "type": "minecraft:block",
+ "pools": [
+  {
+   "rolls": 1.0,
+   "conditions": [
+    {
+     "condition": "minecraft:survives_explosion"
+    }
+   ],
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "meridian_decor:steward_key_board"
+    }
+   ]
+  }
+ ],
+ "random_sequence": "meridian_decor:blocks/steward_key_board"
+}

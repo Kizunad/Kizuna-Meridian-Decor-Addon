@@ -59,6 +59,7 @@
     "#meridian_decor:sects_a_pickaxe",
     "#meridian_decor:warprops_pickaxe",
     "#meridian_decor:sectprops_b_pickaxe",
-    "#meridian_decor:sectprops_c_pickaxe"
+    "#meridian_decor:sectprops_c_pickaxe",
+    "#meridian_decor:cloudprops_pickaxe"
   ]
 }

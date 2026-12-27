@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": "minecraft:bamboo",
+    "D": "minecraft:black_dye",
+    "F": "minecraft:feather",
+    "O": "minecraft:paper",
+    "P": "#minecraft:planks"
+  },
+  "pattern": [
+    "FOD",
+    "PPP",
+    "B B"
+  ],
+  "result": {
+    "id": "meridian_decor:letter_writer_crate",
+    "count": 1
+  }
+}

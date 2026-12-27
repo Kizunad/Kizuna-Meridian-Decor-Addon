@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "L": "#minecraft:logs",
+    "N": "minecraft:iron_nugget",
+    "S": "minecraft:stick",
+    "v": "minecraft:vine"
+  },
+  "pattern": [
+    "vvv",
+    "SNS",
+    "L L"
+  ],
+  "result": {
+    "id": "meridian_decor:hemp_retting_bundle",
+    "count": 1
+  }
+}

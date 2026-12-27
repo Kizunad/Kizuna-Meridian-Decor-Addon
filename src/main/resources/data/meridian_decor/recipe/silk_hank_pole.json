@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": "minecraft:bamboo",
+    "T": "minecraft:string",
+    "k": "minecraft:cobblestone"
+  },
+  "pattern": [
+    "BBB",
+    "TTT",
+    "BkB"
+  ],
+  "result": {
+    "id": "meridian_decor:silk_hank_pole",
+    "count": 1
+  }
+}

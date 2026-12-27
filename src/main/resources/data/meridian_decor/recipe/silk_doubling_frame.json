@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "N": "minecraft:iron_nugget",
+    "S": "minecraft:stick",
+    "T": "minecraft:string"
+  },
+  "pattern": [
+    "SSS",
+    "TTT",
+    "SNS"
+  ],
+  "result": {
+    "id": "meridian_decor:silk_doubling_frame",
+    "count": 1
+  }
+}

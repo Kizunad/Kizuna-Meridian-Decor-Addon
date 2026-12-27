@@ -1,0 +1,828 @@
+{
+  "type": "minecraft:notice",
+  "title": {
+    "translate": "guide.meridian_decor.home"
+  },
+  "body": [
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:plank_bed_poor"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.plank_bed_poor",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.plank_bed_poor.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:clay_kang_corner"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.clay_kang_corner",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.clay_kang_corner.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:bamboo_couch"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.bamboo_couch",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.bamboo_couch.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:carved_wedding_bed"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.carved_wedding_bed",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.carved_wedding_bed.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:scholar_day_bed"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.scholar_day_bed",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.scholar_day_bed.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:inn_double_bunk"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.inn_double_bunk",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.inn_double_bunk.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:long_communal_bed"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.long_communal_bed",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.long_communal_bed.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:wooden_cradle"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.wooden_cradle",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.wooden_cradle.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:trundle_child_bed"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.trundle_child_bed",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.trundle_child_bed.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:straw_shed_nest"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.straw_shed_nest",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.straw_shed_nest.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:wardrobe_painted"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.wardrobe_painted",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.wardrobe_painted.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:camphor_chest_stack"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.camphor_chest_stack",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.camphor_chest_stack.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:washstand_basin"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.washstand_basin",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.washstand_basin.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:charcoal_brazier_low"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.charcoal_brazier_low",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.charcoal_brazier_low.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:ancestor_shelf_home"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.ancestor_shelf_home",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.ancestor_shelf_home.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:baby_walker_frame"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.baby_walker_frame",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.baby_walker_frame.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:mending_corner_basket"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.mending_corner_basket",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.mending_corner_basket.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:chamber_pot_screen"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.chamber_pot_screen",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.chamber_pot_screen.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:wall_pegs_household"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.wall_pegs_household",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.wall_pegs_household.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:low_dining_table_set"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.low_dining_table_set",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.low_dining_table_set.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:brick_stove_two_hole"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.brick_stove_two_hole",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.brick_stove_two_hole.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:clay_stove_small"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.clay_stove_small",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.clay_stove_small.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:hanging_kettle_hearth"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.hanging_kettle_hearth",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.hanging_kettle_hearth.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:bowl_cupboard"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.bowl_cupboard",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.bowl_cupboard.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:pickle_jar_row"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.pickle_jar_row",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.pickle_jar_row.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:firewood_nook"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.firewood_nook",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.firewood_nook.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:drying_rack_kitchen"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.drying_rack_kitchen",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.drying_rack_kitchen.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:noodle_press_bench"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.noodle_press_bench",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.noodle_press_bench.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:rice_wine_brew_vat"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.rice_wine_brew_vat",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.rice_wine_brew_vat.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:tofu_hanging_cloth"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.tofu_hanging_cloth",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.tofu_hanging_cloth.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:steward_key_board"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.steward_key_board",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.steward_key_board.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:family_portrait_scroll"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.family_portrait_scroll",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.family_portrait_scroll.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:cloak_hooks"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.cloak_hooks",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.cloak_hooks.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:hand_warmer_shelf"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.hand_warmer_shelf",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.hand_warmer_shelf.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:robe_stand"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.robe_stand",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.robe_stand.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:waterside_bench_rail"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.waterside_bench_rail",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.waterside_bench_rail.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:waterside_bench_rail_corner"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.waterside_bench_rail_corner",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.waterside_bench_rail_corner.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:baby_cabinet"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.baby_cabinet",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.baby_cabinet.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:bowl_rack"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.bowl_rack",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.bowl_rack.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:medicine_ice_box"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.medicine_ice_box",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.medicine_ice_box.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:towel_basin"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.towel_basin",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.towel_basin.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": "#minecraft:planks",
+    "f": "#minecraft:fishes",
+    "k": "minecraft:cobblestone"
+  },
+  "pattern": [
+    "k k",
+    "PfP",
+    "PPP"
+  ],
+  "result": {
+    "id": "meridian_decor:fish_sauce_barrels",
+    "count": 1
+  }
+}

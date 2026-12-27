@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": "minecraft:apple",
+    "S": "minecraft:stick",
+    "a": "minecraft:bread",
+    "w": "minecraft:light_gray_wool"
+  },
+  "pattern": [
+    "aAS",
+    "www"
+  ],
+  "result": {
+    "id": "meridian_decor:grave_offering_spread",
+    "count": 1
+  }
+}

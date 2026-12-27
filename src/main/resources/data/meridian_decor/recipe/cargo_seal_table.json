@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "O": "minecraft:paper",
+    "P": "#minecraft:planks",
+    "S": "minecraft:stick",
+    "T": "minecraft:string",
+    "r": "minecraft:red_dye"
+  },
+  "pattern": [
+    "OrT",
+    "PPP",
+    "S S"
+  ],
+  "result": {
+    "id": "meridian_decor:cargo_seal_table",
+    "count": 1
+  }
+}

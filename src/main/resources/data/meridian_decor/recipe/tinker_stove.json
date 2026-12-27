@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "U": "minecraft:leather",
+    "V": "minecraft:clay_ball",
+    "h": "#minecraft:coals",
+    "k": "minecraft:cobblestone"
+  },
+  "pattern": [
+    "VIV",
+    "VhU",
+    "kkk"
+  ],
+  "result": {
+    "id": "meridian_decor:tinker_stove",
+    "count": 1
+  }
+}

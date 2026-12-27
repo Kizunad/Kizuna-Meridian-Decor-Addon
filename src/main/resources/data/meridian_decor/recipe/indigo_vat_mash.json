@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "N": "minecraft:iron_nugget",
+    "P": "#minecraft:planks",
+    "S": "minecraft:stick",
+    "b": "minecraft:blue_dye"
+  },
+  "pattern": [
+    "PSP",
+    "PbP",
+    "PNP"
+  ],
+  "result": {
+    "id": "meridian_decor:indigo_vat_mash",
+    "count": 1
+  }
+}

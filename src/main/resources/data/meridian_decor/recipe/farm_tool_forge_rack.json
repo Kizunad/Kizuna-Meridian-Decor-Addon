@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "N": "minecraft:iron_nugget",
+    "S": "minecraft:stick"
+  },
+  "pattern": [
+    "SSS",
+    "NIN",
+    "S S"
+  ],
+  "result": {
+    "id": "meridian_decor:farm_tool_forge_rack",
+    "count": 1
+  }
+}

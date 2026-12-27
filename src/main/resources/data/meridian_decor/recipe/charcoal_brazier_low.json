@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": "minecraft:copper_ingot",
+    "P": "#minecraft:planks",
+    "S": "minecraft:stick",
+    "h": "#minecraft:coals"
+  },
+  "pattern": [
+    "ChC",
+    "SPS"
+  ],
+  "result": {
+    "id": "meridian_decor:charcoal_brazier_low",
+    "count": 1
+  }
+}

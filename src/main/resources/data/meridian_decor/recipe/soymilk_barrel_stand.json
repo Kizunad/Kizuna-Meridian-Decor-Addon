@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": "#minecraft:planks",
+    "S": "minecraft:stick",
+    "T": "minecraft:string"
+  },
+  "pattern": [
+    "PTP",
+    "PPP",
+    "S S"
+  ],
+  "result": {
+    "id": "meridian_decor:soymilk_barrel_stand",
+    "count": 1
+  }
+}

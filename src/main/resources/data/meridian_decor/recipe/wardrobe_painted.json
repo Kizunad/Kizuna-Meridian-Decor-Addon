@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": "#minecraft:planks",
+    "W": "minecraft:white_wool",
+    "r": "minecraft:red_dye",
+    "y": "minecraft:yellow_wool"
+  },
+  "pattern": [
+    "PrP",
+    "PWP",
+    "PyP"
+  ],
+  "result": {
+    "id": "meridian_decor:wardrobe_painted",
+    "count": 1
+  }
+}

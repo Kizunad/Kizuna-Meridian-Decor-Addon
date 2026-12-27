@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": "#minecraft:planks",
+    "S": "minecraft:stick",
+    "W": "minecraft:white_wool",
+    "k": "minecraft:cobblestone"
+  },
+  "pattern": [
+    "kPk",
+    "SWS",
+    "PPP"
+  ],
+  "result": {
+    "id": "meridian_decor:tofu_boards",
+    "count": 1
+  }
+}

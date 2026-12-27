@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": "#minecraft:planks",
+    "R": "minecraft:red_wool",
+    "S": "minecraft:stick"
+  },
+  "pattern": [
+    "SSS",
+    "PRP",
+    "PPP"
+  ],
+  "result": {
+    "id": "meridian_decor:crutch_and_cane_barrel",
+    "count": 1
+  }
+}

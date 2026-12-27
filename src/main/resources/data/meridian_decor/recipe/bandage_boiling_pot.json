@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "N": "minecraft:iron_nugget",
+    "S": "minecraft:stick",
+    "W": "minecraft:white_wool",
+    "h": "#minecraft:coals"
+  },
+  "pattern": [
+    "SNS",
+    "IWI",
+    "hIh"
+  ],
+  "result": {
+    "id": "meridian_decor:bandage_boiling_pot",
+    "count": 1
+  }
+}

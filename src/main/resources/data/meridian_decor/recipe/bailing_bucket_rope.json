@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": "#minecraft:planks",
+    "T": "minecraft:string"
+  },
+  "pattern": [
+    "T T",
+    "PPP",
+    "TPT"
+  ],
+  "result": {
+    "id": "meridian_decor:bailing_bucket_rope",
+    "count": 1
+  }
+}

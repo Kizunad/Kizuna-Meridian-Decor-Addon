@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "L": "#minecraft:logs",
+    "P": "#minecraft:planks",
+    "S": "minecraft:stick"
+  },
+  "pattern": [
+    "SLS",
+    "PPP"
+  ],
+  "result": {
+    "id": "meridian_decor:pill_rolling_board",
+    "count": 1
+  }
+}

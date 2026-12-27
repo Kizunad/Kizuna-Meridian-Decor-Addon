@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "L": "#minecraft:logs",
+    "T": "minecraft:string",
+    "k": "minecraft:cobblestone"
+  },
+  "pattern": [
+    "TLT",
+    "TLT",
+    " k "
+  ],
+  "result": {
+    "id": "meridian_decor:striking_post_padded",
+    "count": 1
+  }
+}

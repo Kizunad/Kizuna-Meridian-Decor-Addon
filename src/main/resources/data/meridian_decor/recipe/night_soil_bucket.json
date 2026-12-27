@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": "minecraft:bamboo",
+    "P": "#minecraft:planks"
+  },
+  "pattern": [
+    "BBB",
+    "P P",
+    "P P"
+  ],
+  "result": {
+    "id": "meridian_decor:night_soil_bucket",
+    "count": 1
+  }
+}

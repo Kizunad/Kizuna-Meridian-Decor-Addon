@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": "minecraft:bamboo",
+    "P": "#minecraft:planks",
+    "V": "minecraft:clay_ball"
+  },
+  "pattern": [
+    "PPP",
+    "BVB",
+    "PVP"
+  ],
+  "result": {
+    "id": "meridian_decor:bowl_cupboard",
+    "count": 1
+  }
+}

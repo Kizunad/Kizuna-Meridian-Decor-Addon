@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "E": "minecraft:wheat",
+    "P": "#minecraft:planks",
+    "V": "minecraft:clay_ball",
+    "u": "minecraft:blue_wool"
+  },
+  "pattern": [
+    "uPu",
+    "VEV",
+    "VVV"
+  ],
+  "result": {
+    "id": "meridian_decor:rice_wine_brew_vat",
+    "count": 1
+  }
+}

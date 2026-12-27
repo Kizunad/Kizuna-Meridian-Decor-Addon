@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "N": "minecraft:iron_nugget",
+    "P": "#minecraft:planks",
+    "S": "minecraft:stick"
+  },
+  "pattern": [
+    "SNS",
+    "P P",
+    "PPP"
+  ],
+  "result": {
+    "id": "meridian_decor:grain_rule",
+    "count": 1
+  }
+}

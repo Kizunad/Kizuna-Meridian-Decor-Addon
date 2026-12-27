@@ -35,6 +35,7 @@ import net.minecraft.world.level.GameType;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.VineBlock;
+import net.minecraft.world.level.material.Fluids;
 import net.minecraft.world.phys.BlockHitResult;
 import net.minecraft.world.phys.Vec3;
 
@@ -291,6 +292,64 @@ public final class PropGameTest {
             walker.move(MoverType.SELF, new Vec3(0, -0.2, -0.1));
         }
         test.assertTrue(walker.getZ() < at.getZ() - 0.5, "被月洞门挡住了，停在 " + (walker.getZ() - at.getZ()));
+        test.succeed();
+    }
+
+    /** 往外伸两格的酒旗：最里面贴着墙就挂得住，墙拆了整件掉。 */
+    @GameTest
+    public void bannerReachingOutHangsOnOneWall(GameTestHelper test) {
+        for (int y = 1; y <= 2; y++) {
+            test.setBlock(new BlockPos(3, y, 5), Blocks.STONE);
+        }
+        var inner = new BlockPos(3, 1, 4);
+        test.assertTrue(Props.place(test.getLevel(), test.absolutePos(inner),
+                Identifier.fromNamespaceAndPath(DecorMod.MOD_ID, "tavern_banner"), Direction.NORTH), "酒旗没挂上");
+        test.setBlock(new BlockPos(3, 1, 5), Blocks.AIR);
+        test.succeedWhen(() -> {
+            test.assertBlockPresent(Blocks.AIR, inner);
+            test.assertBlockPresent(Blocks.AIR, inner.north().above());
+        });
+    }
+
+    /** 水灯放在水面上，灯身那格留着水；旱地上放不下。 */
+    @GameTest
+    public void waterLampFloats(GameTestHelper test) {
+        var id = Identifier.fromNamespaceAndPath(DecorMod.MOD_ID, "floating_dead_lamp");
+        var water = new BlockPos(3, 1, 3);
+        for (var side : Direction.Plane.HORIZONTAL) {
+            test.setBlock(water.relative(side), Blocks.STONE);
+        }
+        test.setBlock(water, Blocks.STONE);
+        test.assertFalse(Props.place(test.getLevel(), test.absolutePos(water.above()), id, Direction.NORTH), "旱地上也放下了");
+        test.setBlock(water, Blocks.WATER);
+        test.assertTrue(Props.place(test.getLevel(), test.absolutePos(water.above()), id, Direction.NORTH), "水面上没放下");
+        test.assertTrue(test.getLevel().getFluidState(test.absolutePos(water)).is(Fluids.WATER), "灯身那格没水了");
+        test.succeed();
+    }
+
+    /** 三顶大帐走得进去：人从门外往里走，不蹲不跳，站得到帐子当中。 */
+    @GameTest
+    public void tentsCanBeWalkedInto(GameTestHelper test) {
+        for (int x = 0; x < 8; x++) {
+            for (int z = 0; z < 8; z++) {
+                test.setBlock(new BlockPos(x, 0, z), Blocks.STONE);
+            }
+        }
+        var middle = new BlockPos(3, 1, 4);
+        for (var id : List.of("tent_squad", "tent_captain", "tent_infirmary")) {
+            var at = test.absolutePos(middle);
+            test.assertTrue(Props.place(test.getLevel(), at, Identifier.fromNamespaceAndPath(DecorMod.MOD_ID, id),
+                    Direction.NORTH), id + " 没放下");
+            var walker = test.makeMockPlayer(GameType.SURVIVAL);
+            walker.setNoGravity(true);
+            walker.setPos(at.getX() + 0.5, at.getY(), at.getZ() - 3.5);
+            for (int i = 0; i < 45; i++) {
+                walker.move(MoverType.SELF, new Vec3(0, -0.2, 0.1));
+            }
+            test.assertTrue(walker.getZ() > at.getZ() + 0.4, id + " 走不进去，停在 " + (walker.getZ() - at.getZ()));
+            var cells = Props.block(id).cells(at, test.getLevel().getBlockState(at));
+            cells.forEach(cell -> test.getLevel().setBlock(cell, Blocks.AIR.defaultBlockState(), Block.UPDATE_ALL));
+        }
         test.succeed();
     }
 

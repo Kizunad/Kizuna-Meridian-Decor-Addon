@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "P": "#minecraft:planks",
+    "W": "minecraft:white_wool"
+  },
+  "pattern": [
+    "PWP",
+    "PIP",
+    "PPP"
+  ],
+  "result": {
+    "id": "meridian_decor:bathhouse_soaking_tub",
+    "count": 1
+  }
+}

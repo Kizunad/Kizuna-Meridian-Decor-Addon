@@ -1,0 +1,121 @@
+{
+ "multipart": [
+  {
+   "when": {
+    "facing": "north",
+    "part": "0"
+   },
+   "apply": {
+    "model": "meridian_decor:block/animal_roller_mill"
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "part": "0"
+   },
+   "apply": {
+    "model": "meridian_decor:block/animal_roller_mill_2"
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "part": "1"
+   },
+   "apply": {
+    "model": "meridian_decor:block/animal_roller_mill_3"
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "part": "0"
+   },
+   "apply": {
+    "model": "meridian_decor:block/animal_roller_mill",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "part": "0"
+   },
+   "apply": {
+    "model": "meridian_decor:block/animal_roller_mill_2",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "part": "1"
+   },
+   "apply": {
+    "model": "meridian_decor:block/animal_roller_mill_3",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "part": "0"
+   },
+   "apply": {
+    "model": "meridian_decor:block/animal_roller_mill",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "part": "0"
+   },
+   "apply": {
+    "model": "meridian_decor:block/animal_roller_mill_2",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "part": "1"
+   },
+   "apply": {
+    "model": "meridian_decor:block/animal_roller_mill_3",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "part": "0"
+   },
+   "apply": {
+    "model": "meridian_decor:block/animal_roller_mill",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "part": "0"
+   },
+   "apply": {
+    "model": "meridian_decor:block/animal_roller_mill_2",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "part": "1"
+   },
+   "apply": {
+    "model": "meridian_decor:block/animal_roller_mill_3",
+    "y": 270
+   }
+  }
+ ]
+}

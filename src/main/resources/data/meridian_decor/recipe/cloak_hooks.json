@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "N": "minecraft:iron_nugget",
+    "P": "#minecraft:planks",
+    "R": "minecraft:red_wool",
+    "w": "minecraft:light_gray_wool"
+  },
+  "pattern": [
+    "PPP",
+    "N N",
+    "wRw"
+  ],
+  "result": {
+    "id": "meridian_decor:cloak_hooks",
+    "count": 1
+  }
+}

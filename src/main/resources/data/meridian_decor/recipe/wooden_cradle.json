@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": "#minecraft:planks",
+    "S": "minecraft:stick",
+    "W": "minecraft:white_wool"
+  },
+  "pattern": [
+    "SSS",
+    "PWP",
+    "SPS"
+  ],
+  "result": {
+    "id": "meridian_decor:wooden_cradle",
+    "count": 1
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "L": "#minecraft:logs",
+    "P": "#minecraft:planks",
+    "T": "minecraft:string"
+  },
+  "pattern": [
+    "LPL",
+    "LTL"
+  ],
+  "result": {
+    "id": "meridian_decor:pigsty_gate_panel",
+    "count": 1
+  }
+}

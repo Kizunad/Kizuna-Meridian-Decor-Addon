@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "H": "minecraft:torch",
+    "O": "minecraft:paper",
+    "T": "minecraft:string",
+    "r": "minecraft:red_dye"
+  },
+  "pattern": [
+    "TTT",
+    "OHO",
+    "OrO"
+  ],
+  "result": {
+    "id": "meridian_decor:riddle_lantern_string",
+    "count": 1
+  }
+}

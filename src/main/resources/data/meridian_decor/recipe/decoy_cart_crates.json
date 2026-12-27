@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "O": "minecraft:paper",
+    "P": "#minecraft:planks",
+    "k": "minecraft:cobblestone"
+  },
+  "pattern": [
+    "PPP",
+    "PkP",
+    "POP"
+  ],
+  "result": {
+    "id": "meridian_decor:decoy_cart_crates",
+    "count": 1
+  }
+}

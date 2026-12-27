@@ -7,6 +7,666 @@
     {
       "type": "minecraft:item",
       "item": {
+        "id": "meridian_decor:taihu_rock_tall"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.taihu_rock_tall",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.taihu_rock_tall.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:koi_vat_lotus"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.koi_vat_lotus",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.koi_vat_lotus.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:penjing_stand"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.penjing_stand",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.penjing_stand.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:garden_swing"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.garden_swing",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.garden_swing.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:porcelain_garden_stool"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.porcelain_garden_stool",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.porcelain_garden_stool.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:vase_plum_table"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.vase_plum_table",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.vase_plum_table.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:covered_rain_barrel_chain"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.covered_rain_barrel_chain",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.covered_rain_barrel_chain.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:parrot_stand"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.parrot_stand",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.parrot_stand.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:duck_pond_shelter"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.duck_pond_shelter",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.duck_pond_shelter.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:bamboo_chicken_cage"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.bamboo_chicken_cage",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.bamboo_chicken_cage.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:pig_trough_pen"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.pig_trough_pen",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.pig_trough_pen.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:pigsty_gate_panel"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.pigsty_gate_panel",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.pigsty_gate_panel.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:root_cellar_hatch"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.root_cellar_hatch",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.root_cellar_hatch.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:corn_crib_hanging"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.corn_crib_hanging",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.corn_crib_hanging.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:dog_kennel_thatch"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.dog_kennel_thatch",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.dog_kennel_thatch.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:manure_heap_fork"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.manure_heap_fork",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.manure_heap_fork.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:rope_twisting_hook"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.rope_twisting_hook",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.rope_twisting_hook.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:gourd_trellis"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.gourd_trellis",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.gourd_trellis.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:night_soil_bucket"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.night_soil_bucket",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.night_soil_bucket.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:charcoal_tally"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.charcoal_tally",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.charcoal_tally.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:carved_days"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.carved_days",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.carved_days.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:charcoal_marks"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.charcoal_marks",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.charcoal_marks.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:fuel_notches"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.fuel_notches",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.fuel_notches.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:tally_wall"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.tally_wall",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.tally_wall.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:stone_gate_left"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.stone_gate_left",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.stone_gate_left.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:stone_gate_right"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.stone_gate_right",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.stone_gate_right.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:stone_gate_open"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.stone_gate_open",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.stone_gate_open.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:floating_dead_lamp"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.floating_dead_lamp",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.floating_dead_lamp.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:pillar_scrawl_1"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.pillar_scrawl_1",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.pillar_scrawl_1.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:pillar_scrawl_2"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.pillar_scrawl_2",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.pillar_scrawl_2.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:pillar_scrawl_3"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.pillar_scrawl_3",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.pillar_scrawl_3.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:pillar_scrawl_4"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.pillar_scrawl_4",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.pillar_scrawl_4.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:wall_writing"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.wall_writing",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.wall_writing.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
         "id": "meridian_decor:water_vat"
       },
       "description": {

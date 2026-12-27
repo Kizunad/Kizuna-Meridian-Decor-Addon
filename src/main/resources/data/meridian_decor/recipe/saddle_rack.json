@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": "#minecraft:planks",
+    "S": "minecraft:stick",
+    "U": "minecraft:leather"
+  },
+  "pattern": [
+    "UUU",
+    "SPS",
+    "S S"
+  ],
+  "result": {
+    "id": "meridian_decor:saddle_rack",
+    "count": 1
+  }
+}

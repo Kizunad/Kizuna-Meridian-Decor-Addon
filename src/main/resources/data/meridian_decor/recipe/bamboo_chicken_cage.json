@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": "minecraft:bamboo",
+    "T": "minecraft:string"
+  },
+  "pattern": [
+    "BBB",
+    "BTB",
+    "B B"
+  ],
+  "result": {
+    "id": "meridian_decor:bamboo_chicken_cage",
+    "count": 1
+  }
+}

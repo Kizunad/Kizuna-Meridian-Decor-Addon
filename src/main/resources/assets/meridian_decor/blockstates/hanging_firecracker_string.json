@@ -1,0 +1,82 @@
+{
+ "multipart": [
+  {
+   "when": {
+    "facing": "north",
+    "part": "1"
+   },
+   "apply": {
+    "model": "meridian_decor:block/hanging_firecracker_string"
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "part": "1"
+   },
+   "apply": {
+    "model": "meridian_decor:block/hanging_firecracker_string_2"
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "part": "1"
+   },
+   "apply": {
+    "model": "meridian_decor:block/hanging_firecracker_string",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "part": "1"
+   },
+   "apply": {
+    "model": "meridian_decor:block/hanging_firecracker_string_2",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "part": "1"
+   },
+   "apply": {
+    "model": "meridian_decor:block/hanging_firecracker_string",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "part": "1"
+   },
+   "apply": {
+    "model": "meridian_decor:block/hanging_firecracker_string_2",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "part": "1"
+   },
+   "apply": {
+    "model": "meridian_decor:block/hanging_firecracker_string",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "part": "1"
+   },
+   "apply": {
+    "model": "meridian_decor:block/hanging_firecracker_string_2",
+    "y": 270
+   }
+  }
+ ]
+}

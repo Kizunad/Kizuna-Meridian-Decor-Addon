@@ -1,1 +1,1 @@
-{"parent":"minecraft:block/block","textures":{"particle":"meridian_decor:block/herb_tray_petals_7","p7":"meridian_decor:block/herb_tray_petals_7"},"elements":[{"from":[3.9706,3.49,10.4243],"to":[4.5706,3.99,11.0243],"faces":{"up":{"uv":[15.5,13.5,16.0,14.0],"texture":"#p7"}}}]}
+{"parent":"minecraft:block/block","textures":{"particle":"meridian_decor:block/herb_tray_petals_7","p0":"meridian_decor:block/herb_tray_petals_sheet"},"elements":[{"from":[3.9706,3.49,10.4243],"to":[4.5706,3.99,11.0243],"faces":{"up":{"uv":[10.5,11.375,10.66667,11.5],"texture":"#p0"}}}]}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "L": "#minecraft:logs",
+    "O": "minecraft:paper",
+    "P": "#minecraft:planks",
+    "u": "minecraft:blue_wool"
+  },
+  "pattern": [
+    "POP",
+    "uuP",
+    "L L"
+  ],
+  "result": {
+    "id": "meridian_decor:scholar_day_bed",
+    "count": 1
+  }
+}

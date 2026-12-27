@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "O": "minecraft:paper",
+    "P": "#minecraft:planks",
+    "T": "minecraft:string"
+  },
+  "pattern": [
+    "TTT",
+    "OOO",
+    "PPP"
+  ],
+  "result": {
+    "id": "meridian_decor:inn_guest_board",
+    "count": 1
+  }
+}

@@ -1,0 +1,160 @@
+{
+ "multipart": [
+  {
+   "when": {
+    "facing": "north",
+    "part": "3"
+   },
+   "apply": {
+    "model": "meridian_decor:block/liniment_vat_wall"
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "part": "3"
+   },
+   "apply": {
+    "model": "meridian_decor:block/liniment_vat_wall_2"
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "part": "3"
+   },
+   "apply": {
+    "model": "meridian_decor:block/liniment_vat_wall_3"
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "part": "3"
+   },
+   "apply": {
+    "model": "meridian_decor:block/liniment_vat_wall_4"
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "part": "3"
+   },
+   "apply": {
+    "model": "meridian_decor:block/liniment_vat_wall",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "part": "3"
+   },
+   "apply": {
+    "model": "meridian_decor:block/liniment_vat_wall_2",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "part": "3"
+   },
+   "apply": {
+    "model": "meridian_decor:block/liniment_vat_wall_3",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "part": "3"
+   },
+   "apply": {
+    "model": "meridian_decor:block/liniment_vat_wall_4",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "part": "3"
+   },
+   "apply": {
+    "model": "meridian_decor:block/liniment_vat_wall",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "part": "3"
+   },
+   "apply": {
+    "model": "meridian_decor:block/liniment_vat_wall_2",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "part": "3"
+   },
+   "apply": {
+    "model": "meridian_decor:block/liniment_vat_wall_3",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "part": "3"
+   },
+   "apply": {
+    "model": "meridian_decor:block/liniment_vat_wall_4",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "part": "3"
+   },
+   "apply": {
+    "model": "meridian_decor:block/liniment_vat_wall",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "part": "3"
+   },
+   "apply": {
+    "model": "meridian_decor:block/liniment_vat_wall_2",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "part": "3"
+   },
+   "apply": {
+    "model": "meridian_decor:block/liniment_vat_wall_3",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "part": "3"
+   },
+   "apply": {
+    "model": "meridian_decor:block/liniment_vat_wall_4",
+    "y": 270
+   }
+  }
+ ]
+}

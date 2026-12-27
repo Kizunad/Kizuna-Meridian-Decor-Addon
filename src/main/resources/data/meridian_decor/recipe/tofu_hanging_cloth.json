@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": "#minecraft:planks",
+    "S": "minecraft:stick",
+    "T": "minecraft:string",
+    "W": "minecraft:white_wool"
+  },
+  "pattern": [
+    "SSS",
+    "TWT",
+    "PPP"
+  ],
+  "result": {
+    "id": "meridian_decor:tofu_hanging_cloth",
+    "count": 1
+  }
+}

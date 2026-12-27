@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "L": "#minecraft:logs",
+    "N": "minecraft:iron_nugget"
+  },
+  "pattern": [
+    "III",
+    " I ",
+    "NLN"
+  ],
+  "result": {
+    "id": "meridian_decor:anvil_stump",
+    "count": 1
+  }
+}

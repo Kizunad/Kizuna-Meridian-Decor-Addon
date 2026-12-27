@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "N": "minecraft:iron_nugget",
+    "P": "#minecraft:planks",
+    "S": "minecraft:stick",
+    "r": "minecraft:red_dye"
+  },
+  "pattern": [
+    "N N",
+    "PrP",
+    " S "
+  ],
+  "result": {
+    "id": "meridian_decor:inn_sign",
+    "count": 1
+  }
+}

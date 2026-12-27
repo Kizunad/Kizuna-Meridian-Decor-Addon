@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": "#minecraft:planks",
+    "S": "minecraft:stick",
+    "T": "minecraft:string",
+    "a": "minecraft:bread"
+  },
+  "pattern": [
+    "TTT",
+    "PaP",
+    "S S"
+  ],
+  "result": {
+    "id": "meridian_decor:pastry_glass_counter",
+    "count": 1
+  }
+}

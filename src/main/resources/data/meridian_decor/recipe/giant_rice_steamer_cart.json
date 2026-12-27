@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "E": "minecraft:wheat",
+    "P": "#minecraft:planks",
+    "S": "minecraft:stick",
+    "T": "minecraft:string"
+  },
+  "pattern": [
+    "PEP",
+    "PTP",
+    "SPS"
+  ],
+  "result": {
+    "id": "meridian_decor:giant_rice_steamer_cart",
+    "count": 1
+  }
+}

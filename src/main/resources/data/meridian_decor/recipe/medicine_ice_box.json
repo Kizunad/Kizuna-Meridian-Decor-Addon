@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "E": "minecraft:wheat",
+    "P": "#minecraft:planks",
+    "V": "minecraft:clay_ball"
+  },
+  "pattern": [
+    "PPP",
+    "VEV",
+    "PPP"
+  ],
+  "result": {
+    "id": "meridian_decor:medicine_ice_box",
+    "count": 1
+  }
+}

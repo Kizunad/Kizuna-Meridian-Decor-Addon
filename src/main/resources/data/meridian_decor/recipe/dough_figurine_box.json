@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "E": "minecraft:wheat",
+    "P": "#minecraft:planks",
+    "r": "minecraft:red_dye"
+  },
+  "pattern": [
+    "PrP",
+    "EEE",
+    "PPP"
+  ],
+  "result": {
+    "id": "meridian_decor:dough_figurine_box",
+    "count": 1
+  }
+}

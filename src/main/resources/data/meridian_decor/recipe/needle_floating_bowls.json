@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "N": "minecraft:iron_nugget",
+    "P": "#minecraft:planks",
+    "S": "minecraft:stick",
+    "V": "minecraft:clay_ball"
+  },
+  "pattern": [
+    "VNV",
+    "PPP",
+    "S S"
+  ],
+  "result": {
+    "id": "meridian_decor:needle_floating_bowls",
+    "count": 1
+  }
+}

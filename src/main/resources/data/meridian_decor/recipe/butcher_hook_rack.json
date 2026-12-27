@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "L": "#minecraft:logs",
+    "N": "minecraft:iron_nugget",
+    "P": "#minecraft:planks",
+    "S": "minecraft:stick"
+  },
+  "pattern": [
+    "LSL",
+    "NNN",
+    "LPL"
+  ],
+  "result": {
+    "id": "meridian_decor:butcher_hook_rack",
+    "count": 1
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "S": "minecraft:stick",
+    "T": "minecraft:string",
+    "u": "minecraft:blue_wool"
+  },
+  "pattern": [
+    "SS ",
+    "Tu ",
+    " u "
+  ],
+  "result": {
+    "id": "meridian_decor:tavern_banner",
+    "count": 1
+  }
+}

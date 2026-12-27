@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": "#minecraft:planks",
+    "S": "minecraft:stick",
+    "T": "minecraft:string",
+    "U": "minecraft:leather"
+  },
+  "pattern": [
+    "TU ",
+    "PPP",
+    "S S"
+  ],
+  "result": {
+    "id": "meridian_decor:sole_stitching_clamp",
+    "count": 1
+  }
+}

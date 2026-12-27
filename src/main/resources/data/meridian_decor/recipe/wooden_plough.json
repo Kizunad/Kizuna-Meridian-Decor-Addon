@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "L": "#minecraft:logs",
+    "P": "#minecraft:planks",
+    "S": "minecraft:stick"
+  },
+  "pattern": [
+    "S  ",
+    "SLL",
+    " IP"
+  ],
+  "result": {
+    "id": "meridian_decor:wooden_plough",
+    "count": 1
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": "#minecraft:planks",
+    "S": "minecraft:stick",
+    "U": "minecraft:leather"
+  },
+  "pattern": [
+    "P S",
+    "PPP",
+    "SUS"
+  ],
+  "result": {
+    "id": "meridian_decor:barber_chair_wood",
+    "count": 1
+  }
+}

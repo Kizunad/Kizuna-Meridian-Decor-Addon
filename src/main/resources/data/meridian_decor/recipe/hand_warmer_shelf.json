@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": "minecraft:copper_ingot",
+    "P": "#minecraft:planks",
+    "S": "minecraft:stick",
+    "h": "#minecraft:coals"
+  },
+  "pattern": [
+    "ShS",
+    "CCC",
+    "PPP"
+  ],
+  "result": {
+    "id": "meridian_decor:hand_warmer_shelf",
+    "count": 1
+  }
+}

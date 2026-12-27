@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": "minecraft:bamboo",
+    "P": "#minecraft:planks"
+  },
+  "pattern": [
+    "P P",
+    "BPB",
+    "PPP"
+  ],
+  "result": {
+    "id": "meridian_decor:baby_walker_frame",
+    "count": 1
+  }
+}

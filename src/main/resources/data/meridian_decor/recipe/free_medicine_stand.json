@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "L": "#minecraft:logs",
+    "O": "minecraft:paper",
+    "S": "minecraft:stick",
+    "u": "minecraft:blue_wool"
+  },
+  "pattern": [
+    "LOO",
+    "uuu",
+    "S S"
+  ],
+  "result": {
+    "id": "meridian_decor:free_medicine_stand",
+    "count": 1
+  }
+}

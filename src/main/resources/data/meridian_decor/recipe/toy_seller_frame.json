@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": "minecraft:bamboo",
+    "O": "minecraft:paper",
+    "S": "minecraft:stick",
+    "U": "minecraft:leather",
+    "r": "minecraft:red_dye"
+  },
+  "pattern": [
+    "OSO",
+    "UBr",
+    "SSS"
+  ],
+  "result": {
+    "id": "meridian_decor:toy_seller_frame",
+    "count": 1
+  }
+}

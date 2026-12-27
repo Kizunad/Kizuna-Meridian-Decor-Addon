@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "V": "minecraft:clay_ball",
+    "h": "#minecraft:coals",
+    "s": "minecraft:sand"
+  },
+  "pattern": [
+    "IsI",
+    "VhV"
+  ],
+  "result": {
+    "id": "meridian_decor:iron_sand_wok",
+    "count": 1
+  }
+}

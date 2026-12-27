@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": "minecraft:bamboo",
+    "H": "minecraft:torch",
+    "I": "minecraft:iron_ingot",
+    "P": "#minecraft:planks",
+    "V": "minecraft:clay_ball",
+    "h": "#minecraft:coals"
+  },
+  "pattern": [
+    "BBB",
+    "IHP",
+    "VhP"
+  ],
+  "result": {
+    "id": "meridian_decor:wonton_carrying_stand",
+    "count": 1
+  }
+}

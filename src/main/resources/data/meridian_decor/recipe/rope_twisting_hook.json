@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "E": "minecraft:wheat",
+    "L": "#minecraft:logs",
+    "P": "#minecraft:planks",
+    "S": "minecraft:stick"
+  },
+  "pattern": [
+    "S  ",
+    "LEE",
+    "P P"
+  ],
+  "result": {
+    "id": "meridian_decor:rope_twisting_hook",
+    "count": 1
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": "minecraft:bamboo",
+    "E": "minecraft:wheat",
+    "T": "minecraft:string"
+  },
+  "pattern": [
+    "E E",
+    "TET",
+    "BBB"
+  ],
+  "result": {
+    "id": "meridian_decor:cocoon_straw_hills",
+    "count": 1
+  }
+}

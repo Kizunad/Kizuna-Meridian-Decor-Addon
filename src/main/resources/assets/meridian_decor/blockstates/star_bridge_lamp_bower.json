@@ -1,0 +1,160 @@
+{
+ "multipart": [
+  {
+   "when": {
+    "facing": "north",
+    "part": "5"
+   },
+   "apply": {
+    "model": "meridian_decor:block/star_bridge_lamp_bower"
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "part": "5"
+   },
+   "apply": {
+    "model": "meridian_decor:block/star_bridge_lamp_bower_2"
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "part": "5"
+   },
+   "apply": {
+    "model": "meridian_decor:block/star_bridge_lamp_bower_3"
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "part": "5"
+   },
+   "apply": {
+    "model": "meridian_decor:block/star_bridge_lamp_bower_4"
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "part": "5"
+   },
+   "apply": {
+    "model": "meridian_decor:block/star_bridge_lamp_bower",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "part": "5"
+   },
+   "apply": {
+    "model": "meridian_decor:block/star_bridge_lamp_bower_2",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "part": "5"
+   },
+   "apply": {
+    "model": "meridian_decor:block/star_bridge_lamp_bower_3",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "part": "5"
+   },
+   "apply": {
+    "model": "meridian_decor:block/star_bridge_lamp_bower_4",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "part": "5"
+   },
+   "apply": {
+    "model": "meridian_decor:block/star_bridge_lamp_bower",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "part": "5"
+   },
+   "apply": {
+    "model": "meridian_decor:block/star_bridge_lamp_bower_2",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "part": "5"
+   },
+   "apply": {
+    "model": "meridian_decor:block/star_bridge_lamp_bower_3",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "part": "5"
+   },
+   "apply": {
+    "model": "meridian_decor:block/star_bridge_lamp_bower_4",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "part": "5"
+   },
+   "apply": {
+    "model": "meridian_decor:block/star_bridge_lamp_bower",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "part": "5"
+   },
+   "apply": {
+    "model": "meridian_decor:block/star_bridge_lamp_bower_2",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "part": "5"
+   },
+   "apply": {
+    "model": "meridian_decor:block/star_bridge_lamp_bower_3",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "part": "5"
+   },
+   "apply": {
+    "model": "meridian_decor:block/star_bridge_lamp_bower_4",
+    "y": 270
+   }
+  }
+ ]
+}

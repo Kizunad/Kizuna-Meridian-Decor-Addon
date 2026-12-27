@@ -1,0 +1,20 @@
+{
+ "type": "minecraft:block",
+ "pools": [
+  {
+   "rolls": 1.0,
+   "conditions": [
+    {
+     "condition": "minecraft:survives_explosion"
+    }
+   ],
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "meridian_decor:hammock_net_bed"
+    }
+   ]
+  }
+ ],
+ "random_sequence": "meridian_decor:blocks/hammock_net_bed"
+}

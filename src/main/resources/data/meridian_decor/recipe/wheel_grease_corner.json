@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "L": "#minecraft:logs",
+    "P": "#minecraft:planks",
+    "S": "minecraft:stick",
+    "h": "#minecraft:coals"
+  },
+  "pattern": [
+    "PLS",
+    "S S",
+    "h P"
+  ],
+  "result": {
+    "id": "meridian_decor:wheel_grease_corner",
+    "count": 1
+  }
+}

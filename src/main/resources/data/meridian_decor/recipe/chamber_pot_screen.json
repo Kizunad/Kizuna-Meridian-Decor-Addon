@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": "minecraft:bamboo",
+    "P": "#minecraft:planks",
+    "r": "minecraft:red_dye",
+    "w": "minecraft:light_gray_wool"
+  },
+  "pattern": [
+    "BBB",
+    "wrB",
+    "BPB"
+  ],
+  "result": {
+    "id": "meridian_decor:chamber_pot_screen",
+    "count": 1
+  }
+}

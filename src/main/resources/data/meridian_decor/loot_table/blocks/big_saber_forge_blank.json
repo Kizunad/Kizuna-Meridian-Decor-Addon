@@ -1,0 +1,20 @@
+{
+ "type": "minecraft:block",
+ "pools": [
+  {
+   "rolls": 1.0,
+   "conditions": [
+    {
+     "condition": "minecraft:survives_explosion"
+    }
+   ],
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "meridian_decor:big_saber_forge_blank"
+    }
+   ]
+  }
+ ],
+ "random_sequence": "meridian_decor:blocks/big_saber_forge_blank"
+}

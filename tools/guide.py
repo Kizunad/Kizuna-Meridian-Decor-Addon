@@ -31,7 +31,7 @@ def w(p, o): p = O / p; p.parent.mkdir(parents=True, exist_ok=True); p.write_tex
 lang = {}
 for f in glob.glob(str(R / "assets/*/lang/zh_cn.json")): lang |= json.loads(pathlib.Path(f).read_text())
 props = {}
-whole = {}  # 整包归一页的件
+whole = dict(packs.ITEM_PAGE)  # 指名归哪一页的件
 for f in sorted((R / f"data/{NS}/prop").glob("*.json")):
     table = json.loads(f.read_text()); props |= table
     if f.stem in packs.TABLE_PAGE: whole |= dict.fromkeys(table, packs.TABLE_PAGE[f.stem])

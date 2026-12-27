@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": "minecraft:apple",
+    "H": "minecraft:torch",
+    "P": "#minecraft:planks",
+    "S": "minecraft:stick"
+  },
+  "pattern": [
+    "HAH",
+    "PPP",
+    "S S"
+  ],
+  "result": {
+    "id": "meridian_decor:moon_altar_courtyard",
+    "count": 1
+  }
+}

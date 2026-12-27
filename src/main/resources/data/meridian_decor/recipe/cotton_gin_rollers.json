@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "L": "#minecraft:logs",
+    "S": "minecraft:stick",
+    "W": "minecraft:white_wool"
+  },
+  "pattern": [
+    "SLS",
+    "WIW",
+    "S S"
+  ],
+  "result": {
+    "id": "meridian_decor:cotton_gin_rollers",
+    "count": 1
+  }
+}

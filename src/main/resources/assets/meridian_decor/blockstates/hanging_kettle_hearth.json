@@ -1,0 +1,160 @@
+{
+ "multipart": [
+  {
+   "when": {
+    "facing": "north",
+    "part": "0"
+   },
+   "apply": {
+    "model": "meridian_decor:block/hanging_kettle_hearth"
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "part": "1"
+   },
+   "apply": {
+    "model": "meridian_decor:block/hanging_kettle_hearth_2"
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "part": "1"
+   },
+   "apply": {
+    "model": "meridian_decor:block/hanging_kettle_hearth_3"
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "part": "1"
+   },
+   "apply": {
+    "model": "meridian_decor:block/hanging_kettle_hearth_4"
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "part": "0"
+   },
+   "apply": {
+    "model": "meridian_decor:block/hanging_kettle_hearth",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "part": "1"
+   },
+   "apply": {
+    "model": "meridian_decor:block/hanging_kettle_hearth_2",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "part": "1"
+   },
+   "apply": {
+    "model": "meridian_decor:block/hanging_kettle_hearth_3",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "part": "1"
+   },
+   "apply": {
+    "model": "meridian_decor:block/hanging_kettle_hearth_4",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "part": "0"
+   },
+   "apply": {
+    "model": "meridian_decor:block/hanging_kettle_hearth",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "part": "1"
+   },
+   "apply": {
+    "model": "meridian_decor:block/hanging_kettle_hearth_2",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "part": "1"
+   },
+   "apply": {
+    "model": "meridian_decor:block/hanging_kettle_hearth_3",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "part": "1"
+   },
+   "apply": {
+    "model": "meridian_decor:block/hanging_kettle_hearth_4",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "part": "0"
+   },
+   "apply": {
+    "model": "meridian_decor:block/hanging_kettle_hearth",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "part": "1"
+   },
+   "apply": {
+    "model": "meridian_decor:block/hanging_kettle_hearth_2",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "part": "1"
+   },
+   "apply": {
+    "model": "meridian_decor:block/hanging_kettle_hearth_3",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "part": "1"
+   },
+   "apply": {
+    "model": "meridian_decor:block/hanging_kettle_hearth_4",
+    "y": 270
+   }
+  }
+ ]
+}

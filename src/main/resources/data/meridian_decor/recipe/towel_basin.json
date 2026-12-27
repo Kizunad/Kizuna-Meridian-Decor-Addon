@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": "#minecraft:planks",
+    "S": "minecraft:stick",
+    "W": "minecraft:white_wool",
+    "w": "minecraft:light_gray_wool"
+  },
+  "pattern": [
+    "wSW",
+    "PPP",
+    "S S"
+  ],
+  "result": {
+    "id": "meridian_decor:towel_basin",
+    "count": 1
+  }
+}

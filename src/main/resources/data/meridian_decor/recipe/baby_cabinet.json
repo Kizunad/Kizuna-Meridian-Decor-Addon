@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": "#minecraft:planks",
+    "R": "minecraft:red_wool",
+    "u": "minecraft:blue_wool"
+  },
+  "pattern": [
+    "PRP",
+    "PuP",
+    "PPP"
+  ],
+  "result": {
+    "id": "meridian_decor:baby_cabinet",
+    "count": 1
+  }
+}

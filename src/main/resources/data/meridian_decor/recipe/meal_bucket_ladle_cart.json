@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "L": "#minecraft:logs",
+    "P": "#minecraft:planks",
+    "S": "minecraft:stick",
+    "V": "minecraft:clay_ball"
+  },
+  "pattern": [
+    "PVP",
+    "PPP",
+    "LSL"
+  ],
+  "result": {
+    "id": "meridian_decor:meal_bucket_ladle_cart",
+    "count": 1
+  }
+}

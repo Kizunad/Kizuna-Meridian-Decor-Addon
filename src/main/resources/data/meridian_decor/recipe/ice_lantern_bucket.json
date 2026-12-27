@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "H": "minecraft:torch",
+    "P": "#minecraft:planks"
+  },
+  "pattern": [
+    "P P",
+    "PHP",
+    "PPP"
+  ],
+  "result": {
+    "id": "meridian_decor:ice_lantern_bucket",
+    "count": 1
+  }
+}

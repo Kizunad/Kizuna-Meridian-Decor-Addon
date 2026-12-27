@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "H": "minecraft:torch",
+    "P": "#minecraft:planks",
+    "S": "minecraft:stick",
+    "U": "minecraft:leather",
+    "W": "minecraft:white_wool",
+    "u": "minecraft:blue_wool"
+  },
+  "pattern": [
+    "SWS",
+    "UHU",
+    "PuP"
+  ],
+  "result": {
+    "id": "meridian_decor:shadow_puppet_booth",
+    "count": 1
+  }
+}

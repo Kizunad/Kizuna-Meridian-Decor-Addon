@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": "minecraft:bamboo",
+    "E": "minecraft:wheat",
+    "S": "minecraft:stick",
+    "T": "minecraft:string"
+  },
+  "pattern": [
+    "SSS",
+    "T T",
+    "BEB"
+  ],
+  "result": {
+    "id": "meridian_decor:seedling_carrier",
+    "count": 1
+  }
+}

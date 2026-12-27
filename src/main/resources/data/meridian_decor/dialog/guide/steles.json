@@ -7,6 +7,86 @@
     {
       "type": "minecraft:item",
       "item": {
+        "id": "meridian_decor:corpse_slab_covered"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.corpse_slab_covered",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.corpse_slab_covered.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:coffin_trestles_empty"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.coffin_trestles_empty",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.coffin_trestles_empty.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:grave_offering_spread"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.grave_offering_spread",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.grave_offering_spread.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:milestone_carved"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.milestone_carved",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.milestone_carved.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
         "id": "meridian_decor:carved_names_1"
       },
       "description": {

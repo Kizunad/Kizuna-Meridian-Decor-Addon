@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "N": "minecraft:iron_nugget",
+    "P": "#minecraft:planks",
+    "S": "minecraft:stick",
+    "n": "minecraft:cyan_wool"
+  },
+  "pattern": [
+    "nNS",
+    "PPP",
+    "S S"
+  ],
+  "result": {
+    "id": "meridian_decor:cutting_table",
+    "count": 1
+  }
+}

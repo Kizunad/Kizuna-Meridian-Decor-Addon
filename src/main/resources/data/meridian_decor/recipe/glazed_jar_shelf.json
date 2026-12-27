@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": "#minecraft:planks",
+    "V": "minecraft:clay_ball"
+  },
+  "pattern": [
+    "VVV",
+    "PPP",
+    "VVV"
+  ],
+  "result": {
+    "id": "meridian_decor:glazed_jar_shelf",
+    "count": 1
+  }
+}

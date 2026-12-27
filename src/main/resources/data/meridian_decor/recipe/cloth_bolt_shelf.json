@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": "#minecraft:planks",
+    "W": "minecraft:white_wool",
+    "u": "minecraft:blue_wool",
+    "w": "minecraft:light_gray_wool"
+  },
+  "pattern": [
+    "PuP",
+    "PwP",
+    "PWP"
+  ],
+  "result": {
+    "id": "meridian_decor:cloth_bolt_shelf",
+    "count": 1
+  }
+}

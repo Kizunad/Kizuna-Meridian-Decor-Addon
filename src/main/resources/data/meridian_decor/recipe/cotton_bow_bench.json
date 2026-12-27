@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": "#minecraft:planks",
+    "S": "minecraft:stick",
+    "T": "minecraft:string",
+    "W": "minecraft:white_wool"
+  },
+  "pattern": [
+    "STS",
+    "WWW",
+    "PPP"
+  ],
+  "result": {
+    "id": "meridian_decor:cotton_bow_bench",
+    "count": 1
+  }
+}

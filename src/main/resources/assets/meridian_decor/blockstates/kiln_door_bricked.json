@@ -1,0 +1,82 @@
+{
+ "multipart": [
+  {
+   "when": {
+    "facing": "north",
+    "part": "1"
+   },
+   "apply": {
+    "model": "meridian_decor:block/kiln_door_bricked"
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "part": "1"
+   },
+   "apply": {
+    "model": "meridian_decor:block/kiln_door_bricked_2"
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "part": "1"
+   },
+   "apply": {
+    "model": "meridian_decor:block/kiln_door_bricked",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "part": "1"
+   },
+   "apply": {
+    "model": "meridian_decor:block/kiln_door_bricked_2",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "part": "1"
+   },
+   "apply": {
+    "model": "meridian_decor:block/kiln_door_bricked",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "part": "1"
+   },
+   "apply": {
+    "model": "meridian_decor:block/kiln_door_bricked_2",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "part": "1"
+   },
+   "apply": {
+    "model": "meridian_decor:block/kiln_door_bricked",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "part": "1"
+   },
+   "apply": {
+    "model": "meridian_decor:block/kiln_door_bricked_2",
+    "y": 270
+   }
+  }
+ ]
+}

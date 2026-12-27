@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": "#minecraft:planks",
+    "S": "minecraft:stick",
+    "V": "minecraft:clay_ball",
+    "W": "minecraft:white_wool"
+  },
+  "pattern": [
+    "PVP",
+    "PWP",
+    "S S"
+  ],
+  "result": {
+    "id": "meridian_decor:liniment_shelf_dojo",
+    "count": 1
+  }
+}

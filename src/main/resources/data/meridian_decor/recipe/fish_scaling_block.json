@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "N": "minecraft:iron_nugget",
+    "P": "#minecraft:planks",
+    "S": "minecraft:stick",
+    "f": "#minecraft:fishes"
+  },
+  "pattern": [
+    "fNS",
+    "PPP",
+    "S S"
+  ],
+  "result": {
+    "id": "meridian_decor:fish_scaling_block",
+    "count": 1
+  }
+}

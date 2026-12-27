@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": "minecraft:bamboo",
+    "O": "minecraft:paper",
+    "P": "#minecraft:planks",
+    "S": "minecraft:stick",
+    "r": "minecraft:red_dye"
+  },
+  "pattern": [
+    "BOr",
+    "PPP",
+    "S S"
+  ],
+  "result": {
+    "id": "meridian_decor:lantern_frame_bench",
+    "count": 1
+  }
+}

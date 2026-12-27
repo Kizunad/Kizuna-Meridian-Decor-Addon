@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "E": "minecraft:wheat",
+    "P": "#minecraft:planks",
+    "S": "minecraft:stick",
+    "w": "minecraft:light_gray_wool"
+  },
+  "pattern": [
+    "EwE",
+    "PPP",
+    "S S"
+  ],
+  "result": {
+    "id": "meridian_decor:plank_bed_poor",
+    "count": 1
+  }
+}

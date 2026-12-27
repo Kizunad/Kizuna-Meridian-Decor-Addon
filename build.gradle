@@ -79,6 +79,7 @@ loom {
             vmArg "-Ddecor.scenes=${providers.gradleProperty('decorScenes').getOrElse('')}"
             vmArg "-Ddecor.held=${providers.gradleProperty('decorHeld').getOrElse('')}"
             vmArg "-Ddecor.stills=${providers.gradleProperty('decorStills').getOrElse('')}"
+            vmArg "-Ddecor.tables=${providers.gradleProperty('decorTables').getOrElse('')}"
             programArgs '--width', '1280', '--height', '720'
         }
     }

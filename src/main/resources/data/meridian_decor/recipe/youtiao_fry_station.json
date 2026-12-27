@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "E": "minecraft:wheat",
+    "I": "minecraft:iron_ingot",
+    "P": "#minecraft:planks",
+    "S": "minecraft:stick",
+    "V": "minecraft:clay_ball",
+    "h": "#minecraft:coals"
+  },
+  "pattern": [
+    "IEP",
+    "VhS",
+    "V S"
+  ],
+  "result": {
+    "id": "meridian_decor:youtiao_fry_station",
+    "count": 1
+  }
+}

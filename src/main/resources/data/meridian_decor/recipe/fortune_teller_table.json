@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": "minecraft:bamboo",
+    "O": "minecraft:paper",
+    "P": "#minecraft:planks",
+    "S": "minecraft:stick",
+    "y": "minecraft:yellow_wool"
+  },
+  "pattern": [
+    "OyB",
+    "PPP",
+    "S S"
+  ],
+  "result": {
+    "id": "meridian_decor:fortune_teller_table",
+    "count": 1
+  }
+}

@@ -1,0 +1,82 @@
+{
+ "multipart": [
+  {
+   "when": {
+    "facing": "north",
+    "part": "1"
+   },
+   "apply": {
+    "model": "meridian_decor:block/big_steelyard"
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "part": "1"
+   },
+   "apply": {
+    "model": "meridian_decor:block/big_steelyard_2"
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "part": "1"
+   },
+   "apply": {
+    "model": "meridian_decor:block/big_steelyard",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "part": "1"
+   },
+   "apply": {
+    "model": "meridian_decor:block/big_steelyard_2",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "part": "1"
+   },
+   "apply": {
+    "model": "meridian_decor:block/big_steelyard",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "part": "1"
+   },
+   "apply": {
+    "model": "meridian_decor:block/big_steelyard_2",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "part": "1"
+   },
+   "apply": {
+    "model": "meridian_decor:block/big_steelyard",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "part": "1"
+   },
+   "apply": {
+    "model": "meridian_decor:block/big_steelyard_2",
+    "y": 270
+   }
+  }
+ ]
+}

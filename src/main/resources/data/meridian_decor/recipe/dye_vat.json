@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "V": "minecraft:clay_ball",
+    "b": "minecraft:blue_dye",
+    "u": "minecraft:blue_wool"
+  },
+  "pattern": [
+    "VbV",
+    "VuV",
+    "VVV"
+  ],
+  "result": {
+    "id": "meridian_decor:dye_vat",
+    "count": 1
+  }
+}

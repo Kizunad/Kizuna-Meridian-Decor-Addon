@@ -22,6 +22,11 @@
     "meridian_decor:guide/camp",
     "meridian_decor:guide/cult",
     "meridian_decor:guide/craft",
+    "meridian_decor:guide/market",
+    "meridian_decor:guide/home",
+    "meridian_decor:guide/street",
+    "meridian_decor:guide/road",
+    "meridian_decor:guide/festival",
     "meridian_decor:guide/transport"
   ]
 }

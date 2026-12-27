@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": "#minecraft:planks",
+    "R": "minecraft:red_wool",
+    "S": "minecraft:stick",
+    "V": "minecraft:clay_ball"
+  },
+  "pattern": [
+    "VRV",
+    "PPP",
+    "S S"
+  ],
+  "result": {
+    "id": "meridian_decor:departure_wine_table",
+    "count": 1
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "D": "minecraft:black_dye",
+    "R": "minecraft:red_wool",
+    "S": "minecraft:stick",
+    "W": "minecraft:white_wool"
+  },
+  "pattern": [
+    "SSS",
+    "WDW",
+    "RSR"
+  ],
+  "result": {
+    "id": "meridian_decor:robe_stand",
+    "count": 1
+  }
+}

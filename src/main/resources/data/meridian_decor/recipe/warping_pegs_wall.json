@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": "#minecraft:planks",
+    "S": "minecraft:stick",
+    "T": "minecraft:string"
+  },
+  "pattern": [
+    "STS",
+    "PTP",
+    "PSP"
+  ],
+  "result": {
+    "id": "meridian_decor:warping_pegs_wall",
+    "count": 1
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "E": "minecraft:wheat",
+    "P": "#minecraft:planks"
+  },
+  "pattern": [
+    "PPP",
+    "EEE",
+    "PPP"
+  ],
+  "result": {
+    "id": "meridian_decor:rice_display_bins",
+    "count": 1
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "L": "#minecraft:logs",
+    "T": "minecraft:string"
+  },
+  "pattern": [
+    "L L",
+    "TTT",
+    "L L"
+  ],
+  "result": {
+    "id": "meridian_decor:hammock_net_bed",
+    "count": 1
+  }
+}

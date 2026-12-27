@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": "#minecraft:planks",
+    "S": "minecraft:stick",
+    "W": "minecraft:white_wool",
+    "c": "minecraft:copper_nugget",
+    "u": "minecraft:blue_wool"
+  },
+  "pattern": [
+    "cuW",
+    "PPP",
+    "S S"
+  ],
+  "result": {
+    "id": "meridian_decor:cloth_measuring_counter",
+    "count": 1
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "E": "minecraft:wheat",
+    "P": "#minecraft:planks",
+    "S": "minecraft:stick",
+    "a": "minecraft:bread",
+    "f": "#minecraft:fishes"
+  },
+  "pattern": [
+    "faE",
+    "PPP",
+    "SPS"
+  ],
+  "result": {
+    "id": "meridian_decor:new_year_table_reunion",
+    "count": 1
+  }
+}

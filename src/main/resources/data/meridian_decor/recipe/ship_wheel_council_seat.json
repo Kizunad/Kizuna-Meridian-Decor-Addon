@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "L": "#minecraft:logs",
+    "O": "minecraft:paper",
+    "P": "#minecraft:planks",
+    "S": "minecraft:stick"
+  },
+  "pattern": [
+    "SPS",
+    "POP",
+    "SLS"
+  ],
+  "result": {
+    "id": "meridian_decor:ship_wheel_council_seat",
+    "count": 1
+  }
+}

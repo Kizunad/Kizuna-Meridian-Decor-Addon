@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": "minecraft:bamboo",
+    "T": "minecraft:string",
+    "h": "#minecraft:coals"
+  },
+  "pattern": [
+    "BTh",
+    "BBB",
+    "B B"
+  ],
+  "result": {
+    "id": "meridian_decor:moxa_treatment_chair",
+    "count": 1
+  }
+}

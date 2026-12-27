@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": "minecraft:bamboo",
+    "T": "minecraft:string"
+  },
+  "pattern": [
+    "BBB",
+    "TTT",
+    "B B"
+  ],
+  "result": {
+    "id": "meridian_decor:bamboo_couch",
+    "count": 1
+  }
+}

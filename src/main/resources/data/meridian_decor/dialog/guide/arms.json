@@ -87,6 +87,206 @@
     {
       "type": "minecraft:item",
       "item": {
+        "id": "meridian_decor:cell_door_bar_wood"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.cell_door_bar_wood",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.cell_door_bar_wood.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:cell_straw_corner"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.cell_straw_corner",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.cell_straw_corner.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:wall_day_scratches"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.wall_day_scratches",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.wall_day_scratches.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:cangue_rack_wall"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.cangue_rack_wall",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.cangue_rack_wall.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:jailer_brazier_desk"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.jailer_brazier_desk",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.jailer_brazier_desk.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:key_ring_big_hook"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.key_ring_big_hook",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.key_ring_big_hook.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:meal_bucket_ladle_cart"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.meal_bucket_ladle_cart",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.meal_bucket_ladle_cart.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:confiscated_goods_shelf"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.confiscated_goods_shelf",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.confiscated_goods_shelf.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:loose_stone_escape"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.loose_stone_escape",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.loose_stone_escape.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:visitors_low_window"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.visitors_low_window",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.visitors_low_window.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
         "id": "meridian_decor:wedged_sword"
       },
       "description": {

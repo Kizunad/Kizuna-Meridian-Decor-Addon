@@ -7,6 +7,126 @@
     {
       "type": "minecraft:item",
       "item": {
+        "id": "meridian_decor:paper_burning_furnace"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.paper_burning_furnace",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.paper_burning_furnace.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:candle_rack_tiered"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.candle_rack_tiered",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.candle_rack_tiered.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:fortune_slip_cabinet"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.fortune_slip_cabinet",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.fortune_slip_cabinet.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:clan_genealogy_case"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.clan_genealogy_case",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.clan_genealogy_case.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:clan_rules_board"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.clan_rules_board",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.clan_rules_board.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:thanks_plaque_cluster"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.thanks_plaque_cluster",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.thanks_plaque_cluster.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
         "id": "meridian_decor:offering_table"
       },
       "description": {

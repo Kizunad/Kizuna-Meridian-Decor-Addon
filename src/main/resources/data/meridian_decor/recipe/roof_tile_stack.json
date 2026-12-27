@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "V": "minecraft:clay_ball",
+    "h": "#minecraft:coals"
+  },
+  "pattern": [
+    "VVV",
+    "VVV",
+    " h "
+  ],
+  "result": {
+    "id": "meridian_decor:roof_tile_stack",
+    "count": 1
+  }
+}

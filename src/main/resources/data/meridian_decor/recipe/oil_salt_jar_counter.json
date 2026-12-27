@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": "#minecraft:planks",
+    "V": "minecraft:clay_ball"
+  },
+  "pattern": [
+    "VVV",
+    "PPP",
+    "P P"
+  ],
+  "result": {
+    "id": "meridian_decor:oil_salt_jar_counter",
+    "count": 1
+  }
+}

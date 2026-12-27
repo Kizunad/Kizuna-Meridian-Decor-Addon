@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "N": "minecraft:iron_nugget",
+    "V": "minecraft:clay_ball",
+    "h": "#minecraft:coals"
+  },
+  "pattern": [
+    "N N",
+    "VhV",
+    "VVV"
+  ],
+  "result": {
+    "id": "meridian_decor:sweet_potato_oven",
+    "count": 1
+  }
+}

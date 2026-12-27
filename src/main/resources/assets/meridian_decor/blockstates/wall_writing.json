@@ -1,0 +1,43 @@
+{
+ "multipart": [
+  {
+   "when": {
+    "facing": "north",
+    "part": "3"
+   },
+   "apply": {
+    "model": "meridian_decor:block/wall_writing"
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "part": "3"
+   },
+   "apply": {
+    "model": "meridian_decor:block/wall_writing",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "part": "3"
+   },
+   "apply": {
+    "model": "meridian_decor:block/wall_writing",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "part": "3"
+   },
+   "apply": {
+    "model": "meridian_decor:block/wall_writing",
+    "y": 270
+   }
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": "minecraft:bamboo",
+    "P": "#minecraft:planks",
+    "T": "minecraft:string"
+  },
+  "pattern": [
+    "BBB",
+    "PTP"
+  ],
+  "result": {
+    "id": "meridian_decor:cupping_jar_tray",
+    "count": 1
+  }
+}

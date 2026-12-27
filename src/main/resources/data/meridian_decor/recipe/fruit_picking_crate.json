@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": "minecraft:apple",
+    "B": "minecraft:bamboo",
+    "S": "minecraft:stick",
+    "W": "minecraft:white_wool"
+  },
+  "pattern": [
+    "WS ",
+    "BAB",
+    "BBB"
+  ],
+  "result": {
+    "id": "meridian_decor:fruit_picking_crate",
+    "count": 1
+  }
+}

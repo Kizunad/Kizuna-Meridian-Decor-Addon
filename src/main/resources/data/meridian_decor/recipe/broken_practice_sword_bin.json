@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": "minecraft:bamboo",
+    "N": "minecraft:iron_nugget",
+    "S": "minecraft:stick",
+    "T": "minecraft:string"
+  },
+  "pattern": [
+    "SNS",
+    "BTB",
+    "BBB"
+  ],
+  "result": {
+    "id": "meridian_decor:broken_practice_sword_bin",
+    "count": 1
+  }
+}

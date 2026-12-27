@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "O": "minecraft:paper",
+    "S": "minecraft:stick",
+    "r": "minecraft:red_dye"
+  },
+  "pattern": [
+    "SOS",
+    "OrO",
+    "SOS"
+  ],
+  "result": {
+    "id": "meridian_decor:red_paper_cut_window",
+    "count": 1
+  }
+}

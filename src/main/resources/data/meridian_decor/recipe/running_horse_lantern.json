@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "F": "minecraft:feather",
+    "H": "minecraft:torch",
+    "O": "minecraft:paper",
+    "S": "minecraft:stick"
+  },
+  "pattern": [
+    "SOS",
+    "OHO",
+    "SFS"
+  ],
+  "result": {
+    "id": "meridian_decor:running_horse_lantern",
+    "count": 1
+  }
+}

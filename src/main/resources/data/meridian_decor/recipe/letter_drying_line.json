@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "D": "minecraft:black_dye",
+    "O": "minecraft:paper",
+    "P": "#minecraft:planks",
+    "T": "minecraft:string"
+  },
+  "pattern": [
+    "TOT",
+    "ODO",
+    "PPP"
+  ],
+  "result": {
+    "id": "meridian_decor:letter_drying_line",
+    "count": 1
+  }
+}

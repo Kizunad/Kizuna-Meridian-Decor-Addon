@@ -183,8 +183,9 @@ public class PropBlock extends HorizontalDirectionalBlock implements SimpleWater
         return switch (spec.mount()) {
             case GROUND -> true;
             case WALL -> {
+                // 往外伸好几格的，只有最里面那格贴墙。
                 var wall = cell.relative(facing.getOpposite());
-                yield level.getBlockState(wall).isFaceSturdy(level, wall, facing);
+                yield spec.parts().contains(spec.parts().get(i).south()) || level.getBlockState(wall).isFaceSturdy(level, wall, facing);
             }
             case HANG -> i != spec.footing() || beam(level, cell.above());
         };

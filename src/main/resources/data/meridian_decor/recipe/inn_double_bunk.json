@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": "#minecraft:planks",
+    "S": "minecraft:stick",
+    "w": "minecraft:light_gray_wool"
+  },
+  "pattern": [
+    "SwS",
+    "PPP",
+    "SwS"
+  ],
+  "result": {
+    "id": "meridian_decor:inn_double_bunk",
+    "count": 1
+  }
+}

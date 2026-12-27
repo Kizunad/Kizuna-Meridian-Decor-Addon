@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "D": "minecraft:black_dye",
+    "O": "minecraft:paper",
+    "P": "#minecraft:planks",
+    "Z": "minecraft:white_dye",
+    "r": "minecraft:red_dye"
+  },
+  "pattern": [
+    "OOO",
+    "rDZ",
+    "PPP"
+  ],
+  "result": {
+    "id": "meridian_decor:stage_mask_board",
+    "count": 1
+  }
+}

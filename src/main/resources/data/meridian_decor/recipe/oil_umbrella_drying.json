@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "O": "minecraft:paper",
+    "S": "minecraft:stick"
+  },
+  "pattern": [
+    "OOO",
+    "OSO",
+    " S "
+  ],
+  "result": {
+    "id": "meridian_decor:oil_umbrella_drying",
+    "count": 1
+  }
+}

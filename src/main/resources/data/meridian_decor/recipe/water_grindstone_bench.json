@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "K": "minecraft:stone",
+    "P": "#minecraft:planks",
+    "S": "minecraft:stick"
+  },
+  "pattern": [
+    "SK ",
+    "PKP",
+    "S S"
+  ],
+  "result": {
+    "id": "meridian_decor:water_grindstone_bench",
+    "count": 1
+  }
+}

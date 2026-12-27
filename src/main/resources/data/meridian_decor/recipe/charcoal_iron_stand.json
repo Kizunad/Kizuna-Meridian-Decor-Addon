@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "P": "#minecraft:planks",
+    "S": "minecraft:stick",
+    "h": "#minecraft:coals",
+    "w": "minecraft:light_gray_wool"
+  },
+  "pattern": [
+    "wIh",
+    "PPP",
+    "S S"
+  ],
+  "result": {
+    "id": "meridian_decor:charcoal_iron_stand",
+    "count": 1
+  }
+}

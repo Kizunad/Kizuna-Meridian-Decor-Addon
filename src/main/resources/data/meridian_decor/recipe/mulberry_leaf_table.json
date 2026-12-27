@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": "minecraft:bamboo",
+    "N": "minecraft:iron_nugget",
+    "P": "#minecraft:planks",
+    "S": "minecraft:stick",
+    "v": "minecraft:vine"
+  },
+  "pattern": [
+    "NvB",
+    "PPP",
+    "S S"
+  ],
+  "result": {
+    "id": "meridian_decor:mulberry_leaf_table",
+    "count": 1
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": "minecraft:bamboo",
+    "N": "minecraft:iron_nugget",
+    "T": "minecraft:string",
+    "u": "minecraft:blue_wool"
+  },
+  "pattern": [
+    "uTN",
+    "BBB",
+    "B B"
+  ],
+  "result": {
+    "id": "meridian_decor:mending_corner_basket",
+    "count": 1
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": "#minecraft:planks",
+    "R": "minecraft:red_wool",
+    "u": "minecraft:blue_wool",
+    "y": "minecraft:yellow_wool"
+  },
+  "pattern": [
+    "uRy",
+    "PPP"
+  ],
+  "result": {
+    "id": "meridian_decor:dye_sample_board",
+    "count": 1
+  }
+}

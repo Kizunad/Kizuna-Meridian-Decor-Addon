@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "O": "minecraft:paper",
+    "P": "#minecraft:planks",
+    "S": "minecraft:stick",
+    "r": "minecraft:red_dye"
+  },
+  "pattern": [
+    "SOS",
+    "PrP",
+    "PPP"
+  ],
+  "result": {
+    "id": "meridian_decor:weapon_props_barrel",
+    "count": 1
+  }
+}

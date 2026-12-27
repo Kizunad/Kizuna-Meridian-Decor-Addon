@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": "minecraft:copper_ingot",
+    "P": "#minecraft:planks",
+    "S": "minecraft:stick",
+    "T": "minecraft:string"
+  },
+  "pattern": [
+    "SCS",
+    "PTP",
+    "PPP"
+  ],
+  "result": {
+    "id": "meridian_decor:fire_watch_bucket_row",
+    "count": 1
+  }
+}

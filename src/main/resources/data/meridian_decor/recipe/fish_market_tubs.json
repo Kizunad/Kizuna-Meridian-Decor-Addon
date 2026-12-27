@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": "#minecraft:planks",
+    "S": "minecraft:stick",
+    "f": "#minecraft:fishes"
+  },
+  "pattern": [
+    "PfP",
+    "PPP",
+    "S S"
+  ],
+  "result": {
+    "id": "meridian_decor:fish_market_tubs",
+    "count": 1
+  }
+}

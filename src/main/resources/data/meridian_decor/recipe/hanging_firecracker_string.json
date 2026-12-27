@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "O": "minecraft:paper",
+    "S": "minecraft:stick",
+    "k": "minecraft:cobblestone",
+    "r": "minecraft:red_dye"
+  },
+  "pattern": [
+    "SrO",
+    "SrO",
+    "k  "
+  ],
+  "result": {
+    "id": "meridian_decor:hanging_firecracker_string",
+    "count": 1
+  }
+}

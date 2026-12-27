@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "K": "minecraft:stone",
+    "S": "minecraft:stick",
+    "k": "minecraft:cobblestone"
+  },
+  "pattern": [
+    "  S",
+    "kKk"
+  ],
+  "result": {
+    "id": "meridian_decor:washing_stones",
+    "count": 1
+  }
+}

@@ -24,6 +24,7 @@ import net.fabricmc.fabric.api.client.gametest.v1.context.TestServerContext;
 import net.fabricmc.loader.api.FabricLoader;
 import net.minecraft.client.DeltaTracker;
 import net.minecraft.client.Minecraft;
+import net.minecraft.client.renderer.texture.TextureAtlas;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.core.Vec3i;
@@ -37,9 +38,12 @@ import net.minecraft.world.phys.Vec3;
 import org.lwjgl.opengl.GL;
 import org.lwjgl.opengl.GL11;
 
-/** 按表把整批摆件一排排摆出来拍（wave）；块数最多的几件一屏放四尊量帧时间（weight）。镜头都在北边往南看。 */
+/** 按表把整批摆件一排排摆出来拍（wave），顺手记下方块图集多大；块数最多的几件一屏放四尊量帧时间（weight）。镜头都在北边往南看。 */
 public final class WaveScenes implements FabricClientGameTest {
-    private static final List<String> TABLES = List.of("sects_a", "warprops", "sectprops_b", "sectprops_c");
+    /** 要拍的表，-PdecorTables 点名，不写就全拍。 */
+    private static final List<String> TABLES = List.of(System.getProperty("decor.tables", "").isEmpty()
+            ? "sects_a,warprops,sectprops_b,sectprops_c,cloud_01,cloud_02,cloud_03,cloud_04,cloud_05,cloud_06,cloud_07,cloud_08".split(",")
+            : System.getProperty("decor.tables").split(","));
     private static final List<String> HEAVY = List.of("samantabhadra_on_elephant", "vairocana_bronze", "incense_burner_giant");
     private static final int SETTLE = 40;
     private static final int FRAMES = 200;
@@ -107,8 +111,14 @@ public final class WaveScenes implements FabricClientGameTest {
             context.runOnClient(client -> client.gui.setScreen(null));
             context.runOnClient(ClientFrames::hideHud);
             Files.createDirectories(Path.of("..", "decor-frames"));
+            Files.writeString(Path.of("..", "decor-frames", "atlas.txt"), context.computeOnClient(client -> {
+                var atlas = client.getTextureManager().getTexture(TextureAtlas.LOCATION_BLOCKS).getTexture();
+                return "方块图集 " + atlas.getWidth(0) + "×" + atlas.getHeight(0) + "，" + atlas.getMipLevels() + " 级\n";
+            }));
             mode(host, GameType.SPECTATOR);
             if (wave) {
+                host.runCommand(String.format("summon minecraft:mannequin %d %d %d {Rotation:[180f,0f],immovable:true,"
+                        + "hide_description:true}", origin.getX() - 2, origin.getY(), origin.getZ()));
                 var missing = new ArrayList<String>();
                 for (var table : TABLES) {
                     table(context, host, origin, table, missing);
@@ -142,7 +152,7 @@ public final class WaveScenes implements FabricClientGameTest {
         for (int i = 0; i <= items.size(); i++) {
             var next = i < items.size() ? items.get(i) : null;
             if (!shelf.isEmpty() && (next == null || next.size() != shelf.getFirst().size()
-                    || width + next.width() + 1 > (next.size() == 0 ? 14 : next.size() == 1 ? 20 : 26))) {
+                    || width + next.width() + 1 > (next.size() == 0 ? 10 : next.size() == 1 ? 14 : 22))) {
                 var take = String.format("wave-%s-%02d", table, shot++);
                 picture(context, host, origin, shelf, width, take, missing);
                 log.append(take).append("（从左到右）");
@@ -179,18 +189,22 @@ public final class WaveScenes implements FabricClientGameTest {
                     fill(level, at.offset(item.min().getX(), 1, item.min().getZ()),
                             at.offset(item.max().getX(), 1, item.max().getZ()), Blocks.SPRUCE_PLANKS);
                 }
+                if (item.spec().water()) {
+                    for (var side : Direction.Plane.HORIZONTAL) {
+                        fill(level, at.relative(side), at.relative(side), Blocks.STONE);
+                    }
+                    fill(level, at, at, Blocks.WATER);
+                    at = at.above();
+                }
                 if (!Props.place(level, at, Identifier.fromNamespaceAndPath(DecorMod.MOD_ID, item.spec().id()), Direction.NORTH)) {
                     missing.add(item.spec().id());
                 }
                 x += item.width() + 1;
             }
         });
-        double away = Math.max(width / 2.0, height * 0.9) + 1.5 - near;
-        var base = Vec3.atLowerCornerOf(origin).add(width / 2.0 - 0.5, 0, 0);
+        double away = Math.max((width + 4) * 0.43, height * 0.85) + 1 - near;
+        var base = Vec3.atLowerCornerOf(origin).add(width / 2.0 - 1.5, 0, 0);
         look(host, base.add(0, height * 0.35 + 0.4, -away), base.add(0, height * 0.42, 0));
-        host.runCommand("kill @e[type=minecraft:mannequin]");
-        host.runCommand(String.format("summon minecraft:mannequin %d %d %d {Rotation:[180f,0f],immovable:true,"
-                + "hide_description:true}", origin.getX() - 2, origin.getY(), origin.getZ()));
         context.waitTicks(SETTLE);
         shoot(context, take, 0);
     }

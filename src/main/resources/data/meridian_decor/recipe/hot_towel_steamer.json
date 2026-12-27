@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": "minecraft:bamboo",
+    "V": "minecraft:clay_ball",
+    "W": "minecraft:white_wool",
+    "h": "#minecraft:coals"
+  },
+  "pattern": [
+    "BWB",
+    "VhV",
+    "V V"
+  ],
+  "result": {
+    "id": "meridian_decor:hot_towel_steamer",
+    "count": 1
+  }
+}

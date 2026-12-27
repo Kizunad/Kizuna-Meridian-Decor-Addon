@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": "minecraft:copper_ingot",
+    "P": "#minecraft:planks",
+    "S": "minecraft:stick",
+    "V": "minecraft:clay_ball"
+  },
+  "pattern": [
+    "SVC",
+    "PPP",
+    "S S"
+  ],
+  "result": {
+    "id": "meridian_decor:vase_plum_table",
+    "count": 1
+  }
+}

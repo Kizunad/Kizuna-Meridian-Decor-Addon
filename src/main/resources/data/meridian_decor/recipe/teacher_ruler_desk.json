@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "D": "minecraft:black_dye",
+    "L": "#minecraft:logs",
+    "O": "minecraft:paper",
+    "P": "#minecraft:planks",
+    "S": "minecraft:stick"
+  },
+  "pattern": [
+    "SOD",
+    "PPP",
+    "L L"
+  ],
+  "result": {
+    "id": "meridian_decor:teacher_ruler_desk",
+    "count": 1
+  }
+}

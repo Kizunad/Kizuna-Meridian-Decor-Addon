@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "V": "minecraft:clay_ball",
+    "b": "minecraft:blue_dye",
+    "c": "minecraft:copper_nugget"
+  },
+  "pattern": [
+    "VbV",
+    "VcV",
+    "VbV"
+  ],
+  "result": {
+    "id": "meridian_decor:porcelain_garden_stool",
+    "count": 1
+  }
+}

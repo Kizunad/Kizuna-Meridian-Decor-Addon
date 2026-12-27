@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "D": "minecraft:black_dye",
+    "O": "minecraft:paper",
+    "P": "#minecraft:planks",
+    "S": "minecraft:stick",
+    "r": "minecraft:red_dye"
+  },
+  "pattern": [
+    "rOD",
+    "PPP",
+    "S S"
+  ],
+  "result": {
+    "id": "meridian_decor:spring_paste_table",
+    "count": 1
+  }
+}

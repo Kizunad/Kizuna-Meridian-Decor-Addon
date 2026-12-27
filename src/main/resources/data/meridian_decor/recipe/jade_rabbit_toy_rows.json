@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": "#minecraft:planks",
+    "S": "minecraft:stick",
+    "V": "minecraft:clay_ball",
+    "Z": "minecraft:white_dye"
+  },
+  "pattern": [
+    "VZV",
+    "PPP",
+    "PSP"
+  ],
+  "result": {
+    "id": "meridian_decor:jade_rabbit_toy_rows",
+    "count": 1
+  }
+}

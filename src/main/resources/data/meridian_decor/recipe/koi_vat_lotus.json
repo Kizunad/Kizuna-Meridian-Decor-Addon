@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "V": "minecraft:clay_ball",
+    "f": "#minecraft:fishes",
+    "v": "minecraft:vine"
+  },
+  "pattern": [
+    "VfV",
+    "VvV",
+    "VVV"
+  ],
+  "result": {
+    "id": "meridian_decor:koi_vat_lotus",
+    "count": 1
+  }
+}

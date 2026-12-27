@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "O": "minecraft:paper",
+    "P": "#minecraft:planks",
+    "V": "minecraft:clay_ball",
+    "r": "minecraft:red_dye"
+  },
+  "pattern": [
+    "PPP",
+    "OrO",
+    "VVV"
+  ],
+  "result": {
+    "id": "meridian_decor:kitchen_god_send_altar",
+    "count": 1
+  }
+}

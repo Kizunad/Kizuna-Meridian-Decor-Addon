@@ -167,3 +167,7 @@ PREFIXES = {
     saggar_stack silk mudbrick_rack
 """,
 }
+
+import packs_cloud as cloud
+SHAPED |= cloud.SHAPED; DEBRIS |= cloud.DEBRIS; FOUND += cloud.FOUND; RELICS += cloud.RELICS; PAGES += cloud.PAGES
+ITEM_PAGE = {i: page for page, ids in cloud.ITEMS.items() for i in ids.split()}

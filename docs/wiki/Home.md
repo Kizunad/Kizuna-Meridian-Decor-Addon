@@ -54,7 +54,7 @@ terrace_edge 摆直边，terrace_corner 是外角，terrace_inner_corner 是往�
 
 游戏里按 Esc，在暂停菜单的附加选项里有「摆设与构件图鉴」，分类列出每一件。
 
-## 清单（789 件）
+## 清单（1116 件）
 
 ### 瓦作与屋脊
 
@@ -232,6 +232,39 @@ terrace_edge 摆直边，terrace_corner 是外角，terrace_inner_corner 是往�
 
 | 方块 | 名字 |
 |---|---|
+| `taihu_rock_tall` | 立着的太湖石 |
+| `koi_vat_lotus` | 养鱼的荷花缸 |
+| `penjing_stand` | 盆景架 |
+| `garden_swing` | 花架下的秋千 |
+| `porcelain_garden_stool` | 鼓形瓷凳 |
+| `vase_plum_table` | 插梅花的条几 |
+| `covered_rain_barrel_chain` | 接雨的铜链水斗 |
+| `parrot_stand` | 站架上的鹦鹉架 |
+| `duck_pond_shelter` | 水边的鸭棚 |
+| `bamboo_chicken_cage` | 倒扣的竹鸡罩 |
+| `pig_trough_pen` | 石猪槽 |
+| `pigsty_gate_panel` | 猪圈的矮栅 |
+| `root_cellar_hatch` | 菜窖口 |
+| `corn_crib_hanging` | 屋檐下的玉米架 |
+| `dog_kennel_thatch` | 看院狗的草窝 |
+| `manure_heap_fork` | 沤肥堆 |
+| `rope_twisting_hook` | 搓草绳的木架 |
+| `gourd_trellis` | 葫芦架 |
+| `night_soil_bucket` | 一担粪桶 |
+| `charcoal_tally` | 炭笔名册板 |
+| `carved_days` | 刻下的日子 |
+| `charcoal_marks` | 暗道里的炭画 |
+| `fuel_notches` | 存柴的刻痕 |
+| `tally_wall` | 墙上的记数 |
+| `stone_gate_left` | 石室石门·左扇 |
+| `stone_gate_right` | 石室石门·右扇 |
+| `stone_gate_open` | 推开的石门 |
+| `floating_dead_lamp` | 漂着的灭灯 |
+| `pillar_scrawl_1` | 亭柱上的墨字·一 |
+| `pillar_scrawl_2` | 亭柱上的墨字·二 |
+| `pillar_scrawl_3` | 亭柱上的墨字·三 |
+| `pillar_scrawl_4` | 亭柱上的墨字·四 |
+| `wall_writing` | 满壁的字 |
 | `water_vat` | 水缸 |
 | `rice_jar` | 米缸 |
 | `grain_bin` | 粮囤 |
@@ -340,6 +373,30 @@ terrace_edge 摆直边，terrace_corner 是外角，terrace_inner_corner 是往�
 |---|---|
 | `wooden_dummy` | 木人桩 |
 | `plum_stake` | 梅花桩 |
+| `striking_post_padded` | 缠绳的打桩 |
+| `liniment_shelf_dojo` | 武馆的跌打架 |
+| `saddle_rack` | 马厩鞍架 |
+| `defence_map` | 布防图 |
+| `iron_sand_wok` | 练掌的铁砂锅 |
+| `liniment_vat_wall` | 药酒坛子墙 |
+| `rolled_mats_heap` | 卷起来的一堆铺盖 |
+| `steel_plate_back_rack` | 靠背的铁板架 |
+| `big_saber_forge_blank` | 没开刃的大刀坯 |
+| `giant_rice_steamer_cart` | 一次蒸全院饭的木甑 |
+| `beacon_bell_rope_post` | 敲钟的绳桩 |
+| `children_shoe_line` | 门槛边的一溜小鞋 |
+| `drill_ground_command_flags` | 点将台上的旧旗座 |
+| `master_wine_and_ledger` | 掌门的小桌 |
+| `sword_washing_basin` | 洗剑的石盆 |
+| `water_grindstone_bench` | 坐着踩的磨剑轮 |
+| `scabbard_clamp_row` | 夹着胶的剑鞘 |
+| `visiting_card_box` | 收拜帖的匣架 |
+| `gift_register_table` | 登记礼单的长桌 |
+| `sword_history_cabinet` | 历代佩剑的抽屉柜 |
+| `apology_kneeling_stone` | 思过的石板 |
+| `letter_drying_line` | 晾着的信稿 |
+| `sword_manual_reading_stand` | 站着看谱的高架 |
+| `broken_practice_sword_bin` | 装断剑的筐 |
 | `sand_bag` | 吊梁沙袋 |
 | `acupoint_figure` | 练穴布人 |
 | `sword_rack_twelve` | 十二剑架 |
@@ -380,6 +437,16 @@ terrace_edge 摆直边，terrace_corner 是外角，terrace_inner_corner 是往�
 | `weapon_rack_filled` | 满架兵器 |
 | `sharp_stakes` | 木尖桩 |
 | `false_turf` | 虚掩草皮 |
+| `cell_door_bar_wood` | 粗木的牢门 |
+| `cell_straw_corner` | 牢里的草铺 |
+| `wall_day_scratches` | 数日子的墙 |
+| `cangue_rack_wall` | 挂枷的木架 |
+| `jailer_brazier_desk` | 狱卒的火盆桌 |
+| `key_ring_big_hook` | 一大圈钥匙 |
+| `meal_bucket_ladle_cart` | 送牢饭的小推车 |
+| `confiscated_goods_shelf` | 收缴的东西 |
+| `loose_stone_escape` | 松了的墙石 |
+| `visitors_low_window` | 探监的矮窗 |
 | `wedged_sword` | 嵌树断剑 |
 | `wedged_spear` | 嵌树折枪 |
 | `wedged_saber` | 嵌树环首刀 |
@@ -520,6 +587,10 @@ terrace_edge 摆直边，terrace_corner 是外角，terrace_inner_corner 是往�
 
 | 方块 | 名字 |
 |---|---|
+| `corpse_slab_covered` | 停灵的石台 |
+| `coffin_trestles_empty` | 等棺材的两条凳 |
+| `grave_offering_spread` | 坟前摆的吃食 |
+| `milestone_carved` | 里程石 |
 | `carved_names_1` | 洞壁刻名（一） |
 | `carved_names_2` | 洞壁刻名（二） |
 | `thunder_name_stele` | 刻名残碑 |
@@ -557,6 +628,12 @@ terrace_edge 摆直边，terrace_corner 是外角，terrace_inner_corner 是往�
 
 | 方块 | 名字 |
 |---|---|
+| `paper_burning_furnace` | 化纸的砖塔炉 |
+| `candle_rack_tiered` | 插满蜡烛的铁架 |
+| `fortune_slip_cabinet` | 取签文的小柜 |
+| `clan_genealogy_case` | 装族谱的木匣架 |
+| `clan_rules_board` | 祠堂的族规板 |
+| `thanks_plaque_cluster` | 还愿挂的小木牌 |
 | `offering_table` | 供桌 |
 | `merit_box` | 功德箱 |
 | `thunder_rain_altar` | 雷纹供台 |
@@ -856,6 +933,72 @@ terrace_edge 摆直边，terrace_corner 是外角，terrace_inner_corner 是往�
 
 | 方块 | 名字 |
 |---|---|
+| `floor_loom` | 织机 |
+| `dye_vat` | 大染缸 |
+| `oil_press` | 榨油木床 |
+| `washing_stones` | 洗衣石 |
+| `cutting_table` | 裁衣案 |
+| `lantern_frame_bench` | 扎灯笼的矮案 |
+| `rice_huller_mill` | 推米的土砻 |
+| `cloth_bolt_shelf` | 码布的货架 |
+| `cloth_measuring_counter` | 量布的长台 |
+| `finished_robe_form` | 穿着样衣的木人台 |
+| `charcoal_iron_stand` | 熨衣裳的台子 |
+| `embroidery_frame_stand` | 绣花绷架 |
+| `shoe_last_rack` | 鞋楦架 |
+| `sole_stitching_clamp` | 纳鞋底的夹凳 |
+| `hat_block_shelf` | 帽撑架 |
+| `dye_sample_board` | 色样板 |
+| `old_clothes_rail` | 卖旧衣裳的横杆 |
+| `anvil_stump` | 木墩上的铁砧 |
+| `quench_trough` | 淬火的石槽 |
+| `farm_tool_forge_rack` | 挂着打好的农具 |
+| `pole_lathe` | 脚踏的旋木床 |
+| `frame_saw_trestle` | 解板的木马 |
+| `carpenter_tool_wall` | 木匠的工具墙 |
+| `half_made_chair` | 打到一半的椅子 |
+| `bamboo_splitting_horse` | 破篾的竹架 |
+| `tinker_stove` | 补锅匠的小炉 |
+| `locksmith_box` | 修锁配钥匙的箱子 |
+| `wooden_plough` | 弯辕木犁 |
+| `field_harrow` | 耙地的铁齿耙 |
+| `paddy_sluice_gate` | 田口的闸板 |
+| `well_sweep` | 桔槔 |
+| `bailing_bucket_rope` | 戽水的斗 |
+| `seed_drill_cart` | 三脚耧车 |
+| `seedling_carrier` | 挑秧的担子 |
+| `flail_rack` | 靠着的连枷 |
+| `mulberry_ladder_basket` | 采桑的梯子和筐 |
+| `fruit_picking_crate` | 摘果子的筐 |
+| `mulberry_leaf_table` | 切桑叶的案子 |
+| `cocoon_straw_hills` | 上簇的草山 |
+| `silk_doubling_frame` | 并丝的架子 |
+| `silk_hank_pole` | 晾着的生丝 |
+| `cotton_bow_bench` | 弹棉花的弓 |
+| `cotton_gin_rollers` | 轧棉籽的小车 |
+| `hemp_retting_bundle` | 剥麻的木砧 |
+| `quilt_stitching_frame` | 绗被子的大架 |
+| `warping_pegs_wall` | 牵经线的钉墙 |
+| `indigo_vat_mash` | 打蓝靛的木桶 |
+| `animal_roller_mill` | 牲口拉的石碾 |
+| `brick_molding_table` | 脱砖坯的台子 |
+| `brick_drying_rows` | 晾着的砖坯 |
+| `fired_brick_stack` | 出窑的青砖垛 |
+| `roof_tile_stack` | 码着的瓦 |
+| `kiln_door_bricked` | 封了一半的窑门 |
+| `oil_seed_ram` | 撞油榨的吊杆 |
+| `seed_roasting_pan_wide` | 炒油籽的斜灶 |
+| `sugarcane_press_gears` | 榨甘蔗的木辊 |
+| `sugar_boiling_pots` | 熬糖的连锅 |
+| `broken_gear` | 拆下来的断齿轮 |
+| `oil_pot` | 绞盘油壶 |
+| `hammer_rack` | 铁锤架 |
+| `tofu_boards` | 豆腐板架 |
+| `grain_rule` | 斗升秤 |
+| `half_millstone` | 半个磨盘 |
+| `spade` | 插着的铁铲 |
+| `stone_roller` | 石碌碡 |
+| `pit_saw` | 两人大锯 |
 | `bee_hives` | 蜂箱 |
 | `spade_in_bank` | 插在土里的铁锹 |
 | `ropeway_basket` | 索道竹筐 |
@@ -915,6 +1058,215 @@ terrace_edge 摆直边，terrace_corner 是外角，terrace_inner_corner 是往�
 | `turntable_floor` | 转地板 |
 | `signal_mirror` | 信号铜镜 |
 | `lacquer_ear_cups` | 漆耳杯 |
+
+### 食肆与市集
+
+| 方块 | 名字 |
+|---|---|
+| `butcher_hook_rack` | 肉钩架 |
+| `oil_umbrella_drying` | 晾着的油纸伞 |
+| `barber_carrying_stand` | 剃头挑子 |
+| `youtiao_fry_station` | 炸油条的油锅台 |
+| `flatbread_barrel_oven` | 烤炉饼的桶炉 |
+| `soymilk_barrel_stand` | 卖豆浆的木桶架 |
+| `wonton_carrying_stand` | 馄饨挑子 |
+| `noodle_drying_rods` | 晾挂面的架子 |
+| `dough_kneading_trough` | 发面的木槽 |
+| `pastry_mold_rack` | 糕饼模子架 |
+| `pastry_glass_counter` | 糕饼匣子 |
+| `candied_haw_pole` | 插糖葫芦的草把 |
+| `sweet_potato_oven` | 烤红薯的缸炉 |
+| `wine_warming_stove` | 烫酒的炉柜 |
+| `wine_dipper_counter` | 打酒的缸台 |
+| `tavern_banner` | 酒幌子 |
+| `tiger_stove` | 烧开水的老虎灶 |
+| `hot_water_flask_rack` | 放茶壶的格架 |
+| `storyteller_table` | 说书先生的高桌 |
+| `bird_cage_hook_rack` | 茶客挂鸟笼的横杆 |
+| `dish_dumbwaiter_shelf` | 传菜的隔板架 |
+| `leftover_banquet_table` | 吃剩的一桌 |
+| `wall_dish_tallies` | 墙上的菜牌 |
+| `rice_display_bins` | 米铺的斜口米柜 |
+| `grain_measure_set` | 量米的斗升 |
+| `big_steelyard` | 吊着的大杆秤 |
+| `broom_brush_bundle` | 杂货铺檐下的一串货 |
+| `crockery_straw_crate` | 稻草裹着的粗瓷 |
+| `oil_salt_jar_counter` | 打油打醋的矮柜 |
+| `dried_goods_hanging` | 南货铺吊着的干货 |
+| `glazed_jar_shelf` | 蜜饯罐子架 |
+| `peddler_wicker_tray` | 摆零碎的货匾 |
+| `herb_sieve_stack` | 筛药粉的罗架 |
+| `herb_guillotine` | 切药的铡刀 |
+| `moxa_treatment_chair` | 做艾灸的靠椅 |
+| `decoction_stove_row` | 一排煎药的小炉 |
+| `cupping_jar_tray` | 拔罐的竹罐盘 |
+| `pill_rolling_board` | 搓药丸的板 |
+| `herb_bale_stack` | 成捆的药材垛 |
+| `medicine_wine_jars` | 泡药酒的大玻璃坛 |
+| `bandage_boiling_pot` | 煮布条的大锅 |
+| `free_medicine_stand` | 施药的小摊 |
+| `fish_market_tubs` | 鱼行的活鱼盆 |
+| `fish_scaling_block` | 剖鱼的案子 |
+| `salted_fish_racks` | 晒鱼的矮架 |
+
+### 家宅起居
+
+| 方块 | 名字 |
+|---|---|
+| `plank_bed_poor` | 两条凳搭的板床 |
+| `clay_kang_corner` | 土炕 |
+| `bamboo_couch` | 竹凉床 |
+| `carved_wedding_bed` | 雕花的喜床 |
+| `scholar_day_bed` | 书生的窄榻 |
+| `inn_double_bunk` | 客栈的上下铺 |
+| `long_communal_bed` | 大通铺 |
+| `wooden_cradle` | 摇篮 |
+| `trundle_child_bed` | 孩子睡的矮推床 |
+| `straw_shed_nest` | 草窝铺 |
+| `wardrobe_painted` | 描花的大衣柜 |
+| `camphor_chest_stack` | 摞着的樟木箱 |
+| `washstand_basin` | 洗脸盆架 |
+| `charcoal_brazier_low` | 围着烤火的炭盆 |
+| `ancestor_shelf_home` | 堂屋的祖宗搁板 |
+| `baby_walker_frame` | 孩子站的木围桶 |
+| `mending_corner_basket` | 补衣裳的一角 |
+| `chamber_pot_screen` | 屋角的恭桶 |
+| `wall_pegs_household` | 门后的挂钉 |
+| `low_dining_table_set` | 矮饭桌和小凳 |
+| `brick_stove_two_hole` | 双眼砖灶 |
+| `clay_stove_small` | 穷人家的泥灶 |
+| `hanging_kettle_hearth` | 地炉吊壶 |
+| `bowl_cupboard` | 碗橱 |
+| `pickle_jar_row` | 泡菜坛子 |
+| `firewood_nook` | 灶边的柴窝 |
+| `drying_rack_kitchen` | 挂在灶头的腊货架 |
+| `noodle_press_bench` | 压饸饹的木床子 |
+| `rice_wine_brew_vat` | 酿米酒的缸 |
+| `tofu_hanging_cloth` | 吊浆的十字架 |
+| `steward_key_board` | 管家的钥匙板 |
+| `family_portrait_scroll` | 供着的先人画像 |
+| `cloak_hooks` | 披风钩 |
+| `hand_warmer_shelf` | 手炉架 |
+| `robe_stand` | 礼服架 |
+| `waterside_bench_rail` | 临水靠栏 |
+| `waterside_bench_rail_corner` | 临水靠栏转角 |
+| `baby_cabinet` | 肚兜柜 |
+| `bowl_rack` | 碗架 |
+| `medicine_ice_box` | 存药冰匣 |
+| `towel_basin` | 木盆架 |
+
+### 街巷、学塾与公门
+
+| 方块 | 名字 |
+|---|---|
+| `street_lamp_post` | 路口的灯柱 |
+| `water_well_shared` | 街心的公用井 |
+| `fortune_teller_table` | 算卦的摊子 |
+| `sugar_painting_stall` | 画糖画的担子 |
+| `dough_figurine_box` | 捏面人的箱子 |
+| `toy_seller_frame` | 卖玩意儿的架子 |
+| `shadow_puppet_booth` | 演皮影的小台 |
+| `notice_wall_layered` | 贴满告示的墙板 |
+| `street_shrine_corner` | 墙角的小神龛 |
+| `alley_spring_trough` | 巷口的石水槽 |
+| `costume_trunk_open` | 敞着的戏箱 |
+| `stage_mask_board` | 挂脸谱的板 |
+| `makeup_mirror_table` | 上妆的桌子 |
+| `weapon_props_barrel` | 插着戏台把子的桶 |
+| `school_child_desks` | 蒙童的双人小桌 |
+| `teacher_ruler_desk` | 先生的讲案 |
+| `abacus_wall_teaching` | 挂在墙上的大算盘 |
+| `book_stall_barrow` | 旧书摊 |
+| `vagrant_camp_corner` | 破庙里过夜的一角 |
+| `magistrate_bench_small` | 巡检的公案 |
+| `holding_cell_front` | 临时关人的木栅 |
+| `patrol_gear_wall` | 差人挂家伙的墙 |
+| `wanted_poster_board` | 画像板 |
+| `water_clock_tiers` | 更楼的铜壶滴漏 |
+| `pawned_goods_cage` | 当铺的死当架 |
+| `pawnshop_peephole_door` | 当铺的看货窗 |
+| `bathhouse_soaking_tub` | 泡澡的大木桶 |
+| `barber_chair_wood` | 剃头的高背椅 |
+| `hot_towel_steamer` | 蒸手巾的小炉 |
+| `burnt_chest` | 烧过的账箱 |
+| `inn_sign` | 饭堂招牌 |
+| `patched_shanty_door` | 百块板拼的门 |
+| `begging_bowl_stack` | 一摞洗干净的碗 |
+| `shared_pot_porridge_bucket` | 分粥的大桶 |
+| `scrap_sorting_heap` | 分好类的破烂 |
+| `rag_strip_quilt_frame` | 百衲被的绷架 |
+| `tunnel_mouth_straw` | 草堆下的地道口 |
+| `crutch_and_cane_barrel` | 拐杖桶 |
+| `letter_writer_crate` | 代笔人的箱桌 |
+| `winter_brazier_drum` | 过冬的破缸火盆 |
+| `fire_watch_bucket_row` | 救火的水桶排 |
+
+### 行旅与码头
+
+| 方块 | 名字 |
+|---|---|
+| `dock_crane_wooden` | 码头的木吊杆 |
+| `cargo_tally_booth` | 点货的小棚柜 |
+| `lift_net_frame` | 扳罾 |
+| `cargo_crate_stack` | 等着上船的货 |
+| `gangplank_ribbed` | 上船的跳板 |
+| `porter_shoulder_pads` | 脚夫歇脚的角落 |
+| `boat_hull_ribs` | 没装板的小船架 |
+| `broken_cart_repair` | 卸了轮子的货车 |
+| `wheel_spare_rack` | 靠墙的备用车轮 |
+| `traveler_luggage_pile` | 客人堆在门口的行李 |
+| `courier_mail_rack` | 驿站的信格 |
+| `road_water_barrel_cart` | 路边施水的小车 |
+| `caravan_camp_fire` | 车队的火塘 |
+| `hay_loft_ladder` | 草料棚的活梯 |
+| `muleteer_wall_harness` | 墙上的套具 |
+| `inn_guest_board` | 客栈挂房牌的板 |
+| `route_map_wall_pins` | 插旗的走镖图 |
+| `strongroom_floor_hatch` | 地窖的铁盖 |
+| `returned_escort_hooks` | 没回来的人的挂钩 |
+| `cargo_seal_table` | 贴封条的长案 |
+| `wheel_grease_corner` | 上车油的角落 |
+| `departure_wine_table` | 起镖酒的条案 |
+| `pigeon_loft_box` | 信鸽的木格笼 |
+| `decoy_cart_crates` | 装石头的假镖 |
+| `escort_bunk_kit` | 随时能走的铺 |
+| `compensation_ledger_stand` | 赔镖的账桌 |
+| `mooring_posts` | 拴船桩 |
+| `ship_figurehead_wall` | 挂在厅里的旧船头 |
+| `tung_oil_boiling_pot` | 熬桐油的锅 |
+| `caulking_kit_tray` | 捻船缝的家什 |
+| `lighthouse_fire_basket` | 灯塔的铁火篮 |
+| `drowned_men_shoe_shelf` | 没捞上来的人的鞋 |
+| `overturned_boat_shelter` | 倒扣的小船当凉棚 |
+| `hammock_net_bed` | 网兜吊床 |
+| `fish_sauce_barrels` | 腌鱼的压石木桶 |
+| `diving_stone_basket` | 潜水用的坠石和绳篮 |
+| `ship_wheel_council_seat` | 舵轮改的长桌 |
+
+### 节令
+
+| 方块 | 名字 |
+|---|---|
+| `kitchen_god_send_altar` | 送灶神的小台 |
+| `spring_paste_table` | 写春联的桌 |
+| `bamboo_firecracker_fire` | 烧爆竹的火堆 |
+| `hanging_firecracker_string` | 挂着的长鞭炮 |
+| `running_horse_lantern` | 走马灯 |
+| `lantern_wheel_tower` | 灯轮 |
+| `riddle_lantern_string` | 猜谜的灯串 |
+| `snow_lion_pair_half` | 堆了一半的雪狮子 |
+| `new_year_table_reunion` | 年夜饭的桌 |
+| `red_paper_cut_window` | 贴窗花的窗 |
+| `dragon_boat_head_stand` | 请下来的龙舟头 |
+| `zongzi_wrapping_bench` | 包粽子的矮桌 |
+| `needle_floating_bowls` | 七夕浮针的水碗 |
+| `star_bridge_lamp_bower` | 乞巧的彩线棚 |
+| `moon_altar_courtyard` | 拜月的供案 |
+| `jade_rabbit_toy_rows` | 兔儿泥像的货架 |
+| `chrysanthemum_tower` | 堆菊花的花塔 |
+| `climbing_height_rest_rock` | 登高的歇脚石 |
+| `laba_porridge_cauldron` | 舍腊八粥的大锅 |
+| `ice_lantern_bucket` | 冻冰灯的木桶 |
 
 ### 车船与攻城器械（摆设）
 

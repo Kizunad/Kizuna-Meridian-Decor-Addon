@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "F": "minecraft:feather",
+    "P": "#minecraft:planks",
+    "S": "minecraft:stick"
+  },
+  "pattern": [
+    "PPP",
+    "FSF",
+    "PPP"
+  ],
+  "result": {
+    "id": "meridian_decor:pigeon_loft_box",
+    "count": 1
+  }
+}
