@@ -1,0 +1,22 @@
+{
+  "parent": "meridian_decor:item/survey_flag_held",
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        -20.0,
+        90.0,
+        0.0
+      ],
+      "translation": [
+        0.0,
+        2.26,
+        -0.05
+      ],
+      "scale": [
+        1.0667,
+        1.0667,
+        1.0667
+      ]
+    }
+  }
+}

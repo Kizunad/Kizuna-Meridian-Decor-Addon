@@ -227,6 +227,66 @@
     {
       "type": "minecraft:item",
       "item": {
+        "id": "meridian_decor:white_brow_rug"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.white_brow_rug",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.white_brow_rug.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:white_brow_skull_stand"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.white_brow_skull_stand",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.white_brow_skull_stand.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:bear_pelt_bedding"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.bear_pelt_bedding",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.bear_pelt_bedding.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
         "id": "meridian_decor:salt_sack"
       },
       "description": {
@@ -738,6 +798,46 @@
             },
             {
               "translate": "block.meridian_decor.bedroll_folded.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:plain_crate"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.plain_crate",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.plain_crate.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:plain_crate_open"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.plain_crate_open",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.plain_crate_open.description"
             }
           ]
         },
@@ -1678,6 +1778,66 @@
             },
             {
               "translate": "block.meridian_decor.straw_sandal_broken.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:ferry_log_stool"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.ferry_log_stool",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.ferry_log_stool.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:healer_bamboo_stool"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.healer_bamboo_stool",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.healer_bamboo_stool.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:tea_shed_short_bench"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.tea_shed_short_bench",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.tea_shed_short_bench.description"
             }
           ]
         },

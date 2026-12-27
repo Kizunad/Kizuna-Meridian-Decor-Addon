@@ -1,0 +1,51 @@
+{
+  "parent": "meridian_decor:item/blue_cloth_bundle_held",
+  "display": {
+    "gui": {
+      "rotation": [
+        -150.0,
+        -45.0,
+        -180.0
+      ],
+      "translation": [
+        -0.0,
+        9.392,
+        0.0
+      ],
+      "scale": [
+        1.809,
+        1.809,
+        1.809
+      ]
+    },
+    "ground": {
+      "translation": [
+        0,
+        2,
+        0
+      ],
+      "scale": [
+        0.6,
+        0.6,
+        0.6
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        -30.0,
+        45.0,
+        -0.0
+      ],
+      "translation": [
+        0.0,
+        8.651,
+        0.0
+      ],
+      "scale": [
+        1.666,
+        1.666,
+        1.666
+      ]
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "parent": "meridian_decor:item/carpenters_dowry_plane",
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        23.98,
+        -57.73,
+        -39.07
+      ],
+      "translation": [
+        2.966,
+        3.584,
+        4.842
+      ],
+      "scale": [
+        1.0667,
+        1.0667,
+        1.0667
+      ]
+    }
+  }
+}

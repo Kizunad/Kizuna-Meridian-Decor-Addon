@@ -57,6 +57,8 @@
     "#meridian_decor:warprops_axe",
     "#meridian_decor:sectprops_b_axe",
     "#meridian_decor:sectprops_c_axe",
-    "#meridian_decor:cloudprops_axe"
+    "#meridian_decor:cloudprops_axe",
+    "#meridian_decor:origin_props_axe",
+    "#meridian_decor:wild_stools_axe"
   ]
 }

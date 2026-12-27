@@ -1,0 +1,128 @@
+{
+ "ferry_log_stool": {
+  "material": "WOOD",
+  "parts": [
+   [
+    0,
+    0,
+    0
+   ]
+  ],
+  "outline": [
+   [
+    [
+     1.5,
+     0,
+     3,
+     14.5,
+     8.0,
+     13
+    ]
+   ]
+  ],
+  "collision": [
+   [
+    [
+     1.5,
+     0,
+     3,
+     14.5,
+     8.0,
+     13
+    ]
+   ]
+  ],
+  "heads": false,
+  "sound": "",
+  "pitch": 1.0,
+  "icon": true,
+  "seat": [
+   8.0,
+   8
+  ]
+ },
+ "healer_bamboo_stool": {
+  "material": "WOOD",
+  "parts": [
+   [
+    0,
+    0,
+    0
+   ]
+  ],
+  "outline": [
+   [
+    [
+     1.5,
+     0,
+     3,
+     14.5,
+     8.0,
+     13
+    ]
+   ]
+  ],
+  "collision": [
+   [
+    [
+     1.5,
+     0,
+     3,
+     14.5,
+     8.0,
+     13
+    ]
+   ]
+  ],
+  "heads": false,
+  "sound": "",
+  "pitch": 1.0,
+  "icon": true,
+  "seat": [
+   8.0,
+   8
+  ]
+ },
+ "tea_shed_short_bench": {
+  "material": "WOOD",
+  "parts": [
+   [
+    0,
+    0,
+    0
+   ]
+  ],
+  "outline": [
+   [
+    [
+     0.7,
+     0,
+     3,
+     15.3,
+     8.0,
+     13
+    ]
+   ]
+  ],
+  "collision": [
+   [
+    [
+     0.7,
+     0,
+     3,
+     15.3,
+     8.0,
+     13
+    ]
+   ]
+  ],
+  "heads": false,
+  "sound": "",
+  "pitch": 1.0,
+  "icon": true,
+  "seat": [
+   8.0,
+   8
+  ]
+ }
+}

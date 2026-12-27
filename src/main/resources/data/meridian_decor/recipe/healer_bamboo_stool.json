@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": "minecraft:bamboo",
+    "T": "minecraft:string"
+  },
+  "pattern": [
+    "BBB",
+    "TBT",
+    "B B"
+  ],
+  "result": {
+    "id": "meridian_decor:healer_bamboo_stool",
+    "count": 1
+  }
+}

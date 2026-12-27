@@ -54,7 +54,7 @@ terrace_edge 摆直边，terrace_corner 是外角，terrace_inner_corner 是往�
 
 游戏里按 Esc，在暂停菜单的附加选项里有「摆设与构件图鉴」，分类列出每一件。
 
-## 清单（1116 件）
+## 清单（1148 件）
 
 ### 瓦作与屋脊
 
@@ -145,6 +145,9 @@ terrace_edge 摆直边，terrace_corner 是外角，terrace_inner_corner 是往�
 | `smelter_mouth` | 炉口 |
 | `shop_counter_corner` | 曲尺柜转角 |
 | `canopy_bed` | 架子床 |
+| `white_brow_rug` | 虎王皮毯 |
+| `white_brow_skull_stand` | 虎王头骨 |
+| `bear_pelt_bedding` | 熊皮褥子 |
 | `salt_sack` | 盐包 |
 | `salt_sack_stack` | 盐包（三包） |
 | `hemp_sack` | 麻袋 |
@@ -171,6 +174,8 @@ terrace_edge 摆直边，terrace_corner 是外角，terrace_inner_corner 是往�
 | `hanging_scroll_blank` | 挂轴（空白） |
 | `bedroll_tied` | 扎好的铺盖卷 |
 | `bedroll_folded` | 叠齐的旧铺盖 |
+| `plain_crate` | 新木箱 |
+| `plain_crate_open` | 敞着的新木箱 |
 | `jade_sword_case` | 玉匠的剑匣 |
 | `jade_sword_case_open` | 掀开的剑匣 |
 | `shoal_bone_case` | 骨箍石匣 |
@@ -218,6 +223,9 @@ terrace_edge 摆直边，terrace_corner 是外角，terrace_inner_corner 是往�
 | `shoes_row` | 一排旧鞋 |
 | `ledger_open` | 糊了墨的账本 |
 | `straw_sandal_broken` | 破草鞋 |
+| `ferry_log_stool` | 渡口木凳 |
+| `healer_bamboo_stool` | 药洞竹凳 |
+| `tea_shed_short_bench` | 茶棚短凳 |
 
 ### 灯烛
 
@@ -288,6 +296,9 @@ terrace_edge 摆直边，terrace_corner 是外角，terrace_inner_corner 是往�
 | `hanging_fruit_l` | 垂果（大） |
 | `hollow_offerings` | 洞口供物 |
 | `resin_drip` | 洞沿垂脂 |
+| `tofu_press` | 豆腐板 |
+| `tofu_press_lifted` | 掀开布的豆腐板 |
+| `meat_drying_rack` | 晾肉架 |
 | `jade_grinding_bench` | 冻住的砣凳 |
 | `great_snow_broom` | 大扫雪帚 |
 | `nan_pit_oven` | 馕坑 |
@@ -359,6 +370,24 @@ terrace_edge 摆直边，terrace_corner 是外角，terrace_inner_corner 是往�
 | `vine_abacus` | 藤上算盘 |
 | `fallen_lantern` | 摔瘪的风灯 |
 | `fallen_pack` | 摔裂的背篓 |
+| `feast_wok` | 铁锅 |
+| `long_ladle` | 长柄木勺 |
+| `short_rice_ladle` | 短柄饭勺 |
+| `coarse_bowl` | 粗瓷碗 |
+| `wine_bowl_empty` | 空酒碗 |
+| `squared_timber` | 方木料 |
+| `wooden_ruler` | 木尺 |
+| `charcoal_stick` | 炭条 |
+| `pig_sticker` | 杀猪尖刀 |
+| `paperweight` | 铜镇纸 |
+| `boundary_stake` | 界桩 |
+| `survey_flag` | 量地小旗 |
+| `incense_stick` | 单根香 |
+| `torn_ledger_page` | 撕下的账页 |
+| `torn_sword_manual` | 残谱 |
+| `blue_cloth_bundle` | 蓝布包袱 |
+| `cloth_wrapped_scabbard` | 缠布剑鞘 |
+| `bell_gap_sketch` | 画了一半的钟 |
 | `bone_carry_frame` | 捡骨人的背架 |
 | `bone_sorting_cloth` | 摆骨布 |
 | `bronze_jue` | 青铜爵 |
@@ -593,6 +622,9 @@ terrace_edge 摆直边，terrace_corner 是外角，terrace_inner_corner 是往�
 | `milestone_carved` | 里程石 |
 | `carved_names_1` | 洞壁刻名（一） |
 | `carved_names_2` | 洞壁刻名（二） |
+| `wide_old_coffin` | 宽棺 |
+| `wide_old_coffin_lidded` | 盖上的宽棺 |
+| `wide_old_coffin_lid` | 棺盖 |
 | `thunder_name_stele` | 刻名残碑 |
 | `shoal_paw_stele` | 爪印滩碑 |
 | `shoal_spear_stone` | 插断矛的滩石 |

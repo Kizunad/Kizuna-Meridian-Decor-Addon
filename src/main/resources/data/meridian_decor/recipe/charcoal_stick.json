@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "O": "minecraft:paper",
+    "h": "#minecraft:coals"
+  },
+  "pattern": [
+    "h",
+    "O"
+  ],
+  "result": {
+    "id": "meridian_decor:charcoal_stick",
+    "count": 1
+  }
+}

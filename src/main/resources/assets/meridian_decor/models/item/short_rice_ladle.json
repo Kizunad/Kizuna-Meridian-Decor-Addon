@@ -1,0 +1,51 @@
+{
+  "parent": "meridian_decor:item/short_rice_ladle_held",
+  "display": {
+    "gui": {
+      "rotation": [
+        180.0,
+        0.0,
+        -135.0
+      ],
+      "translation": [
+        3.874,
+        3.411,
+        0.0
+      ],
+      "scale": [
+        1.763,
+        1.763,
+        1.763
+      ]
+    },
+    "ground": {
+      "translation": [
+        0,
+        2,
+        0
+      ],
+      "scale": [
+        0.6,
+        0.6,
+        0.6
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        0.0,
+        -0.0,
+        45.0
+      ],
+      "translation": [
+        -3.568,
+        3.142,
+        0.0
+      ],
+      "scale": [
+        1.624,
+        1.624,
+        1.624
+      ]
+    }
+  }
+}

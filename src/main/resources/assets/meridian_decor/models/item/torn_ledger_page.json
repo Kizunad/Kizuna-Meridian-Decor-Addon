@@ -1,0 +1,51 @@
+{
+  "parent": "meridian_decor:item/torn_ledger_page_held",
+  "display": {
+    "gui": {
+      "rotation": [
+        -180.0,
+        0.0,
+        -180.0
+      ],
+      "translation": [
+        0.24,
+        10.779,
+        0.0
+      ],
+      "scale": [
+        2.246,
+        2.246,
+        2.246
+      ]
+    },
+    "ground": {
+      "translation": [
+        0,
+        2,
+        0
+      ],
+      "scale": [
+        0.6,
+        0.6,
+        0.6
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "translation": [
+        -0.221,
+        9.928,
+        0.0
+      ],
+      "scale": [
+        2.068,
+        2.068,
+        2.068
+      ]
+    }
+  }
+}

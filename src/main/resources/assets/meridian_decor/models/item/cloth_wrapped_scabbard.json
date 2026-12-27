@@ -1,0 +1,51 @@
+{
+  "parent": "meridian_decor:item/cloth_wrapped_scabbard_held",
+  "display": {
+    "gui": {
+      "rotation": [
+        -62.76,
+        -41.64,
+        -71.12
+      ],
+      "translation": [
+        -0.762,
+        -0.762,
+        0.0
+      ],
+      "scale": [
+        1.088,
+        1.088,
+        1.088
+      ]
+    },
+    "ground": {
+      "translation": [
+        0,
+        2,
+        0
+      ],
+      "scale": [
+        0.6,
+        0.6,
+        0.6
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        -117.24,
+        41.64,
+        108.88
+      ],
+      "translation": [
+        0.702,
+        -0.702,
+        0.0
+      ],
+      "scale": [
+        1.002,
+        1.002,
+        1.002
+      ]
+    }
+  }
+}

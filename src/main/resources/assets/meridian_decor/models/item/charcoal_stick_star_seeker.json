@@ -1,0 +1,22 @@
+{
+  "parent": "meridian_decor:item/charcoal_stick_held",
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        -35.0,
+        0.0,
+        -180.0
+      ],
+      "translation": [
+        0.0,
+        -6.194,
+        4.437
+      ],
+      "scale": [
+        1.0667,
+        1.0667,
+        1.0667
+      ]
+    }
+  }
+}

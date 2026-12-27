@@ -1,0 +1,51 @@
+{
+  "parent": "meridian_decor:item/charcoal_stick_held",
+  "display": {
+    "gui": {
+      "rotation": [
+        180.0,
+        0.0,
+        -135.0
+      ],
+      "translation": [
+        14.625,
+        13.755,
+        0.0
+      ],
+      "scale": [
+        3.616,
+        3.616,
+        3.616
+      ]
+    },
+    "ground": {
+      "translation": [
+        0,
+        2,
+        0
+      ],
+      "scale": [
+        0.6,
+        0.6,
+        0.6
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        0.0,
+        -0.0,
+        45.0
+      ],
+      "translation": [
+        -13.471,
+        12.669,
+        0.0
+      ],
+      "scale": [
+        3.33,
+        3.33,
+        3.33
+      ]
+    }
+  }
+}

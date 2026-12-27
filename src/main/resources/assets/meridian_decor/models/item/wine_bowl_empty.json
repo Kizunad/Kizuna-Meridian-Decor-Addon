@@ -1,0 +1,51 @@
+{
+  "parent": "meridian_decor:item/wine_bowl_empty_held",
+  "display": {
+    "gui": {
+      "rotation": [
+        -150.0,
+        -45.0,
+        -180.0
+      ],
+      "translation": [
+        -0.0,
+        22.437,
+        0.0
+      ],
+      "scale": [
+        3.9,
+        3.9,
+        3.9
+      ]
+    },
+    "ground": {
+      "translation": [
+        0,
+        2,
+        0
+      ],
+      "scale": [
+        0.6,
+        0.6,
+        0.6
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        -30.0,
+        45.0,
+        -0.0
+      ],
+      "translation": [
+        0.0,
+        20.959,
+        0.0
+      ],
+      "scale": [
+        3.643,
+        3.643,
+        3.643
+      ]
+    }
+  }
+}

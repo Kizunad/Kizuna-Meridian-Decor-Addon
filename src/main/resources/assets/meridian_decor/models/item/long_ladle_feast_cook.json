@@ -1,0 +1,22 @@
+{
+  "parent": "meridian_decor:item/long_ladle_held",
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        -35.0,
+        0.0,
+        -0.0
+      ],
+      "translation": [
+        0.0,
+        1.713,
+        -1.1
+      ],
+      "scale": [
+        1.0667,
+        1.0667,
+        1.0667
+      ]
+    }
+  }
+}

@@ -14,6 +14,8 @@
       "dev.kizuna.meridian.decor.clienttest.RelicScenes",
       "dev.kizuna.meridian.decor.clienttest.WaveScenes",
       "dev.kizuna.meridian.decor.clienttest.HeldPropScenes",
+      "dev.kizuna.meridian.decor.clienttest.OriginHandScenes",
+      "dev.kizuna.meridian.decor.clienttest.WildStoolScenes",
       "dev.kizuna.meridian.decor.clienttest.DecorScenes"
     ]
   },

@@ -168,6 +168,9 @@ PREFIXES = {
 """,
 }
 
-import packs_cloud as cloud
+import packs_cloud as cloud, packs_origin as origin
 SHAPED |= cloud.SHAPED; DEBRIS |= cloud.DEBRIS; FOUND += cloud.FOUND; RELICS += cloud.RELICS; PAGES += cloud.PAGES
-ITEM_PAGE = {i: page for page, ids in cloud.ITEMS.items() for i in ids.split()}
+SHAPED |= origin.SHAPED; DEBRIS |= origin.DEBRIS; FOUND += origin.FOUND; TABLE_PAGE |= origin.TABLE_PAGE
+ITEM_PAGE = {i: page for table in (cloud.ITEMS, origin.ITEMS) for page, ids in table.items() for i in ids.split()}
+import packs_stools as stools
+SHAPED |= stools.SHAPED; ITEM_PAGE |= {i: page for page, ids in stools.ITEMS.items() for i in ids.split()}

@@ -1,0 +1,22 @@
+{
+  "parent": "meridian_decor:item/boundary_stake_held",
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        -28.0,
+        0.0,
+        -0.0
+      ],
+      "translation": [
+        0.0,
+        -2.412,
+        1.719
+      ],
+      "scale": [
+        1.0667,
+        1.0667,
+        1.0667
+      ]
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "parent": "meridian_decor:item/wiping_cloth_held",
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        -108.0,
+        -20.0,
+        -180.0
+      ],
+      "translation": [
+        -0.2,
+        -2.275,
+        -1.34
+      ],
+      "scale": [
+        0.6,
+        0.6,
+        0.6
+      ]
+    }
+  }
+}

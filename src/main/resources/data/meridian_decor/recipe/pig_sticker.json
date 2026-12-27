@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "N": "minecraft:iron_nugget",
+    "S": "minecraft:stick"
+  },
+  "pattern": [
+    "I",
+    "N",
+    "S"
+  ],
+  "result": {
+    "id": "meridian_decor:pig_sticker",
+    "count": 1
+  }
+}

@@ -6,6 +6,8 @@
     "meridian_decor:altar_vessels",
     "meridian_decor:ancestor_shelf_home",
     "meridian_decor:axe_hook_3",
+    "meridian_decor:bear_pelt_bedding",
+    "meridian_decor:bell_gap_sketch",
     "meridian_decor:bell_staff_stand",
     "meridian_decor:big_saber_forge_blank",
     "meridian_decor:bitter_water_vat",
@@ -109,6 +111,8 @@
     "meridian_decor:sutra_stone_case_open",
     "meridian_decor:thanks_plaque_cluster",
     "meridian_decor:tooth_offering",
+    "meridian_decor:torn_ledger_page",
+    "meridian_decor:torn_sword_manual",
     "meridian_decor:traveler_luggage_pile",
     "meridian_decor:unpaid_bill_spike",
     "meridian_decor:venom_shelf",
@@ -116,6 +120,8 @@
     "meridian_decor:wall_dish_tallies",
     "meridian_decor:wall_pegs_household",
     "meridian_decor:wanted_poster_board",
-    "meridian_decor:waterskin_rack"
+    "meridian_decor:waterskin_rack",
+    "meridian_decor:white_brow_rug",
+    "meridian_decor:white_brow_skull_stand"
   ]
 }

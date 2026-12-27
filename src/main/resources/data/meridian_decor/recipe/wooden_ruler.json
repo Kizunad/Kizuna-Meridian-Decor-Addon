@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": "minecraft:bamboo",
+    "r": "minecraft:red_dye"
+  },
+  "pattern": [
+    "B",
+    "r",
+    "B"
+  ],
+  "result": {
+    "id": "meridian_decor:wooden_ruler",
+    "count": 1
+  }
+}

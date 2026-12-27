@@ -6,7 +6,7 @@ NS = "meridian_decor"; R = pathlib.Path(sys.argv[1]); O = pathlib.Path(sys.argv[
 K = {"P": "#minecraft:planks", "L": "#minecraft:logs", "S": "minecraft:stick", "B": "minecraft:bamboo", "T": "minecraft:string", "O": "minecraft:paper",
      "U": "minecraft:leather", "I": "minecraft:iron_ingot", "N": "minecraft:iron_nugget", "C": "minecraft:copper_ingot", "c": "minecraft:copper_nugget", "G": "minecraft:gold_nugget",
      "K": "minecraft:stone", "Q": "minecraft:stone_bricks", "k": "minecraft:cobblestone", "V": "minecraft:clay_ball", "E": "minecraft:wheat", "Y": "minecraft:hay_block",
-     "H": "minecraft:torch", "h": "#minecraft:coals", "F": "minecraft:feather", "f": "#minecraft:fishes", "A": "minecraft:apple", "a": "minecraft:bread",
+     "H": "minecraft:torch", "h": "#minecraft:coals", "F": "minecraft:feather", "f": "#minecraft:fishes", "A": "minecraft:apple", "a": "minecraft:bread", "m": "minecraft:porkchop",
      "D": "minecraft:black_dye", "Z": "minecraft:white_dye", "b": "minecraft:blue_dye", "r": "minecraft:red_dye",
      "W": "minecraft:white_wool", "w": "minecraft:light_gray_wool", "R": "minecraft:red_wool", "y": "minecraft:yellow_wool", "u": "minecraft:blue_wool",
      "o": "minecraft:orange_wool", "n": "minecraft:cyan_wool", "p": "minecraft:pink_wool", "v": "minecraft:vine", "M": "minecraft:bone",
@@ -66,6 +66,8 @@ DEBRIS = {
 # 只在场景里捡得到、整件拿得走，又不算古物
 FOUND = ("axe_hook_3 hanging_fruit_s hanging_fruit_m hanging_fruit_l hollow_offerings fallen_lantern fallen_pack shoal_bone_case shoal_bone_case_open tooth_offering sutra_stone_case "
          "sutra_stone_case_open dead_votive_lamps jade_sword_case jade_sword_case_open cormorant_perched cormorant_drying").split()
+# 配方在野兽仓（用它的虎王皮、虎王头骨、熊皮），这里不出
+FOUND += ["white_brow_rug", "white_brow_skull_stand", "bear_pelt_bedding"]
 RELICS = ("broken_sword_ground broken_sword_leaning broken_sword_lying broken_sword_cliff halberd_broken halberd_broken_low bronze_jue bronze_zun bronze_ding lacquer_ear_cups "
           "figurine_maid figurine_musician figurine_dancer tomb_beast clay_urn_broken burial_chest bone_pile bird_nest").split()
 

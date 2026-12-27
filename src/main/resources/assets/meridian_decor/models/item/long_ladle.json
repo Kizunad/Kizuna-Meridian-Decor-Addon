@@ -1,0 +1,51 @@
+{
+  "parent": "meridian_decor:item/long_ladle_held",
+  "display": {
+    "gui": {
+      "rotation": [
+        180.0,
+        0.0,
+        -135.0
+      ],
+      "translation": [
+        -0.688,
+        -0.687,
+        0.0
+      ],
+      "scale": [
+        1.215,
+        1.215,
+        1.215
+      ]
+    },
+    "ground": {
+      "translation": [
+        0,
+        2,
+        0
+      ],
+      "scale": [
+        0.6,
+        0.6,
+        0.6
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        0.0,
+        -0.0,
+        45.0
+      ],
+      "translation": [
+        0.634,
+        -0.633,
+        0.0
+      ],
+      "scale": [
+        1.119,
+        1.119,
+        1.119
+      ]
+    }
+  }
+}

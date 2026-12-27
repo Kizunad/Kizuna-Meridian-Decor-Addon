@@ -1,0 +1,22 @@
+{
+  "parent": "meridian_decor:item/incense_stick_held",
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        -44.0,
+        0.0,
+        -0.0
+      ],
+      "translation": [
+        0.0,
+        2.297,
+        -2.649
+      ],
+      "scale": [
+        1.0667,
+        1.0667,
+        1.0667
+      ]
+    }
+  }
+}

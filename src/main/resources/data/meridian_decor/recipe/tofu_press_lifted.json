@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": "#minecraft:planks",
+    "S": "minecraft:stick",
+    "w": "minecraft:light_gray_wool"
+  },
+  "pattern": [
+    "wP ",
+    "SPS",
+    "S S"
+  ],
+  "result": {
+    "id": "meridian_decor:tofu_press_lifted",
+    "count": 1
+  }
+}

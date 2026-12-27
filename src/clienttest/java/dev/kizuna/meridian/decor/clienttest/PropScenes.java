@@ -136,28 +136,39 @@ public final class PropScenes implements FabricClientGameTest {
         leave(host);
     }
 
-    /** 每件整件摆上，从正面斜上方拍一张，再拆掉；贴墙的背后砌一面墙，挂着的头顶架一根梁。 */
+    /** 每件整件摆上，从正面斜上方拍一张，再拆掉；贴墙的背后砌一面墙，挂着的头顶架一根梁，浮水的底下挖一池水。 */
     private static void still(ClientGameTestContext context, TestServerContext host, BlockPos at, PropBlock block) {
         var heights = block.spec().parts().stream().mapToInt(BlockPos::getY).summaryStatistics();
         boolean hung = block.spec().mount() == PropSpec.Mount.HANG;
-        var pos = at.above(hung ? BEAM - 1 - heights.getMax() : -heights.getMin());
+        // 梁跟着挂件的高矮走，最底下那格离地至少一格。
+        int beam = Math.max(BEAM, heights.getMax() - heights.getMin() + 2);
+        // 浮水的原点格就是水面那一格。
+        int lift = block.spec().water() ? -1 : -heights.getMin();
+        var pos = at.above(hung ? beam - 1 - heights.getMax() : lift);
         var frame = new ArrayList<BlockPos>();
         if (hung) {
-            BlockPos.betweenClosed(at.offset(-2, BEAM, 0), at.offset(2, BEAM, 0)).forEach(cell -> frame.add(cell.immutable()));
-            for (int y = 0; y < BEAM; y++) {
+            BlockPos.betweenClosed(at.offset(-2, beam, 0), at.offset(2, beam, 0)).forEach(cell -> frame.add(cell.immutable()));
+            for (int y = 0; y < beam; y++) {
                 frame.add(at.offset(-2, y, 0));
                 frame.add(at.offset(2, y, 0));
             }
         } else if (block.spec().mount() == PropSpec.Mount.WALL) {
             BlockPos.betweenClosed(at.offset(-2, 0, 1), at.offset(2, BEAM - 1, 1)).forEach(cell -> frame.add(cell.immutable()));
         }
-        var state = block.defaultBlockState();
+        var state = block.defaultBlockState().setValue(PropBlock.WATERLOGGED, block.spec().water());
         var bounds = bounds(block, pos);
+        var pond = new ArrayList<BlockPos>();
+        if (block.spec().water()) {
+            // 西边不留水，比大小的人偶站在岸上。
+            BlockPos.betweenClosed((int) bounds.minX, at.getY() - 1, (int) bounds.minZ - 1,
+                    (int) bounds.maxX, at.getY() - 1, (int) bounds.maxZ).forEach(cell -> pond.add(cell.immutable()));
+        }
         var middle = bounds.getCenter();
         double back = Math.max(2.6, Math.max(bounds.getSize() * 1.5, bounds.getYsize() * 1.4));
         look(host, middle.add(.6 * back, .45 * back - EYE, -back), middle);
         host.runOnServer(server -> {
             var level = server.overworld();
+            pond.forEach(cell -> level.setBlock(cell, Blocks.WATER.defaultBlockState(), Block.UPDATE_ALL));
             frame.forEach(cell -> level.setBlock(cell, Blocks.STRIPPED_SPRUCE_LOG.defaultBlockState(), Block.UPDATE_ALL));
             level.setBlock(pos, state, Block.UPDATE_ALL);
             block.setPlacedBy(level, pos, state, null, ItemStack.EMPTY);
@@ -169,8 +180,12 @@ public final class PropScenes implements FabricClientGameTest {
         // 不走拆除，免得碎屑飘进下一张。
         var used = new ArrayList<>(block.cells(pos, state));
         used.addAll(frame);
-        host.runOnServer(server -> used.forEach(cell -> server.overworld().setBlock(cell,
-                Blocks.AIR.defaultBlockState(), Block.UPDATE_CLIENTS | Block.UPDATE_KNOWN_SHAPE)));
+        host.runOnServer(server -> {
+            used.forEach(cell -> server.overworld().setBlock(cell,
+                    Blocks.AIR.defaultBlockState(), Block.UPDATE_CLIENTS | Block.UPDATE_KNOWN_SHAPE));
+            pond.forEach(cell -> server.overworld().setBlock(cell,
+                    Blocks.GRASS_BLOCK.defaultBlockState(), Block.UPDATE_CLIENTS | Block.UPDATE_KNOWN_SHAPE));
+        });
         leave(host);
     }
 

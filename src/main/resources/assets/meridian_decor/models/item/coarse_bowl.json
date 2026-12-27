@@ -1,0 +1,51 @@
+{
+  "parent": "meridian_decor:item/coarse_bowl_held",
+  "display": {
+    "gui": {
+      "rotation": [
+        -150.0,
+        -45.0,
+        -180.0
+      ],
+      "translation": [
+        0.0,
+        14.678,
+        0.0
+      ],
+      "scale": [
+        2.794,
+        2.794,
+        2.794
+      ]
+    },
+    "ground": {
+      "translation": [
+        0,
+        2,
+        0
+      ],
+      "scale": [
+        0.6,
+        0.6,
+        0.6
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        -30.0,
+        45.0,
+        -0.0
+      ],
+      "translation": [
+        -0.0,
+        13.519,
+        0.0
+      ],
+      "scale": [
+        2.574,
+        2.574,
+        2.574
+      ]
+    }
+  }
+}

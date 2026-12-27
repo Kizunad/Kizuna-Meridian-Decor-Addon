@@ -1,0 +1,22 @@
+{
+  "parent": "meridian_decor:item/blue_cloth_bundle_held",
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        41.15,
+        -2.31,
+        53.2
+      ],
+      "translation": [
+        -8.997,
+        0.284,
+        3.025
+      ],
+      "scale": [
+        1.0667,
+        1.0667,
+        1.0667
+      ]
+    }
+  }
+}

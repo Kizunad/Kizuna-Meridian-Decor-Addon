@@ -1127,6 +1127,66 @@
     {
       "type": "minecraft:item",
       "item": {
+        "id": "meridian_decor:tofu_press"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.tofu_press",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.tofu_press.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:tofu_press_lifted"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.tofu_press_lifted",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.tofu_press_lifted.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:meat_drying_rack"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.meat_drying_rack",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.meat_drying_rack.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
         "id": "meridian_decor:jade_grinding_bench"
       },
       "description": {

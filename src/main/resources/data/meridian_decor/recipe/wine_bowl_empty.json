@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": "minecraft:copper_ingot",
+    "V": "minecraft:clay_ball"
+  },
+  "pattern": [
+    "V V",
+    "CV "
+  ],
+  "result": {
+    "id": "meridian_decor:wine_bowl_empty",
+    "count": 1
+  }
+}

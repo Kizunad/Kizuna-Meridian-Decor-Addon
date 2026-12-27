@@ -1,0 +1,22 @@
+{
+  "parent": "meridian_decor:item/maobi_held",
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        40.0,
+        0.0,
+        -0.0
+      ],
+      "translation": [
+        0.0,
+        -1.808,
+        1.661
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    }
+  }
+}

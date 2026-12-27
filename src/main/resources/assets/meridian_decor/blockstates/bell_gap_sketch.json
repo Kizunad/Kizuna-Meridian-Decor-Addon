@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "meridian_decor:block/bell_gap_sketch"
+    },
+    "facing=east": {
+      "model": "meridian_decor:block/bell_gap_sketch",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "meridian_decor:block/bell_gap_sketch",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "meridian_decor:block/bell_gap_sketch",
+      "y": 270
+    }
+  }
+}

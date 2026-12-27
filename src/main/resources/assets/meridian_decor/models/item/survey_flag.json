@@ -1,0 +1,51 @@
+{
+  "parent": "meridian_decor:item/survey_flag_held",
+  "display": {
+    "gui": {
+      "rotation": [
+        -90.0,
+        -70.0,
+        -90.0
+      ],
+      "translation": [
+        0.189,
+        0.465,
+        0.0
+      ],
+      "scale": [
+        1.06,
+        1.06,
+        1.06
+      ]
+    },
+    "ground": {
+      "translation": [
+        0,
+        2,
+        0
+      ],
+      "scale": [
+        0.6,
+        0.6,
+        0.6
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        -90.0,
+        70.0,
+        90.0
+      ],
+      "translation": [
+        -0.174,
+        0.429,
+        0.0
+      ],
+      "scale": [
+        0.976,
+        0.976,
+        0.976
+      ]
+    }
+  }
+}

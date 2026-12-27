@@ -1,0 +1,39 @@
+{
+  "parent": "meridian_decor:item/bell_gap_sketch_held",
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        0.0,
+        90.0,
+        -0.0
+      ],
+      "translation": [
+        -2.057,
+        2.533,
+        0.5
+      ],
+      "scale": [
+        1.0667,
+        1.0667,
+        1.0667
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        0.0,
+        90.0,
+        -0.0
+      ],
+      "translation": [
+        -2.057,
+        2.533,
+        0.5
+      ],
+      "scale": [
+        1.0667,
+        1.0667,
+        1.0667
+      ]
+    }
+  }
+}

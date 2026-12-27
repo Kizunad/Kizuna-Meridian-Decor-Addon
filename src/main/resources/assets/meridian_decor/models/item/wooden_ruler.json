@@ -1,0 +1,51 @@
+{
+  "parent": "meridian_decor:item/wooden_ruler_held",
+  "display": {
+    "gui": {
+      "rotation": [
+        180.0,
+        0.0,
+        -135.0
+      ],
+      "translation": [
+        2.52,
+        2.313,
+        0.0
+      ],
+      "scale": [
+        1.691,
+        1.691,
+        1.691
+      ]
+    },
+    "ground": {
+      "translation": [
+        0,
+        2,
+        0
+      ],
+      "scale": [
+        0.6,
+        0.6,
+        0.6
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        0.0,
+        -0.0,
+        45.0
+      ],
+      "translation": [
+        -2.321,
+        2.131,
+        0.0
+      ],
+      "scale": [
+        1.558,
+        1.558,
+        1.558
+      ]
+    }
+  }
+}

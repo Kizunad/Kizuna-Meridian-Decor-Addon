@@ -127,6 +127,66 @@
     {
       "type": "minecraft:item",
       "item": {
+        "id": "meridian_decor:wide_old_coffin"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.wide_old_coffin",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.wide_old_coffin.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:wide_old_coffin_lidded"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.wide_old_coffin_lidded",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.wide_old_coffin_lidded.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "meridian_decor:wide_old_coffin_lid"
+      },
+      "description": {
+        "contents": {
+          "translate": "block.meridian_decor.wide_old_coffin_lid",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "block.meridian_decor.wide_old_coffin_lid.description"
+            }
+          ]
+        },
+        "width": 242
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
         "id": "meridian_decor:thunder_name_stele"
       },
       "description": {

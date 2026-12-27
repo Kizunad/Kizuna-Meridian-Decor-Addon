@@ -1,0 +1,39 @@
+{
+  "parent": "meridian_decor:item/surveyors_crumpled_map",
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        145.41,
+        -57.14,
+        -102.9
+      ],
+      "translation": [
+        2.107,
+        -1.593,
+        -6.827
+      ],
+      "scale": [
+        1.0667,
+        1.0667,
+        1.0667
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        145.41,
+        -57.14,
+        -102.9
+      ],
+      "translation": [
+        2.107,
+        -1.593,
+        -6.827
+      ],
+      "scale": [
+        1.0667,
+        1.0667,
+        1.0667
+      ]
+    }
+  }
+}

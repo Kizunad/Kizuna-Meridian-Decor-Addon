@@ -1,0 +1,51 @@
+{
+  "parent": "meridian_decor:item/feast_wok_held",
+  "display": {
+    "gui": {
+      "rotation": [
+        -150.0,
+        -45.0,
+        -180.0
+      ],
+      "translation": [
+        0.007,
+        7.146,
+        0.0
+      ],
+      "scale": [
+        1.541,
+        1.541,
+        1.541
+      ]
+    },
+    "ground": {
+      "translation": [
+        0,
+        2,
+        0
+      ],
+      "scale": [
+        0.6,
+        0.6,
+        0.6
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        -30.0,
+        45.0,
+        -0.0
+      ],
+      "translation": [
+        -0.007,
+        6.582,
+        0.0
+      ],
+      "scale": [
+        1.419,
+        1.419,
+        1.419
+      ]
+    }
+  }
+}

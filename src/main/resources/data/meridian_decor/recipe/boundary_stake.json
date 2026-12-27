@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "S": "minecraft:stick",
+    "r": "minecraft:red_dye"
+  },
+  "pattern": [
+    "r",
+    "S",
+    "S"
+  ],
+  "result": {
+    "id": "meridian_decor:boundary_stake",
+    "count": 1
+  }
+}

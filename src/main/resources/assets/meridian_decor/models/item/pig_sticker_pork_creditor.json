@@ -1,0 +1,22 @@
+{
+  "parent": "meridian_decor:item/pig_sticker_held",
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        -20.0,
+        0.0,
+        -0.0
+      ],
+      "translation": [
+        0.0,
+        3.577,
+        -0.643
+      ],
+      "scale": [
+        1.0667,
+        1.0667,
+        1.0667
+      ]
+    }
+  }
+}

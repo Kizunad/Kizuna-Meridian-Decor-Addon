@@ -182,6 +182,27 @@ public final class PropGameTest {
         }
     }
 
+    /** 野外三只矮凳的坐面正好半格高，坐姿动作是照这个高度做的。 */
+    @GameTest
+    public void wildStoolsSeatPeopleHalfABlockUp(GameTestHelper test) {
+        var pos = test.absolutePos(AT);
+        for (var id : List.of("ferry_log_stool", "healer_bamboo_stool", "tea_shed_short_bench")) {
+            var player = test.makeMockPlayer(GameType.SURVIVAL);
+            test.assertTrue(place(test, player, Props.block(id), Direction.NORTH), id + " 没放下");
+            var state = test.getLevel().getBlockState(pos);
+            test.assertTrue(state.getCollisionShape(test.getLevel(), pos).max(Direction.Axis.Y) == 0.5, id + " 坐面不是半格高");
+            state.useWithoutItem(test.getLevel(), player, new BlockHitResult(Vec3.atCenterOf(pos), Direction.UP, pos, false));
+            var seat = player.getVehicle();
+            test.assertTrue(seat instanceof SeatEntity && seat.position().distanceTo(Vec3.atBottomCenterOf(pos).add(0, 0.5, 0)) < 0.01,
+                    id + " 坐得不对：" + seat);
+            player.stopRiding();
+            seat.discard();
+            player.discard();
+            test.getLevel().destroyBlock(pos, false);
+        }
+        test.succeed();
+    }
+
     /** 废剑座点哪一格都坐到正中，背朝靠背；座位拆了人站起来。 */
     @GameTest(maxTicks = 100)
     public void theSwordThroneCanBeSatOn(GameTestHelper test) {

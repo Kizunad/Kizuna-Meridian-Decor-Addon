@@ -1,0 +1,22 @@
+{
+  "parent": "meridian_decor:item/borrowed_abacus_pawn",
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        124.73,
+        19.27,
+        -129.19
+      ],
+      "translation": [
+        5.553,
+        1.475,
+        -5.052
+      ],
+      "scale": [
+        1.0667,
+        1.0667,
+        1.0667
+      ]
+    }
+  }
+}

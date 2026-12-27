@@ -1,0 +1,39 @@
+{
+  "parent": "meridian_decor:item/copper_cash_held",
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        90.0,
+        -0.0,
+        90.0
+      ],
+      "translation": [
+        -9.933,
+        -2.0,
+        0.0
+      ],
+      "scale": [
+        1.0667,
+        1.0667,
+        1.0667
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        90.0,
+        -0.0,
+        90.0
+      ],
+      "translation": [
+        -9.933,
+        -2.0,
+        0.0
+      ],
+      "scale": [
+        1.0667,
+        1.0667,
+        1.0667
+      ]
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "parent": "meridian_decor:item/boundary_stake_held",
+  "display": {
+    "gui": {
+      "rotation": [
+        180.0,
+        0.0,
+        -135.0
+      ],
+      "translation": [
+        -0.863,
+        -0.863,
+        0.0
+      ],
+      "scale": [
+        1.172,
+        1.172,
+        1.172
+      ]
+    },
+    "ground": {
+      "translation": [
+        0,
+        2,
+        0
+      ],
+      "scale": [
+        0.6,
+        0.6,
+        0.6
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        0.0,
+        -0.0,
+        45.0
+      ],
+      "translation": [
+        0.795,
+        -0.795,
+        0.0
+      ],
+      "scale": [
+        1.079,
+        1.079,
+        1.079
+      ]
+    }
+  }
+}

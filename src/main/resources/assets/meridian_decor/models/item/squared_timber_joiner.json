@@ -1,0 +1,22 @@
+{
+  "parent": "meridian_decor:item/squared_timber_held",
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        59.04,
+        38.71,
+        179.16
+      ],
+      "translation": [
+        -0.064,
+        -4.89,
+        -3.218
+      ],
+      "scale": [
+        1.0667,
+        1.0667,
+        1.0667
+      ]
+    }
+  }
+}

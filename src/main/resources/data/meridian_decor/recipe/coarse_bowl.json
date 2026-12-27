@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "V": "minecraft:clay_ball",
+    "k": "minecraft:cobblestone"
+  },
+  "pattern": [
+    "V V",
+    "kV "
+  ],
+  "result": {
+    "id": "meridian_decor:coarse_bowl",
+    "count": 1
+  }
+}

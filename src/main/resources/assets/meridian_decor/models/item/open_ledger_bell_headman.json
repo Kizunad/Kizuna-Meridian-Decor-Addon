@@ -1,0 +1,39 @@
+{
+  "parent": "meridian_decor:item/open_ledger_held",
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        89.2,
+        -84.47,
+        177.88
+      ],
+      "translation": [
+        -0.212,
+        -1.479,
+        -2.035
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        89.2,
+        -84.47,
+        177.88
+      ],
+      "translation": [
+        -0.212,
+        -1.479,
+        -2.035
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    }
+  }
+}

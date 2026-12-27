@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "N": "minecraft:iron_nugget",
+    "P": "#minecraft:planks",
+    "w": "minecraft:light_gray_wool"
+  },
+  "pattern": [
+    "wP",
+    "wP",
+    " N"
+  ],
+  "result": {
+    "id": "meridian_decor:cloth_wrapped_scabbard",
+    "count": 1
+  }
+}

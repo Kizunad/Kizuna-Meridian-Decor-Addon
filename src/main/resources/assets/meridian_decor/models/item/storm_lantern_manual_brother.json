@@ -1,0 +1,22 @@
+{
+  "parent": "meridian_decor:item/storm_lantern_held",
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        24.08,
+        -21.96,
+        -21.58
+      ],
+      "translation": [
+        -0.041,
+        -2.095,
+        1.439
+      ],
+      "scale": [
+        0.6,
+        0.6,
+        0.6
+      ]
+    }
+  }
+}

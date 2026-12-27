@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": "#minecraft:planks",
+    "S": "minecraft:stick"
+  },
+  "pattern": [
+    "PP ",
+    " S ",
+    "  S"
+  ],
+  "result": {
+    "id": "meridian_decor:long_ladle",
+    "count": 1
+  }
+}

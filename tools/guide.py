@@ -9,7 +9,7 @@ CATS = [  # (页, 中文, 英文, 构件名, 摆件名开头)
     ("palace", "宫墙与台基", "Palace Walls and Terraces", "palace_wall terrace_", ""),
     ("furnishing", "家具与陈设", "Furniture and Household Things", "eight_immortals long_bench square_stool round_back official_hat wine_jar smelter_mouth shop_counter_corner canopy_bed",
      "chess_table stove_wok chopping_block hide_frame net_rack spirit_tablet kite_ scarecrow well_ hitching_post salt_sack hemp_sack box_bellows folding_screen long_table scroll_shelf curio_shelf medicine_cabinet shop_counter "
-     "luohan_bed seat_screen robe_rack dressing_table pawn_counter rush_cushion tea_set wine_set writing_set hanging_scroll_ door_knocker shoes_row straw_sandal ledger_open bedroll_ sutra_stone_case shoal_bone_case jade_sword_case"),
+     "luohan_bed seat_screen robe_rack dressing_table pawn_counter rush_cushion tea_set wine_set writing_set hanging_scroll_ door_knocker shoes_row straw_sandal ledger_open bedroll_ white_brow_ bear_pelt_bedding sutra_stone_case shoal_bone_case jade_sword_case"),
     ("lights", "灯烛", "Lamps and Candles", "candle_stand oil_lamp stone_lamp", "ever_burning_lamp"),
     ("yard", "灶间与院落", "Kitchen and Yard", "", "water_vat rice_jar grain_bin woven_basket steamer_stack cutting_board feed_trough millstone drying_ winnowing_tray hay_stack firewood_pile stone_mortar herb_rack signpost bird_nest camp_pot axe_hook_ hanging_fruit_ hollow_offerings resin_drip amber_lump cormorant_ jade_grinding_bench"),
     ("carry", "器物与乐器", "Things to Carry and Play", "",

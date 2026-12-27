@@ -1,0 +1,51 @@
+{
+  "parent": "meridian_decor:item/torn_sword_manual_held",
+  "display": {
+    "gui": {
+      "rotation": [
+        52.0,
+        0.0,
+        -0.0
+      ],
+      "translation": [
+        0.068,
+        8.074,
+        0.0
+      ],
+      "scale": [
+        1.746,
+        1.746,
+        1.746
+      ]
+    },
+    "ground": {
+      "translation": [
+        0,
+        2,
+        0
+      ],
+      "scale": [
+        0.6,
+        0.6,
+        0.6
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        128.0,
+        0.0,
+        -180.0
+      ],
+      "translation": [
+        -0.063,
+        7.437,
+        0.0
+      ],
+      "scale": [
+        1.608,
+        1.608,
+        1.608
+      ]
+    }
+  }
+}

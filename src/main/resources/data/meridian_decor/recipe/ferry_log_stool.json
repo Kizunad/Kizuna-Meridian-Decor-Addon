@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "L": "#minecraft:logs",
+    "S": "minecraft:stick",
+    "T": "minecraft:string"
+  },
+  "pattern": [
+    "LL",
+    "ST"
+  ],
+  "result": {
+    "id": "meridian_decor:ferry_log_stool",
+    "count": 1
+  }
+}
