@@ -1,0 +1,1 @@
+{"textures":{"particle":"meridian_decor:block/stone_drum_zhi_0","p0":"meridian_decor:block/stone_drum_zhi_face"},"elements":[{"from":[-7,-9.6,-7.06],"to":[23,20.4,23.06],"faces":{"north":{"uv":[0.5,0.5,15.5,15.5],"texture":"#p0"},"south":{"uv":[0.5,0.5,15.5,15.5],"texture":"#p0"}}}],"parent":"minecraft:block/block"}

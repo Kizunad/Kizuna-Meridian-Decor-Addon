@@ -353,6 +353,50 @@ public final class PropGameTest {
         test.succeed();
     }
 
+    /** 圆帐的布墙、白棚的柱子挡得住人：从帐里往外走，除了门都出不去。 */
+    @GameTest
+    public void tentWallsHold(GameTestHelper test) {
+        for (int x = 0; x < 8; x++) {
+            for (int z = 0; z < 8; z++) {
+                test.setBlock(new BlockPos(x, 0, z), Blocks.STONE);
+            }
+        }
+        var at = test.absolutePos(new BlockPos(3, 1, 4));
+        var captain = Identifier.fromNamespaceAndPath(DecorMod.MOD_ID, "tent_captain");
+        test.assertTrue(Props.place(test.getLevel(), at, captain, Direction.NORTH), "tent_captain 没放下");
+        for (int turn = 0; turn < 16; turn++) {
+            double angle = Math.PI * 2 * turn / 16;
+            // 正北是门洞，两旁各差一档的方向会擦着门柱，也不算
+            var step = new Vec3(Math.sin(angle) * 0.1, 0, -Math.cos(angle) * 0.1);
+            if (turn <= 1 || turn == 15) {
+                continue;
+            }
+            double far = walk(test, at, new Vec3(0.5, 0, 0.5), step);
+            test.assertTrue(far < 2.2, "圆帐第 " + turn + " 个方向走穿了，离帐心 " + far);
+        }
+        test.assertTrue(walk(test, at, new Vec3(0.5, 0, 0.5), new Vec3(0, 0, -0.1)) > 2.5, "圆帐的门堵上了");
+        Props.block("tent_captain").cells(at, test.getLevel().getBlockState(at))
+                .forEach(cell -> test.getLevel().setBlock(cell, Blocks.AIR.defaultBlockState(), Block.UPDATE_ALL));
+
+        var shed = Identifier.fromNamespaceAndPath(DecorMod.MOD_ID, "tent_infirmary");
+        test.assertTrue(Props.place(test.getLevel(), at, shed, Direction.NORTH), "tent_infirmary 没放下");
+        double post = walk(test, at, new Vec3(0.5, 0, -0.22), new Vec3(-0.1, 0, 0));
+        test.assertTrue(post < 1.6, "白棚的柱子没挡住，离棚心 " + post);
+        test.assertTrue(walk(test, at, new Vec3(0.5, 0, 0.5), new Vec3(-0.1, 0, 0)) > 2.5, "白棚两根柱子之间走不出去");
+        test.succeed();
+    }
+
+    /** 从原点格里的一处起，朝一个方向走三格，回离格心的平面距离。 */
+    private static double walk(GameTestHelper test, BlockPos at, Vec3 from, Vec3 step) {
+        var walker = test.makeMockPlayer(GameType.SURVIVAL);
+        walker.setNoGravity(true);
+        walker.setPos(at.getX() + from.x, at.getY(), at.getZ() + from.z);
+        for (int i = 0; i < 30; i++) {
+            walker.move(MoverType.SELF, step);
+        }
+        return Math.hypot(walker.getX() - at.getX() - 0.5, walker.getZ() - at.getZ() - 0.5);
+    }
+
     /** 模板是从低到高一格格写的：先写一格，过几刻不能自己没了。 */
     @GameTest
     public void aLonePartStays(GameTestHelper test) {

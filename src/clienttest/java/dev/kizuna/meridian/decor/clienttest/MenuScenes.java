@@ -32,7 +32,8 @@ public final class MenuScenes implements FabricClientGameTest {
     private static final Path FRAMES = Path.of("..", "decor-frames");
     private static final int WIDTH = 1280;
     private static final int HEIGHT = 720;
-    private static final int SCROLLS = 20;
+    private static final int ROWS = 5;
+    private static final int COLUMNS = 9;
     private static final int SETTLE = 10;
 
     @Override
@@ -48,8 +49,12 @@ public final class MenuScenes implements FabricClientGameTest {
             context.runOnClient(MenuScenes::openTab);
             // 鼠标停在正中会弹出说明框，挡住两行图标。
             context.getInput().setCursorPos(0, 0);
-            for (int i = 0; i < SCROLLS; i++) {
-                float at = i / (SCROLLS - 1F);
+            // 一屏五行，按总行数算要翻几屏，一行都不漏。
+            int rows = context.computeOnClient(client -> Math.ceilDiv(
+                    ((CreativeModeInventoryScreen) client.gui.screen()).getMenu().items.size(), COLUMNS));
+            int scrolls = Math.ceilDiv(rows, ROWS);
+            for (int i = 0; i < scrolls; i++) {
+                float at = Math.min(1F, (float) i * ROWS / Math.max(1, rows - ROWS));
                 context.runOnClient(client -> ((CreativeModeInventoryScreen) client.gui.screen()).getMenu().scrollTo(at));
                 shoot(context, "menu-creative-" + i);
             }

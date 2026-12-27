@@ -1,0 +1,1 @@
+{"textures":{"particle":"meridian_decor:block/stone_drum_shang_0","p0":"meridian_decor:block/stone_drum_shang_face"},"elements":[{"from":[-4,-10.6,-5.06],"to":[20,13.4,21.06],"faces":{"north":{"uv":[2.0,2.0,14.0,14.0],"texture":"#p0"},"south":{"uv":[2.0,2.0,14.0,14.0],"texture":"#p0"}}}],"parent":"minecraft:block/block"}

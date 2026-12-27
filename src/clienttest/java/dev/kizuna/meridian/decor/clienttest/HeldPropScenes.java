@@ -1,5 +1,6 @@
 package dev.kizuna.meridian.decor.clienttest;
 
+import dev.kizuna.meridian.decor.DecorMod;
 import dev.kizuna.meridian.decor.prop.PropBlock;
 import dev.kizuna.meridian.decor.prop.Props;
 import java.io.IOException;
@@ -14,6 +15,8 @@ import net.fabricmc.fabric.api.client.gametest.v1.context.TestServerContext;
 import net.minecraft.client.CameraType;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
+import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.resources.Identifier;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.GameType;
@@ -69,6 +72,12 @@ public final class HeldPropScenes implements FabricClientGameTest {
                         && (wanted.isEmpty() || Set.of(wanted.split(",")).contains(block.spec().id()))) {
                     film(context, host, table, block);
                 }
+            }
+            // 长凳是构件方块，不在摆件表里；架势里要抡它，只看拿在手上的样子
+            if (wanted.isEmpty() || Set.of(wanted.split(",")).contains("long_bench")) {
+                give(host, new ItemStack(BuiltInRegistries.ITEM.getValue(
+                        Identifier.fromNamespaceAndPath(DecorMod.MOD_ID, "long_bench"))));
+                hold(context, host, Vec3.atBottomCenterOf(table.above()), "held-long_bench-1-hold-");
             }
             Files.writeString(Path.of("..", "decor-held-results.txt"), "success=true\n");
         } catch (IOException failure) {

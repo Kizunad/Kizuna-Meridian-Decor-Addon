@@ -1,1 +1,6 @@
-{"parent":"minecraft:block/block","textures":{"t0":"meridian_decor:block/fuel_notches_sheet_cut","particle":"meridian_decor:block/fuel_notches_sheet_cut"},"elements":[{"from":[8.0,11.8358,8.0],"to":[13.7537,19.5075,8.2877],"faces":{"north":{"uv":[0.0,0.0,6.0,5.33333],"texture":"#t0"}}},{"from":[8.0,4.1642,8.0],"to":[13.7537,11.8358,8.2877],"faces":{"north":{"uv":[8.0,0.0,14.0,5.33333],"texture":"#t0"}}},{"from":[8.0,-3.5075,8.0],"to":[13.7537,4.1642,8.2877],"faces":{"north":{"uv":[0.0,5.33333,6.0,10.66667],"texture":"#t0"}}},{"from":[2.2463,11.8358,8.0],"to":[8.0,19.5075,8.2877],"faces":{"north":{"uv":[8.0,5.33333,14.0,10.66667],"texture":"#t0"}}},{"from":[2.2463,4.1642,8.0],"to":[8.0,11.8358,8.2877],"faces":{"north":{"uv":[0.0,10.66667,6.0,16.0],"texture":"#t0"}}},{"from":[2.2463,-3.5075,8.0],"to":[8.0,4.1642,8.2877],"faces":{"north":{"uv":[8.0,10.66667,14.0,16.0],"texture":"#t0"}}}]}
+{
+ "parent": "minecraft:item/generated",
+ "textures": {
+  "layer0": "meridian_decor:item/fuel_notches"
+ }
+}
