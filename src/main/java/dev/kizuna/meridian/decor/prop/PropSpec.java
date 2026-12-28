@@ -1,6 +1,7 @@
 package dev.kizuna.meridian.decor.prop;
 
 import com.google.gson.JsonArray;
+import com.google.gson.JsonElement;
 import com.google.gson.JsonObject;
 import com.google.gson.JsonParser;
 import dev.kizuna.meridian.decor.DecorMod;
@@ -10,6 +11,8 @@ import java.nio.file.Files;
 import java.nio.file.Path;
 import java.util.ArrayList;
 import java.util.List;
+import java.util.Set;
+import java.util.stream.Collectors;
 import net.fabricmc.loader.api.FabricLoader;
 import net.minecraft.core.BlockPos;
 import net.minecraft.world.level.block.Block;
@@ -29,11 +32,13 @@ import net.minecraft.world.phys.shapes.VoxelShape;
  * @param handheld 能拿在手里的小件：一碰就收，底下空了就掉；表里不写就不是
  * @param seat 能坐的：坐面离原点格底面中心多远，x 恒为 0，z 往靠背那边为正；表里写 [坐面高, 离正面多深] 两个像素数，不写就是 null，不能坐
  * @param trap 踩中会合拢夹脚的，表里不写就不是
+ * @param walk 人能走过去的部件格的序号，寻路时不当墙；表里不写就是一格也没有
  * @param mount 靠什么撑着：摆在哪都行、背贴实心墙面、挂在方块底下；依托没了就掉，表里不写就是第一种
  */
 public record PropSpec(String id, Material material, List<BlockPos> parts, List<VoxelShape> outlines,
         List<VoxelShape> collisions, boolean heads, String sound, float pitch, boolean icon,
-        boolean water, int light, boolean replica, boolean handheld, Vec3 seat, boolean trap, Mount mount) {
+        boolean water, int light, boolean replica, boolean handheld, Vec3 seat, boolean trap, Set<Integer> walk,
+        Mount mount) {
     private static final String TABLES = "data/" + DecorMod.MOD_ID + "/prop";
 
     public enum Material { STONE, METAL, WOOD, CERAMIC, CLOTH }
@@ -80,11 +85,16 @@ public record PropSpec(String id, Material material, List<BlockPos> parts, List<
                 json.has("handheld") && json.get("handheld").getAsBoolean(),
                 json.has("seat") ? seat(json.getAsJsonArray("seat")) : null,
                 json.has("trap") && json.get("trap").getAsBoolean(),
+                json.has("walk") ? indexes(json.getAsJsonArray("walk")) : Set.of(),
                 json.has("mount") ? Mount.valueOf(json.get("mount").getAsString()) : Mount.GROUND);
     }
 
     private static Vec3 seat(JsonArray at) {
         return new Vec3(0, at.get(0).getAsDouble() / 16, at.get(1).getAsDouble() / 16 - 0.5);
+    }
+
+    private static Set<Integer> indexes(JsonArray parts) {
+        return parts.asList().stream().map(JsonElement::getAsInt).collect(Collectors.toUnmodifiableSet());
     }
 
     private static List<VoxelShape> shapes(JsonArray perPart) {

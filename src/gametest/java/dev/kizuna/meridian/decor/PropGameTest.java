@@ -36,6 +36,7 @@ import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.VineBlock;
 import net.minecraft.world.level.material.Fluids;
+import net.minecraft.world.level.pathfinder.PathComputationType;
 import net.minecraft.world.phys.BlockHitResult;
 import net.minecraft.world.phys.Vec3;
 
@@ -314,6 +315,29 @@ public final class PropGameTest {
         }
         test.assertTrue(walker.getZ() < at.getZ() - 0.5, "被月洞门挡住了，停在 " + (walker.getZ() - at.getZ()));
         test.succeed();
+    }
+
+    /** 村民自己寻路穿过月洞门：两边砌死，只有门洞一条路；门两侧的弧墙照旧算墙。 */
+    @GameTest(maxTicks = 200)
+    public void villagersWalkThroughTheMoonGate(GameTestHelper test) {
+        for (int x = 1; x <= 5; x++) {
+            for (int z = 0; z <= 6; z++) {
+                boolean wall = x == 1 || x == 5 || z == 0 || z == 6;
+                for (int y = 0; y <= (wall ? 3 : 0); y++) {
+                    test.setBlock(new BlockPos(x, y, z), Blocks.STONE);
+                }
+            }
+        }
+        test.assertTrue(Props.place(test.getLevel(), test.absolutePos(AT),
+                Identifier.fromNamespaceAndPath(DecorMod.MOD_ID, "moon_gate"), Direction.NORTH), "月洞门没放下");
+        test.assertTrue(test.getBlockState(AT).isPathfindable(PathComputationType.LAND), "门洞还算墙");
+        for (var side : List.of(AT.west(), AT.east())) {
+            test.assertFalse(test.getBlockState(side).isPathfindable(PathComputationType.LAND), "弧墙不算墙了");
+        }
+        var villager = test.spawnWithNoFreeWill(EntityTypes.VILLAGER, new BlockPos(3, 1, 5));
+        var beyond = new BlockPos(3, 1, 1);
+        test.walkTo(villager, beyond, 0.6F).thenWaitUntil(() -> test.assertEntityPresent(EntityTypes.VILLAGER, beyond))
+                .thenSucceed();
     }
 
     /** 往外伸两格的酒旗：最里面贴着墙就挂得住，墙拆了整件掉。 */

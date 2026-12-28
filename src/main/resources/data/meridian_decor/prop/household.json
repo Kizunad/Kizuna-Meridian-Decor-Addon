@@ -738,7 +738,11 @@
     "heads": false,
     "sound": "",
     "pitch": 1.0,
-    "icon": true
+    "icon": true,
+    "walk": [
+      0,
+      3
+    ]
   },
   "salt_sack": {
     "material": "CLOTH",

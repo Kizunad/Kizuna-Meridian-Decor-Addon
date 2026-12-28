@@ -36,7 +36,7 @@ def ring():
 def prop(mat, *cells, sound="", pitch=1.0, parts=None, outline=None):
     return {"material": mat, "parts": parts or [[0, 0, 0]], "outline": outline or list(cells), "collision": list(cells), "heads": False, "sound": sound, "pitch": pitch, "icon": True}
 gp, gs = ring(); UP = [[0, 0, 0], [0, 1, 0]]; SHELF = ([[0, 0, 3, 16, 16, 13]], [[0, 0, 2.6, 16, 12.2, 13]])
-PROPS = {"moon_gate": prop("STONE", *gs, parts=gp, outline=[c or [[0, 0, 3.5, 16, 16, 12.5]] for c in gs]),
+PROPS = {"moon_gate": prop("STONE", *gs, parts=gp, outline=[c or [[0, 0, 3.5, 16, 16, 12.5]] for c in gs]) | {"walk": [gp.index([0, 0, 0]), gp.index([0, 1, 0])]},
     "salt_sack": prop("CLOTH", [[1, 0, 3, 15, 7, 13]]), "salt_sack_stack": prop("CLOTH", [[.5, 0, .5, 15.5, 6, 15.5], [2, 6, 4.2, 14.5, 12, 12.2]]),
     "hemp_sack": prop("CLOTH", [[1.7, 0, 1.7, 14.3, 8.6, 14.3], [4.5, 8.6, 4.5, 11.5, 15.4, 11.5]]), "hemp_sack_stack": prop("CLOTH", [[.5, 0, .5, 15.5, 6, 15.5], [2, 6, 4.2, 14.5, 12, 12.2]]),
     "box_bellows": prop("WOOD", [[0, 0, 2.7, 16, 13.2, 13.3]], sound="minecraft:entity.horse.breathe", pitch=.6),

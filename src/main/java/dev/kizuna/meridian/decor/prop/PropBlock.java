@@ -289,6 +289,6 @@ public class PropBlock extends HorizontalDirectionalBlock implements SimpleWater
 
     @Override
     protected boolean isPathfindable(BlockState state, PathComputationType type) {
-        return spec.handheld();
+        return spec.handheld() || type == PathComputationType.LAND && spec.walk().contains(part(state));
     }
 }
